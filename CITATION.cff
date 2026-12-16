@@ -1,24 +1,23 @@
 cff-version: 1.2.0
-message: Cite the software commit used for the calculation. The working manuscript
-  is a separate draft.
-title: gnn-benchmarks — Independent checks for generative models under changing observation
-  laws
+message: Cite the DOI below for the preprint. Cite the exact software version for computational reuse.
+title: gnn-benchmarks — Independent checks for generative models under changing observation laws
 type: software
 authors:
 - name: Active Inference Institute
 license: Apache-2.0
-version: 2026.12.16.dev10
-abstract: A provenance tag identifies whether a second report copies the first. Can
-  a forecaster do worse by using it? We construct a binary channel with state-dependent
-  flag errors and informative missing tags. Exact enumeration gives the source-calibrated
-  reader a mean loss of 0.44522 nats against 0.45923 for an observer who ignores the
-  tag. Transferring that reader to a shifted channel raises its loss to 0.52756. A
-  reader supplied with the new channel achieves 0.39698. In 128 held-out worlds the
-  transported reader lost 0.04717 nats more than the flag-blind reader, with paired
-  standard error 0.01829. The ranking reversal concerns a fixed inference rule. An
-  optimal observer can always discard a signal. We separate this effect from the cost
-  of a decision and from the earlier checks of numerical agreement. A second audit
-  reconstructs paired contrasts directly from the two arms of each simulation and
-  separates uncertainty within a setting from dependence across settings.
-
-repository-code: "https://github.com/ActiveInferenceInstitute/gnn-benchmarks"
+version: 2026.12.16
+abstract: A verifier with access only to recorded outcomes can detect an incorrect average while accepting a score computed from an impossible action. We tested the boundary of such verification in twenty synthetic studies. An independent calculation reconstructed 20,480 mechanism and stress comparisons and 10,240 paired diagnostics. Without importing policy code it checked two prior specifications, enumerated latent paths for eighteen categorical probes and detected deliberately altered records. In six settings the policies tied on every label, so the observed data left the probability of winning conditional on a decisive outcome unmeasured. A separate channel experiment showed that a reader calibrated to a provenance tag could lose more than one that ignored it after tag errors shifted. These results distinguish what can be established by checking arithmetic, replaying actions and validating an observation model.
+repository-code: https://github.com/ActiveInferenceInstitute/gnn-benchmarks
+date-released: '2026-12-16'
+preferred-citation:
+  type: unpublished
+  title: Independent checks for generative models under changing observation laws
+  authors:
+  - family-names: Friedman
+    given-names: Daniel Ari
+    affiliation: Active Inference Institute
+    orcid: https://orcid.org/0000-0001-6232-9096
+  doi: 10.5281/zenodo.25247820
+  year: 2026
+  version: 2026.12.16
+  url: https://doi.org/10.5281/zenodo.25247820
