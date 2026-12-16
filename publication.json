@@ -1,0 +1,27 @@
+{
+  "alt": "Targeted omissions needed to erase the leading score across twenty paired comparisons.",
+  "category": "Numerical verification",
+  "components": {
+    "scripts/illustrate.py": "5e0870992f2683ffad1f44aaf855f01c13ca0c44560d1516e8a57778a6259509",
+    "scripts/offline.py": "9ca981a87f091c9e172a5f0c33ffbf9ed24ba2fe72502eedcb7dd45635ab18ee",
+    "tests/test_publication.py": "dabb28a90cedaa53caf037f2c54b4944ecc5c9f6cde9bf586f43cfc4f5126a32"
+  },
+  "doi": "10.5281/zenodo.25247820",
+  "domains": [
+    "Bees",
+    "Replication",
+    "Proof repair",
+    "Music",
+    "Supply",
+    "Astronomy",
+    "Ants",
+    "Causality",
+    "Transit",
+    "Case law"
+  ],
+  "heading": "How much does a result depend on a few pairs?",
+  "phase": "mechanism",
+  "previous": "d727269950ee75151e9047f432c8bdbb7c425af8",
+  "title": "Independent checks for generative models under changing observation laws",
+  "version": "2026.12.16"
+}
