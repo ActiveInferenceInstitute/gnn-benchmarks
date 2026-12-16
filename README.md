@@ -6,6 +6,8 @@ Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.ins
 
 **Preprint** · [DOI 10.5281/zenodo.25247820](https://doi.org/10.5281/zenodo.25247820) · [Source release v2026.12.16](https://github.com/ActiveInferenceInstitute/gnn-benchmarks/tree/v2026.12.16) · [Exploratory analysis](exploratory/) · [Offline HTML](paper/gnn-benchmarks.html)
 
+For software citations, use the [GNN release index](https://github.com/ActiveInferenceInstitute/.github/blob/main/standards/gnn-releases.md) and the [core archive](https://doi.org/10.5281/zenodo.25306355). For an exact replay, follow the original engine revisions recorded with each result. The calendar date groups releases and does not override those pins.
+
 The benchmark reconstructs scores and checks the evidence behind twenty [domain studies](https://github.com/ActiveInferenceInstitute/gnn-research). Each study defines its own observation rules and units. The independent calculations help detect errors in pairing, scoring and aggregation. Agreement on synthetic worlds cannot establish how well a model describes a real population.
 
 [Study registry](registry-v2.json) · [Paired methods](docs/paired.md) · [Report fields](docs/methods.md)
