@@ -117,3 +117,72 @@ The table gives the primary stress gain and the change after restoring one facto
 ## Interpreting reversals
 
 In the encouragement model, removing outcome confounding makes the direct comparison more competitive while the instrument remains weak. In the legal archive, clearing delays leaves missing records untouched. The observed graph then favors a different policy than the full history might support. In transit, a narrower headway distribution still comes with longer total passenger time. These examples motivate separate audits of observation access, decisions and final utility.
+
+
+# Exploratory sensitivity of the comparisons
+
+We chose the following diagnostics after examining the registered outcomes. All calculations reuse the public labels. The comparisons describe what happens inside the simulators and supply no independent replication.
+
+## Changing two assumptions together
+
+Write $g_i(a,b)$ for the oriented gain on label $i$. The registered parameter moves from the stressed value $a_0$ to the restored value $a_1$. We repeat that comparison after changing a second parameter from $b_0$ to $b_1$. For each label we calculate
+
+$$
+I_i = [g_i(a_1,b_1)-g_i(a_0,b_1)]-[g_i(a_1,b_0)-g_i(a_0,b_0)].
+$$ {#eq:twofactors}
+
+The interaction in [@eq:twofactors] has the units of gain. We average it over 512 labels and calculate the standard error from the paired interactions. A small interaction can coexist with different gains throughout the grid. In a sequential simulation the same random stream can yield a different event sequence after the first parameter change.
+
+The design covers 180 cells in twenty studies and 92,160 paired evaluations. The table reports each interaction and its standard error in the corresponding paper’s own units. The two study columns refer to different outcomes.
+
+| Domain | Study I | Study II |
+|:---|---:|---:|
+| Bees | −0.003418 (0.0026728) | 0 (0.0078773) |
+| Replication | 0.0021094 (0.0070203) | 0.36387 (0.026153) |
+| Proof repair | 0.051953 (0.0084845) | −0.043394 (0.0085796) |
+| Music | −0.048975 (0.011873) | −0.05485 (0.0059153) |
+| Supply | 0.50391 (0.71229) | 0 (0) |
+| Astronomy | 0 (0) | −0.0036691 (0.00058523) |
+| Ants | 0.038686 (0.010148) | 0.017972 (0.0018912) |
+| Causality | 0.0097656 (0.027989) | 0.007996 (0.0038957) |
+| Transit | −5.127 (1.6782) | −2133.8 (45.054) |
+| Case law | −0.27539 (0.055233) | 0.26953 (0.030212) |
+
+An independent checker should compare the observation records before diagnosing an invariant gain. In astronomical scheduling, earlier release changes 366 observation records at the original capacity. Twelve pairs of scores change. The gain does not change for any label. Enumeration of finite paths checks whether sampling missed a decision disagreement. A new observational process would require a new enumeration.
+
+## What is recovery worth?
+
+Let $g$ denote mean gain and $r$ the proposed policy’s mean recovery loss minus the baseline’s. A nonnegative weight $t$ converts recovery units into score units. For this hypothetical tradeoff,
+
+$$
+U(t)=g-tr,\qquad
+(\forall t\geq 0,\ U(t)>0)\ \Longleftrightarrow\ (g>0\ \land\ r\leq 0).
+$$ {#eq:recoverysign}
+
+The equivalence in [@eq:recoverysign] follows by testing zero and allowing arbitrarily large weights. Recovery may already contribute to the primary score. The weight measures an additional preference and needs a separate justification before practical use.
+
+## How concentrated is a strict lead?
+
+Orient individual contributions $x_i$ toward the leading arm. For any threshold $z\geq 0$, removing a set $D$ of at most $k$ labels discards a total bounded by
+
+$$
+\sum_{i\in D} x_i\ \leq\ kz+\sum_i\max(0,x_i-z).
+$$ {#eq:omitpairs}
+
+Each term is at most its capped part plus the positive excess. Sorting contributions from largest to smallest attains the worst removal. We report the smallest prefix that can erase the lead while retaining at least one label. A zero denotes an initial tie. If every pair favors one policy, no such prefix exists. The bound in [@eq:omitpairs] holds regardless of the probability that a particular pair goes missing.
+
+The cover reports these omission counts under the mechanism setting. The label “all” marks a comparison in which every contribution favors the same arm.
+
+For a strict sample lead, rank the paired contributions from most to least favorable to the leading arm. Removing that prefix gives the smallest number of omissions capable of erasing the lead. Among 50 strict score comparisons, 47 admit such an omission while retaining at least one pair. In three, every pair favors the same arm. This diagnostic measures concentration in the released ledgers. It does not estimate a probability of failure.
+
+These calculations take the stored binary floating-point scores as exact rationals. In the telescope scheduling comparison, removing six selected pairs leaves a mean lead of about $10^{-19}$, negligible at the precision of the original arithmetic. The exact count of seven should be read with that qualification.
+
+The accompanying Lean development proves the conditional inequalities and checks recorded comparisons. The proofs do not establish field validity or the appropriateness of any recovery weight.
+
+## What a sample of ties can exclude
+
+A setting with no decisive pair leaves two questions at different stages of inference. The frequency of a decisive pair can be bounded under a sampling model. The winner conditional on such a pair has never been observed. In the terminology of simulation design [@morris2019simulation], these are separate estimands even when they share a single row of results.
+
+Suppose fresh labels are independent draws from a fixed generator, with a common probability of any nonzero score difference. The probability of seeing only ties is the single-label tie probability raised to the sample size. Equating this probability to five percent gives a one-sided upper bound of about 0.58 percent on the decisive fraction for one setting with 512 ties. This descriptive calculation assumes the scoring rule and numerical tolerance were fixed in advance. It gives no bound on the magnitude of a rare loss, carries no simultaneous coverage guarantee across settings, and does not apply to repeated versions of the same label counted as independent.
+
+A future benchmark could hide sparse disagreements in an independently prepared challenge set. Include a prediction change that leaves the action unchanged, an action change that leaves the score unchanged, and a single incorrect outcome. Score detection at the first affected stage and record false alarms on intact controls. An outcome-only reader should miss the first two when its input bytes are identical. Apparent success on those pairs would expose a leak through some other input. Keep this deliberately enriched challenge set separate from draws used to estimate natural disagreement rates.
