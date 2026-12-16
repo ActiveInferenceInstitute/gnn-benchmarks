@@ -1,0 +1,68 @@
+{
+  "schema_version": "template-infrastructure-figure-registry-v1",
+  "figures": [
+    {
+      "filename": "panel-1.png",
+      "caption": "Accounting for copying changes the selected action in two cases and leaves the strong fresh option preferred in proof repair.",
+      "label": "fig:panel1",
+      "metadata": {
+        "alt_text": "grid points. swarm-choice 401, replication 928, proof-repair 0."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-2.png",
+      "caption": "Correcting beliefs after a copy-blind choice leaves a positive action penalty in two of the three frozen cases.",
+      "label": "fig:panel2",
+      "metadata": {
+        "alt_text": "nats. swarm-choice 0.0066438, replication 0.076238, proof-repair 0."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-3.png",
+      "caption": "Copy-blind beliefs add expected log loss when the copy-blind policy selects repeat.",
+      "label": "fig:panel3",
+      "metadata": {
+        "alt_text": "nats. swarm-choice 0.12852, replication 0.043951, proof-repair 0."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-4.png",
+      "caption": "The largest combined penalty across the grid reflects both the sampling decision and the ensuing beliefs.",
+      "label": "fig:panel4",
+      "metadata": {
+        "alt_text": "nats. swarm-choice 0.32897, replication 0.27177, proof-repair 0."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-5.png",
+      "caption": "Each pair shows the number of copy probabilities favoring fresh at its original and doubled price.",
+      "label": "fig:panel5",
+      "metadata": {
+        "alt_text": "copy-grid points. Swarm 1x 41, Swarm 2x 10, Replication 1x 93, Replication 2x 32, Proof repair 1x 101, Proof repair 2x 101."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-6.png",
+      "caption": "At frozen settings, a copy flag disambiguates the repeated positive outcome.",
+      "label": "fig:panel6",
+      "metadata": {
+        "alt_text": "nats per repeat. Swarm 0.031315, Replication 0.02241, Proof repair 0.010791."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-7.png",
+      "caption": "Mean nats per decision across the held-out worlds. Lower values are preferred. The first two rows form the paired comparison.",
+      "label": "fig:panel7",
+      "metadata": {
+        "alt_text": "nats per decision. ignore flag 0.41744, transported 0.46461, fresh only 0.4533, recalibrated 0.383."
+      },
+      "generated_by": "scripts/illustrate.py"
+    }
+  ]
+}

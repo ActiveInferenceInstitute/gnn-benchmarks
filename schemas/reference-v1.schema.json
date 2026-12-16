@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://activeinferenceinstitute.github.io/gnn-benchmarks/schemas/reference-v1.schema.json",
+  "title": "Frozen GNN research reference receipt",
+  "description": "The evaluator also checks the exact case binding in cases.json, rejects duplicate JSON keys and compares numeric values.",
+  "type": "object",
+  "required": ["schema", "repository", "case", "stage", "source_sha256", "metrics"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": "gnn-research/reference-v1"},
+    "repository": {
+      "enum": [
+        "gnn-swarm-choice", "gnn-replication", "gnn-proof-repair", "gnn-ensemble-music",
+        "gnn-supply-chains", "gnn-transients", "gnn-ant-labor", "gnn-causal-discovery",
+        "gnn-transit", "gnn-precedent"
+      ]
+    },
+    "case": {
+      "enum": [
+        "01-swarm-choice", "02-replication", "03-proof-repair", "04-ensemble-music",
+        "05-supply-chains", "06-transients", "07-ant-labor", "08-causal-discovery",
+        "09-transit", "10-precedent"
+      ]
+    },
+    "stage": {"const": "synthetic"},
+    "source_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "metrics": {"type": "object"}
+  },
+  "if": {
+    "properties": {"repository": {"enum": ["gnn-swarm-choice", "gnn-replication", "gnn-proof-repair"]}}
+  },
+  "then": {"properties": {"metrics": {"$ref": "#/$defs/actionMetrics"}}},
+  "else": {"properties": {"metrics": {"$ref": "#/$defs/filterMetrics"}}},
+  "$defs": {
+    "actionMetrics": {
+      "required": ["repeat_net", "fresh_net", "stop_net"],
+      "additionalProperties": false,
+      "properties": {
+        "repeat_net": {"type": "number"},
+        "fresh_net": {"type": "number"},
+        "stop_net": {"type": "number"}
+      }
+    },
+    "filterMetrics": {
+      "required": ["first_posterior", "prediction", "last_posterior", "sequence_probability"],
+      "additionalProperties": false,
+      "properties": {
+        "first_posterior": {"type": "number"},
+        "prediction": {"type": "number"},
+        "last_posterior": {"type": "number"},
+        "sequence_probability": {"type": "number"}
+      }
+    }
+  }
+}

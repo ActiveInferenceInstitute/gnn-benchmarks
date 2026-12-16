@@ -1,0 +1,2816 @@
+{
+  "cases": {
+    "01-swarm-choice": {
+      "action_changes": 13,
+      "frozen": {
+        "copy": "63/100",
+        "tag_only_information_nats": 0.031315075778973994,
+        "tag_price_ceiling_nats": 0.024671303534025815,
+        "tagged_action": "repeat",
+        "tagged_information_nats": 0.099937691655072,
+        "untagged_action": "fresh",
+        "untagged_information_nats": 0.06862261587609801
+      },
+      "grid": [
+        {
+          "copy": "0",
+          "tag_only_information_nats": 0.0,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.2701018693380325,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.2701018693380325
+        },
+        {
+          "copy": "1/100",
+          "tag_only_information_nats": 0.0024676210718841407,
+          "tag_price_ceiling_nats": 0.0024676210718841407,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.26740085064465213,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.264933229572768
+        },
+        {
+          "copy": "1/50",
+          "tag_only_information_nats": 0.004802523518624091,
+          "tag_price_ceiling_nats": 0.004802523518624091,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.2646998319512718,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.2598973084326477
+        },
+        {
+          "copy": "3/100",
+          "tag_only_information_nats": 0.007013203382698341,
+          "tag_price_ceiling_nats": 0.007013203382698341,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.2619988132578915,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.25498560987519314
+        },
+        {
+          "copy": "1/25",
+          "tag_only_information_nats": 0.00910722016946508,
+          "tag_price_ceiling_nats": 0.00910722016946508,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.2592977945645112,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.2501905743950461
+        },
+        {
+          "copy": "1/20",
+          "tag_only_information_nats": 0.011091342528516707,
+          "tag_price_ceiling_nats": 0.011091342528516707,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.25659677587113083,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.24550543334261413
+        },
+        {
+          "copy": "3/50",
+          "tag_only_information_nats": 0.01297166521914489,
+          "tag_price_ceiling_nats": 0.01297166521914489,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.25389575717775054,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.24092409195860565
+        },
+        {
+          "copy": "7/100",
+          "tag_only_information_nats": 0.014753704105007565,
+          "tag_price_ceiling_nats": 0.014753704105007565,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.2511947384843702,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.23644103437936262
+        },
+        {
+          "copy": "2/25",
+          "tag_only_information_nats": 0.016442474106572208,
+          "tag_price_ceiling_nats": 0.016442474106572208,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.2484937197909899,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.23205124568441768
+        },
+        {
+          "copy": "9/100",
+          "tag_only_information_nats": 0.018042553769783976,
+          "tag_price_ceiling_nats": 0.018042553769783976,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.24579270109760953,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.22775014732782556
+        },
+        {
+          "copy": "1/10",
+          "tag_only_information_nats": 0.019558139205531178,
+          "tag_price_ceiling_nats": 0.019558139205531178,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.24309168240422924,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.22353354319869806
+        },
+        {
+          "copy": "11/100",
+          "tag_only_information_nats": 0.02099308950089812,
+          "tag_price_ceiling_nats": 0.02099308950089812,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.24039066371084888,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.21939757420995076
+        },
+        {
+          "copy": "3/25",
+          "tag_only_information_nats": 0.02235096522369867,
+          "tag_price_ceiling_nats": 0.02235096522369867,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.2376896450174686,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.21533867979376992
+        },
+        {
+          "copy": "13/100",
+          "tag_only_information_nats": 0.023635061285305264,
+          "tag_price_ceiling_nats": 0.023635061285305264,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.23498862632408826,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.211353565038783
+        },
+        {
+          "copy": "7/50",
+          "tag_only_information_nats": 0.024848435158526583,
+          "tag_price_ceiling_nats": 0.024848435158526583,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.23228760763070794,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.20743917247218135
+        },
+        {
+          "copy": "3/20",
+          "tag_only_information_nats": 0.025993931243145835,
+          "tag_price_ceiling_nats": 0.025993931243145835,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.22958658893732764,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.2035926576941818
+        },
+        {
+          "copy": "4/25",
+          "tag_only_information_nats": 0.027074202014761822,
+          "tag_price_ceiling_nats": 0.027074202014761822,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.22688557024394726,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.19981136822918544
+        },
+        {
+          "copy": "17/100",
+          "tag_only_information_nats": 0.028091726470722278,
+          "tag_price_ceiling_nats": 0.028091726470722278,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.22418455155056694,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.19609282507984466
+        },
+        {
+          "copy": "9/50",
+          "tag_only_information_nats": 0.029048826291497465,
+          "tag_price_ceiling_nats": 0.029048826291497465,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.2214835328571866,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.19243470656568915
+        },
+        {
+          "copy": "19/100",
+          "tag_only_information_nats": 0.029947680060468107,
+          "tag_price_ceiling_nats": 0.029947680060468107,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.21878251416380629,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.18883483410333818
+        },
+        {
+          "copy": "1/5",
+          "tag_only_information_nats": 0.0307903358251104,
+          "tag_price_ceiling_nats": 0.0307903358251104,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.216081495470426,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.1852911596453156
+        },
+        {
+          "copy": "21/100",
+          "tag_only_information_nats": 0.03157872223446456,
+          "tag_price_ceiling_nats": 0.03157872223446456,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.21338047677704566,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.1818017545425811
+        },
+        {
+          "copy": "11/50",
+          "tag_only_information_nats": 0.03231465844895792,
+          "tag_price_ceiling_nats": 0.03231465844895792,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.21067945808366534,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.17836479963470742
+        },
+        {
+          "copy": "23/100",
+          "tag_only_information_nats": 0.032999862987113965,
+          "tag_price_ceiling_nats": 0.032999862987113965,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.20797843939028499,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.17497857640317102
+        },
+        {
+          "copy": "6/25",
+          "tag_only_information_nats": 0.033635961647912355,
+          "tag_price_ceiling_nats": 0.033635961647912355,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.2052774206969047,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.17164145904899233
+        },
+        {
+          "copy": "1/4",
+          "tag_only_information_nats": 0.03422449462637947,
+          "tag_price_ceiling_nats": 0.03422449462637947,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.20257640200352436,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.1683519073771449
+        },
+        {
+          "copy": "13/50",
+          "tag_only_information_nats": 0.034766922922489646,
+          "tag_price_ceiling_nats": 0.034766922922489646,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.199875383310144,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.16510846038765437
+        },
+        {
+          "copy": "27/100",
+          "tag_only_information_nats": 0.03526463412891856,
+          "tag_price_ceiling_nats": 0.03526463412891856,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.1971743646167637,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.16190973048784513
+        },
+        {
+          "copy": "7/25",
+          "tag_only_information_nats": 0.035718947671060264,
+          "tag_price_ceiling_nats": 0.035718947671060264,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.1944733459233834,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.15875439825232313
+        },
+        {
+          "copy": "29/100",
+          "tag_only_information_nats": 0.03613111956254991,
+          "tag_price_ceiling_nats": 0.03613111956254991,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.19177232723000304,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.15564120766745312
+        },
+        {
+          "copy": "3/10",
+          "tag_only_information_nats": 0.03650234673096925,
+          "tag_price_ceiling_nats": 0.03650234673096925,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.1890713085366227,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.15256896180565346
+        },
+        {
+          "copy": "31/100",
+          "tag_only_information_nats": 0.03683377096117038,
+          "tag_price_ceiling_nats": 0.03683377096117038,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.18637028984324241,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.14953651888207203
+        },
+        {
+          "copy": "8/25",
+          "tag_only_information_nats": 0.037126482497513075,
+          "tag_price_ceiling_nats": 0.037126482497513075,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.1836692711498621,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.14654278865234902
+        },
+        {
+          "copy": "33/100",
+          "tag_only_information_nats": 0.037381523341066036,
+          "tag_price_ceiling_nats": 0.037381523341066036,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.18096825245648174,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.1435867291154157
+        },
+        {
+          "copy": "17/50",
+          "tag_only_information_nats": 0.03759989027335131,
+          "tag_price_ceiling_nats": 0.03759989027335131,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.17826723376310144,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.14066734348975013
+        },
+        {
+          "copy": "7/20",
+          "tag_only_information_nats": 0.03778253763436637,
+          "tag_price_ceiling_nats": 0.03778253763436637,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.1755662150697211,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.13778367743535472
+        },
+        {
+          "copy": "9/25",
+          "tag_only_information_nats": 0.03793037987930975,
+          "tag_price_ceiling_nats": 0.037930379879309736,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.17286519637634074,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.13493481649703098
+        },
+        {
+          "copy": "37/100",
+          "tag_only_information_nats": 0.03804429393558295,
+          "tag_price_ceiling_nats": 0.03804429393558294,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.17016417768296044,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.1321198837473775
+        },
+        {
+          "copy": "19/50",
+          "tag_only_information_nats": 0.038125121379163046,
+          "tag_price_ceiling_nats": 0.03812512137916303,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.1674631589895801,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.12933803761041707
+        },
+        {
+          "copy": "39/100",
+          "tag_only_information_nats": 0.038173670447294694,
+          "tag_price_ceiling_nats": 0.03817367044729468,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.1647621402961998,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.1265884698489051
+        },
+        {
+          "copy": "2/5",
+          "tag_only_information_nats": 0.038190717902577026,
+          "tag_price_ceiling_nats": 0.03819071790257701,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.1620611216028195,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.12387040370024247
+        },
+        {
+          "copy": "41/100",
+          "tag_only_information_nats": 0.03817701076188286,
+          "tag_price_ceiling_nats": 0.038177010761882846,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.15936010290943914,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.12118309214755628
+        },
+        {
+          "copy": "21/50",
+          "tag_only_information_nats": 0.0381332679021216,
+          "tag_price_ceiling_nats": 0.038133267902121584,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.1566590842160588,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.11852581631393722
+        },
+        {
+          "copy": "43/100",
+          "tag_only_information_nats": 0.038060181553592295,
+          "tag_price_ceiling_nats": 0.03806018155359228,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.1539580655226785,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.1158978839690862
+        },
+        {
+          "copy": "11/25",
+          "tag_only_information_nats": 0.037958418690574175,
+          "tag_price_ceiling_nats": 0.03795841869057416,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.15125704682929816,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.11329862813872399
+        },
+        {
+          "copy": "9/20",
+          "tag_only_information_nats": 0.0378286223278224,
+          "tag_price_ceiling_nats": 0.03782862232782239,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.14855602813591787,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.11072740580809547
+        },
+        {
+          "copy": "23/50",
+          "tag_only_information_nats": 0.03767141273077487,
+          "tag_price_ceiling_nats": 0.03767141273077486,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.14585500944253754,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.10818359671176267
+        },
+        {
+          "copy": "47/100",
+          "tag_only_information_nats": 0.03748738854651197,
+          "tag_price_ceiling_nats": 0.03748738854651196,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.1431539907491572,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.10566660220264522
+        },
+        {
+          "copy": "12/25",
+          "tag_only_information_nats": 0.03727712786183454,
+          "tag_price_ceiling_nats": 0.03727712786183453,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.14045297205577686,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.10317584419394232
+        },
+        {
+          "copy": "49/100",
+          "tag_only_information_nats": 0.037041189194220475,
+          "tag_price_ceiling_nats": 0.03704118919422046,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.13775195336239654,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.10071076416817606
+        },
+        {
+          "copy": "1/2",
+          "tag_only_information_nats": 0.03678011242088185,
+          "tag_price_ceiling_nats": 0.03678011242088185,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.13505093466901624,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.0982708222481344
+        },
+        {
+          "copy": "51/100",
+          "tag_only_information_nats": 0.0364944196506683,
+          "tag_price_ceiling_nats": 0.0364944196506683,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.1323499159756359,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.09585549632496759
+        },
+        {
+          "copy": "13/25",
+          "tag_only_information_nats": 0.03618461604312938,
+          "tag_price_ceiling_nats": 0.03618461604312938,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.1296488972822556,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.09346428123912622
+        },
+        {
+          "copy": "53/100",
+          "tag_only_information_nats": 0.03585119057866523,
+          "tag_price_ceiling_nats": 0.03585119057866523,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.12694787858887527,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.09109668801021004
+        },
+        {
+          "copy": "27/50",
+          "tag_only_information_nats": 0.03549461678335089,
+          "tag_price_ceiling_nats": 0.03549461678335089,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.12424685989549494,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.08875224311214405
+        },
+        {
+          "copy": "11/20",
+          "tag_only_information_nats": 0.035115353411707864,
+          "tag_price_ceiling_nats": 0.035115353411707864,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.12154584120211462,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.08643048779040675
+        },
+        {
+          "copy": "14/25",
+          "tag_only_information_nats": 0.03471384509041564,
+          "tag_price_ceiling_nats": 0.03471384509041564,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.1188448225087343,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.08413097741831865
+        },
+        {
+          "copy": "57/100",
+          "tag_only_information_nats": 0.03429052292570972,
+          "tag_price_ceiling_nats": 0.03429052292570972,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.11614380381535397,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.08185328088964425
+        },
+        {
+          "copy": "29/50",
+          "tag_only_information_nats": 0.03384580507697689,
+          "tag_price_ceiling_nats": 0.03384580507697689,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.11344278512197363,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.07959698004499674
+        },
+        {
+          "copy": "59/100",
+          "tag_only_information_nats": 0.033380097298858324,
+          "tag_price_ceiling_nats": 0.033380097298858324,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.1107417664285933,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.07736166912973498
+        },
+        {
+          "copy": "3/5",
+          "tag_only_information_nats": 0.03289379345398433,
+          "tag_price_ceiling_nats": 0.032774359614166804,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.108040747735213,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.07514695428122867
+        },
+        {
+          "copy": "61/100",
+          "tag_only_information_nats": 0.03238727599829125,
+          "tag_price_ceiling_nats": 0.03007334092078648,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.10533972904183267,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.07295245304354142
+        },
+        {
+          "copy": "31/50",
+          "tag_only_information_nats": 0.03186091644072267,
+          "tag_price_ceiling_nats": 0.027372322227406154,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.10263871034845234,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.07077779390772967
+        },
+        {
+          "copy": "63/100",
+          "tag_only_information_nats": 0.031315075778973994,
+          "tag_price_ceiling_nats": 0.024671303534025815,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.099937691655072,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.06862261587609801
+        },
+        {
+          "copy": "16/25",
+          "tag_only_information_nats": 0.030750104912812423,
+          "tag_price_ceiling_nats": 0.021970284840645504,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.0972366729616917,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.06648656804887927
+        },
+        {
+          "copy": "13/20",
+          "tag_only_information_nats": 0.030166345036390124,
+          "tag_price_ceiling_nats": 0.019269266147265166,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.09453565426831136,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.06436930923192123
+        },
+        {
+          "copy": "33/50",
+          "tag_only_information_nats": 0.029564128010860516,
+          "tag_price_ceiling_nats": 0.016568247453884855,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.09183463557493105,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.06227050756407053
+        },
+        {
+          "copy": "67/100",
+          "tag_only_information_nats": 0.028943776718512823,
+          "tag_price_ceiling_nats": 0.01386722876050453,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.08913361688155072,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0601898401630379
+        },
+        {
+          "copy": "17/25",
+          "tag_only_information_nats": 0.02830560539954821,
+          "tag_price_ceiling_nats": 0.011166210067124177,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.08643259818817037,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.058126992788622156
+        },
+        {
+          "copy": "69/100",
+          "tag_only_information_nats": 0.027649919972545164,
+          "tag_price_ceiling_nats": 0.008465191373743866,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.08373157949479006,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.05608165952224489
+        },
+        {
+          "copy": "7/10",
+          "tag_only_information_nats": 0.02697701833958041,
+          "tag_price_ceiling_nats": 0.005764172680363555,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.08103056080140975,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.054053542461829335
+        },
+        {
+          "copy": "71/100",
+          "tag_only_information_nats": 0.02628719067690967,
+          "tag_price_ceiling_nats": 0.0030631539869832164,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.0783295421080294,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.05204235143111974
+        },
+        {
+          "copy": "18/25",
+          "tag_only_information_nats": 0.025580719712046965,
+          "tag_price_ceiling_nats": 0.00036213529360289154,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.07562852341464908,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.05004780370260212
+        },
+        {
+          "copy": "73/100",
+          "tag_only_information_nats": 0.024857880988022274,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.07292750472126877,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0480696237332465
+        },
+        {
+          "copy": "37/50",
+          "tag_only_information_nats": 0.024118943115546763,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.07022648602788843,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.04610754291234167
+        },
+        {
+          "copy": "3/4",
+          "tag_only_information_nats": 0.023364168013765417,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.06752546733450812,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.044161299320742704
+        },
+        {
+          "copy": "19/25",
+          "tag_only_information_nats": 0.022593811140229736,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.0648244486411278,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.04223063750089806
+        },
+        {
+          "copy": "77/100",
+          "tag_only_information_nats": 0.02180812171068304,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.06212342994774747,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.04031530823706443
+        },
+        {
+          "copy": "39/50",
+          "tag_only_information_nats": 0.021007342909213654,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.05942241125436715,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.03841506834515349
+        },
+        {
+          "copy": "79/100",
+          "tag_only_information_nats": 0.020191712089292095,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.056721392560986815,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.03652968047169472
+        },
+        {
+          "copy": "4/5",
+          "tag_only_information_nats": 0.0193614609661783,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.0540203738676065,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.034658912901428196
+        },
+        {
+          "copy": "81/100",
+          "tag_only_information_nats": 0.018516815801154038,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.05131935517422617,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.032802539373072134
+        },
+        {
+          "copy": "41/50",
+          "tag_only_information_nats": 0.01765799757800527,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.04861833648084585,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.030960338902840577
+        },
+        {
+          "copy": "83/100",
+          "tag_only_information_nats": 0.016785222172156063,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.04591731778746552,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.02913209561530946
+        },
+        {
+          "copy": "21/25",
+          "tag_only_information_nats": 0.01589870051282736,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.043216299094085184,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.027317598581257825
+        },
+        {
+          "copy": "17/20",
+          "tag_only_information_nats": 0.014998638738576014,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.04051528040070487,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.02551664166212886
+        },
+        {
+          "copy": "43/50",
+          "tag_only_information_nats": 0.014085238346543662,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.03781426170732454,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.02372902336078088
+        },
+        {
+          "copy": "87/100",
+          "tag_only_information_nats": 0.013158696335726815,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.035113243013944216,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0219545466782174
+        },
+        {
+          "copy": "22/25",
+          "tag_only_information_nats": 0.01221920534456472,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.0324122243205639,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.020193018975999177
+        },
+        {
+          "copy": "89/100",
+          "tag_only_information_nats": 0.011266953783119024,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.029711205627183573,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.01844425184406455
+        },
+        {
+          "copy": "9/10",
+          "tag_only_information_nats": 0.010302125960105286,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.02701018693380325,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.016708060973697963
+        },
+        {
+          "copy": "91/100",
+          "tag_only_information_nats": 0.009324902205025621,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.024309168240422924,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.014984266035397303
+        },
+        {
+          "copy": "23/25",
+          "tag_only_information_nats": 0.008335458985629433,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.021608149547042592,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.01327269056141316
+        },
+        {
+          "copy": "93/100",
+          "tag_only_information_nats": 0.007333969020925743,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.01890713085366227,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.011573161832736528
+        },
+        {
+          "copy": "47/50",
+          "tag_only_information_nats": 0.00632060138994979,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.01620611216028195,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.00988551077033216
+        },
+        {
+          "copy": "19/20",
+          "tag_only_information_nats": 0.005295521636482593,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.013505093466901624,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.008209571830419031
+        },
+        {
+          "copy": "24/25",
+          "tag_only_information_nats": 0.004258891869905515,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.010804074773521296,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.006545182903615781
+        },
+        {
+          "copy": "97/100",
+          "tag_only_information_nats": 0.003210870862366152,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.008103056080140975,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.004892185217774823
+        },
+        {
+          "copy": "49/50",
+          "tag_only_information_nats": 0.0021516141424201994,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.005402037386760648,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0032504232443404486
+        },
+        {
+          "copy": "99/100",
+          "tag_only_information_nats": 0.001081274085305891,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.002701018693380324,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.001619744608074433
+        },
+        {
+          "copy": "1",
+          "tag_only_information_nats": 0.0,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.0,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0
+        }
+      ],
+      "maximum_tag_information": {
+        "copy": "2/5",
+        "tag_only_information_nats": 0.038190717902577026,
+        "tag_price_ceiling_nats": 0.03819071790257701,
+        "tagged_action": "repeat",
+        "tagged_information_nats": 0.1620611216028195,
+        "untagged_action": "repeat",
+        "untagged_information_nats": 0.12387040370024247
+      }
+    },
+    "02-replication": {
+      "action_changes": 5,
+      "frozen": {
+        "copy": "12/25",
+        "tag_only_information_nats": 0.02240998162997216,
+        "tag_price_ceiling_nats": 0.0,
+        "tagged_action": "fresh",
+        "tagged_information_nats": 0.07968978906812849,
+        "untagged_action": "fresh",
+        "untagged_information_nats": 0.057279807438156326
+      },
+      "grid": [
+        {
+          "copy": "0",
+          "tag_only_information_nats": 0.0,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.1532495943617856,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.1532495943617856
+        },
+        {
+          "copy": "1/100",
+          "tag_only_information_nats": 0.0013523086576328336,
+          "tag_price_ceiling_nats": 0.0013523086576328613,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.1517170984181677,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.15036478976053486
+        },
+        {
+          "copy": "1/50",
+          "tag_only_information_nats": 0.002645797029399599,
+          "tag_price_ceiling_nats": 0.002645797029399599,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.15018460247454984,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.14753880544515025
+        },
+        {
+          "copy": "3/100",
+          "tag_only_information_nats": 0.0038827377876220204,
+          "tag_price_ceiling_nats": 0.0038827377876219926,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.14865210653093197,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.14476936874330995
+        },
+        {
+          "copy": "1/25",
+          "tag_only_information_nats": 0.005065267428642106,
+          "tag_price_ceiling_nats": 0.005065267428642106,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.14711961058731415,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.14205434315867205
+        },
+        {
+          "copy": "1/20",
+          "tag_only_information_nats": 0.006195397581037293,
+          "tag_price_ceiling_nats": 0.006195397581037307,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.14558711464369625,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.13939171706265896
+        },
+        {
+          "copy": "3/50",
+          "tag_only_information_nats": 0.007275025110770106,
+          "tag_price_ceiling_nats": 0.007275025110770092,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.1440546187000784,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.1367795935893083
+        },
+        {
+          "copy": "7/100",
+          "tag_only_information_nats": 0.008305941178610554,
+          "tag_price_ceiling_nats": 0.00830594117861054,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.14252212275646053,
+          "untagged_action": "repeat",
+          "untagged_information_nats": 0.13421618157784998
+        },
+        {
+          "copy": "2/25",
+          "tag_only_information_nats": 0.009289839381726894,
+          "tag_price_ceiling_nats": 0.007471683067422755,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.14098962681284272,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.13169978743111582
+        },
+        {
+          "copy": "9/100",
+          "tag_only_information_nats": 0.010228323091920288,
+          "tag_price_ceiling_nats": 0.0059391871238048954,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.13945713086922484,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.12922880777730456
+        },
+        {
+          "copy": "1/10",
+          "tag_only_information_nats": 0.011122912086818204,
+          "tag_price_ceiling_nats": 0.004406691180187022,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.13792463492560697,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.12680172283878877
+        },
+        {
+          "copy": "11/100",
+          "tag_only_information_nats": 0.011975048556822201,
+          "tag_price_ceiling_nats": 0.0028741952365692047,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.13639213898198915,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.12441709042516695
+        },
+        {
+          "copy": "3/25",
+          "tag_only_information_nats": 0.01278610255925143,
+          "tag_price_ceiling_nats": 0.0013416992929513316,
+          "tagged_action": "repeat",
+          "tagged_information_nats": 0.13485964303837128,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.12207354047911985
+        },
+        {
+          "copy": "13/100",
+          "tag_only_information_nats": 0.013557376981544467,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.13332714709475343,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.11976977011320897
+        },
+        {
+          "copy": "7/50",
+          "tag_only_information_nats": 0.014290112067266159,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.1317946511511356,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.11750453908386943
+        },
+        {
+          "copy": "3/20",
+          "tag_only_information_nats": 0.014985489551769454,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.13026215520751772,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.11527666565574826
+        },
+        {
+          "copy": "4/25",
+          "tag_only_information_nats": 0.015644636448470348,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.12872965926389984,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.1130850228154295
+        },
+        {
+          "copy": "17/100",
+          "tag_only_information_nats": 0.016268628521655212,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.12719716332028203,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.11092853479862681
+        },
+        {
+          "copy": "9/50",
+          "tag_only_information_nats": 0.016858493477402675,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.12566466737666415,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.10880617389926148
+        },
+        {
+          "copy": "19/100",
+          "tag_only_information_nats": 0.017415213900469115,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.1241321714330463,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.10671695753257719
+        },
+        {
+          "copy": "1/5",
+          "tag_only_information_nats": 0.017939729961754122,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.12259967548942843,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.10465994552767431
+        },
+        {
+          "copy": "21/100",
+          "tag_only_information_nats": 0.018432941918162138,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.12106717954581059,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.10263423762764845
+        },
+        {
+          "copy": "11/50",
+          "tag_only_information_nats": 0.018895712424237862,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.11953468360219272,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.10063897117795485
+        },
+        {
+          "copy": "23/100",
+          "tag_only_information_nats": 0.019328868672828695,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.11800218765857487,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.09867331898574618
+        },
+        {
+          "copy": "6/25",
+          "tag_only_information_nats": 0.019733204380168748,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.116469691714957,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.09673648733478825
+        },
+        {
+          "copy": "1/4",
+          "tag_only_information_nats": 0.02010948162914858,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.11493719577133915,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.09482771414219057
+        },
+        {
+          "copy": "13/50",
+          "tag_only_information_nats": 0.020458432583104036,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.1134046998277213,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.09294626724461727
+        },
+        {
+          "copy": "27/100",
+          "tag_only_information_nats": 0.020780761081197127,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.11187220388410342,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.09109144280290629
+        },
+        {
+          "copy": "7/25",
+          "tag_only_information_nats": 0.021077144125345892,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.11033970794048559,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0892625638151397
+        },
+        {
+          "copy": "29/100",
+          "tag_only_information_nats": 0.021348233267677263,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.10880721199686771,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.08745897872919045
+        },
+        {
+          "copy": "3/10",
+          "tag_only_information_nats": 0.021594655906604365,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.10727471605324988,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.08568006014664552
+        },
+        {
+          "copy": "31/100",
+          "tag_only_information_nats": 0.02181701649884961,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.10574222010963201,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0839252036107824
+        },
+        {
+          "copy": "8/25",
+          "tag_only_information_nats": 0.022015897694049616,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.10420972416601416,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.08219382647196455
+        },
+        {
+          "copy": "33/100",
+          "tag_only_information_nats": 0.022191861397958687,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.10267722822239629,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0804853668244376
+        },
+        {
+          "copy": "17/50",
+          "tag_only_information_nats": 0.022345449769716863,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.10114473227877846,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0787992825090616
+        },
+        {
+          "copy": "7/20",
+          "tag_only_information_nats": 0.0224771861581588,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.09961223633516059,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.07713505017700178
+        },
+        {
+          "copy": "9/25",
+          "tag_only_information_nats": 0.022587575981695154,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.09807974039154276,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0754921644098476
+        },
+        {
+          "copy": "37/100",
+          "tag_only_information_nats": 0.02267710755590313,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.09654724444792487,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.07387013689202174
+        },
+        {
+          "copy": "19/50",
+          "tag_only_information_nats": 0.022746252872605302,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.09501474850430704,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.07226849563170173
+        },
+        {
+          "copy": "39/100",
+          "tag_only_information_nats": 0.02279546833389505,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.09348225256068918,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.07068678422679413
+        },
+        {
+          "copy": "2/5",
+          "tag_only_information_nats": 0.022825195444275456,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.09194975661707132,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.06912456117279586
+        },
+        {
+          "copy": "41/100",
+          "tag_only_information_nats": 0.02283586146381808,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.09041726067345346,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.06758139920963538
+        },
+        {
+          "copy": "21/50",
+          "tag_only_information_nats": 0.022827880025010183,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.08888476472983561,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.06605688470482543
+        },
+        {
+          "copy": "43/100",
+          "tag_only_information_nats": 0.02280165171574229,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.08735226878621775,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.06455061707047546
+        },
+        {
+          "copy": "11/25",
+          "tag_only_information_nats": 0.02275756463069671,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.08581977284259991,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0630622082119032
+        },
+        {
+          "copy": "9/20",
+          "tag_only_information_nats": 0.022695994893215395,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.08428727689898205,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.061591282005766655
+        },
+        {
+          "copy": "23/50",
+          "tag_only_information_nats": 0.022617307149569242,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.0827547809553642,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.06013747380579496
+        },
+        {
+          "copy": "47/100",
+          "tag_only_information_nats": 0.022521855037399653,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.08122228501174633,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.05870042997434668
+        },
+        {
+          "copy": "12/25",
+          "tag_only_information_nats": 0.02240998162997216,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.07968978906812849,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.057279807438156326
+        },
+        {
+          "copy": "49/100",
+          "tag_only_information_nats": 0.02228201985775903,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.07815729312451063,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.055875273266751596
+        },
+        {
+          "copy": "1/2",
+          "tag_only_information_nats": 0.0221382929087532,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.0766247971808928,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.054486504272139594
+        },
+        {
+          "copy": "51/100",
+          "tag_only_information_nats": 0.02197911460881797,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.07509230123727492,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.05311318662845695
+        },
+        {
+          "copy": "13/25",
+          "tag_only_information_nats": 0.02180478978328005,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.07355980529365708,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.05175501551037703
+        },
+        {
+          "copy": "53/100",
+          "tag_only_information_nats": 0.021615614600887047,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.0720273093500392,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.05041169474915216
+        },
+        {
+          "copy": "27/50",
+          "tag_only_information_nats": 0.021411876901174166,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.07049481340642136,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.04908293650524719
+        },
+        {
+          "copy": "11/20",
+          "tag_only_information_nats": 0.02119385650621005,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.06896231746280349,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.047768460956593435
+        },
+        {
+          "copy": "14/25",
+          "tag_only_information_nats": 0.020961825517625765,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.06742982151918564,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.046467996001559875
+        },
+        {
+          "copy": "57/100",
+          "tag_only_information_nats": 0.020716048599768395,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.0658973255755678,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0451812769757994
+        },
+        {
+          "copy": "29/50",
+          "tag_only_information_nats": 0.020456783249767033,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.06436482963194992,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.04390804638218289
+        },
+        {
+          "copy": "59/100",
+          "tag_only_information_nats": 0.020184280055240887,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.06283233368833208,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.04264805363309119
+        },
+        {
+          "copy": "3/5",
+          "tag_only_information_nats": 0.019898782940338658,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.06129983774471422,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.04140105480437556
+        },
+        {
+          "copy": "61/100",
+          "tag_only_information_nats": 0.01960052940074563,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.05976734180109636,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.04016681240035073
+        },
+        {
+          "copy": "31/50",
+          "tag_only_information_nats": 0.019289750728260537,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.0582348458574785,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.03894509512921796
+        },
+        {
+          "copy": "63/100",
+          "tag_only_information_nats": 0.01896667222549983,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.05670234991386065,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.03773567768836082
+        },
+        {
+          "copy": "16/25",
+          "tag_only_information_nats": 0.018631513411258495,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.055169853970242794,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0365383405589843
+        },
+        {
+          "copy": "13/20",
+          "tag_only_information_nats": 0.018284488217015685,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.05363735802662494,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.03535286980960926
+        },
+        {
+          "copy": "33/50",
+          "tag_only_information_nats": 0.01792580517505049,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.05210486208300708,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.03417905690795659
+        },
+        {
+          "copy": "67/100",
+          "tag_only_information_nats": 0.01755566759859939,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.05057236613938923,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.03301669854078984
+        },
+        {
+          "copy": "17/25",
+          "tag_only_information_nats": 0.01717427375446306,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.04903987019577138,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.03186559644130832
+        },
+        {
+          "copy": "69/100",
+          "tag_only_information_nats": 0.01678181702844651,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.04750737425215352,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.03072555722370701
+        },
+        {
+          "copy": "7/10",
+          "tag_only_information_nats": 0.016378486083990288,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.04597487830853566,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.02959639222454537
+        },
+        {
+          "copy": "71/100",
+          "tag_only_information_nats": 0.01596446501433356,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.04444238236491781,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.028477917350584248
+        },
+        {
+          "copy": "18/25",
+          "tag_only_information_nats": 0.01553993348852633,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.042909886421299955,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.027369952932773625
+        },
+        {
+          "copy": "73/100",
+          "tag_only_information_nats": 0.015105066891592866,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.0413773904776821,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.026272323586089236
+        },
+        {
+          "copy": "37/50",
+          "tag_only_information_nats": 0.01466003645912799,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.03984489453406424,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.025184858074936253
+        },
+        {
+          "copy": "3/4",
+          "tag_only_information_nats": 0.014205009406594048,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.0383123985904464,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.02410738918385235
+        },
+        {
+          "copy": "19/25",
+          "tag_only_information_nats": 0.013740149053570776,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.03677990264682854,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.023039753593257762
+        },
+        {
+          "copy": "77/100",
+          "tag_only_information_nats": 0.01326561494319536,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.03524740670321068,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.02198179176001532
+        },
+        {
+          "copy": "39/50",
+          "tag_only_information_nats": 0.012781562957018478,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.03371491075959282,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.020933347802574342
+        },
+        {
+          "copy": "79/100",
+          "tag_only_information_nats": 0.012288145425487756,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.03218241481597496,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.019894269390487204
+        },
+        {
+          "copy": "4/5",
+          "tag_only_information_nats": 0.011785511234259555,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.03064991887235711,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.018864407638097554
+        },
+        {
+          "copy": "81/100",
+          "tag_only_information_nats": 0.01127380592653033,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.02911742292873925,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.01784361700220892
+        },
+        {
+          "copy": "41/50",
+          "tag_only_information_nats": 0.010753171801566687,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.027584926985121397,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.01683175518355471
+        },
+        {
+          "copy": "83/100",
+          "tag_only_information_nats": 0.010223748009602813,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.02605243104150354,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.015828683031900728
+        },
+        {
+          "copy": "21/25",
+          "tag_only_information_nats": 0.009685670643270671,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.02451993509788569,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.014834264454615017
+        },
+        {
+          "copy": "17/20",
+          "tag_only_information_nats": 0.009139072825711867,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.02298743915426783,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.013848366328555963
+        },
+        {
+          "copy": "43/50",
+          "tag_only_information_nats": 0.008584084795518154,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.021454943210649977,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.012870858415131824
+        },
+        {
+          "copy": "87/100",
+          "tag_only_information_nats": 0.008020833988639014,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.01992244726703212,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.011901613278393107
+        },
+        {
+          "copy": "22/25",
+          "tag_only_information_nats": 0.007449445117383885,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.01838995132341427,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.010940506206030385
+        },
+        {
+          "copy": "89/100",
+          "tag_only_information_nats": 0.0068700402466476355,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.01685745537979641,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.009987415133148774
+        },
+        {
+          "copy": "9/10",
+          "tag_only_information_nats": 0.006282738867471828,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.015324959436178554,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.009042220568706726
+        },
+        {
+          "copy": "91/100",
+          "tag_only_information_nats": 0.005687657968058271,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.013792463492560698,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.008104805524502427
+        },
+        {
+          "copy": "23/25",
+          "tag_only_information_nats": 0.005084912102338769,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.012259967548942844,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.007175055446604075
+        },
+        {
+          "copy": "93/100",
+          "tag_only_information_nats": 0.004474613456202158,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.010727471605324989,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.00625285814912283
+        },
+        {
+          "copy": "47/50",
+          "tag_only_information_nats": 0.0038568719114771563,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.009194975661707135,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.005338103750229978
+        },
+        {
+          "copy": "19/20",
+          "tag_only_information_nats": 0.003231795107760011,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.007662479718089277,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.004430684610329266
+        },
+        {
+          "copy": "24/25",
+          "tag_only_information_nats": 0.0025994885021755738,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.006129983774471422,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0035304952722958484
+        },
+        {
+          "copy": "97/100",
+          "tag_only_information_nats": 0.00196005542715554,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.004597487830853567,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.002637432403698027
+        },
+        {
+          "copy": "49/50",
+          "tag_only_information_nats": 0.0013135971463108583,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.003064991887235711,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0017513947409248528
+        },
+        {
+          "copy": "99/100",
+          "tag_only_information_nats": 0.0006602129084767602,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.0015324959436178555,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0008722830351410954
+        },
+        {
+          "copy": "1",
+          "tag_only_information_nats": 0.0,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.0,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0
+        }
+      ],
+      "maximum_tag_information": {
+        "copy": "41/100",
+        "tag_only_information_nats": 0.02283586146381808,
+        "tag_price_ceiling_nats": 0.0,
+        "tagged_action": "fresh",
+        "tagged_information_nats": 0.09041726067345346,
+        "untagged_action": "fresh",
+        "untagged_information_nats": 0.06758139920963538
+      }
+    },
+    "03-proof-repair": {
+      "action_changes": 0,
+      "frozen": {
+        "copy": "4/5",
+        "tag_only_information_nats": 0.01079107571255598,
+        "tag_price_ceiling_nats": 0.0,
+        "tagged_action": "fresh",
+        "tagged_information_nats": 0.02438072462735926,
+        "untagged_action": "fresh",
+        "untagged_information_nats": 0.013589648914803281
+      },
+      "grid": [
+        {
+          "copy": "0",
+          "tag_only_information_nats": 0.0,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.12190362313679627,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.12190362313679627
+        },
+        {
+          "copy": "1/100",
+          "tag_only_information_nats": 0.0014511768788048884,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.12068458690542831,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.11923341002662342
+        },
+        {
+          "copy": "1/50",
+          "tag_only_information_nats": 0.0028274326848129333,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.11946555067406035,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.11663811798924742
+        },
+        {
+          "copy": "3/100",
+          "tag_only_information_nats": 0.0041325923998898895,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.11824651444269241,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.11411392204280252
+        },
+        {
+          "copy": "1/25",
+          "tag_only_information_nats": 0.005370191314039985,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.11702747821132443,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.11165728689728445
+        },
+        {
+          "copy": "1/20",
+          "tag_only_information_nats": 0.00654350463859861,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.11580844197995646,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.10926493734135785
+        },
+        {
+          "copy": "3/50",
+          "tag_only_information_nats": 0.007655573299131149,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.11458940574858849,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.10693383244945734
+        },
+        {
+          "copy": "7/100",
+          "tag_only_information_nats": 0.008709226500686756,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.11337036951722052,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.10466114301653376
+        },
+        {
+          "copy": "2/25",
+          "tag_only_information_nats": 0.009707101551290218,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.1121513332858526,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.10244423173456238
+        },
+        {
+          "copy": "9/100",
+          "tag_only_information_nats": 0.01065166134456394,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.11093229705448462,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.10028063570992068
+        },
+        {
+          "copy": "1/10",
+          "tag_only_information_nats": 0.011545209834216613,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.10971326082311665,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.09816805098890004
+        },
+        {
+          "copy": "11/100",
+          "tag_only_information_nats": 0.012389905778117355,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.10849422459174866,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.09610431881363131
+        },
+        {
+          "copy": "3/25",
+          "tag_only_information_nats": 0.01318777498496948,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.10727518836038076,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.09408741337541128
+        },
+        {
+          "copy": "13/100",
+          "tag_only_information_nats": 0.013940721260066485,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.10605615212901276,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.09211543086894627
+        },
+        {
+          "copy": "7/50",
+          "tag_only_information_nats": 0.01465053621657815,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.10483711589764479,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.09018657968106664
+        },
+        {
+          "copy": "3/20",
+          "tag_only_information_nats": 0.015318908094000716,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.10361807966627684,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.08829917157227613
+        },
+        {
+          "copy": "4/25",
+          "tag_only_information_nats": 0.015947429704793167,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.10239904343490885,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.08645161373011569
+        },
+        {
+          "copy": "17/100",
+          "tag_only_information_nats": 0.016537605613022463,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.1011800072035409,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.08464240159051843
+        },
+        {
+          "copy": "9/50",
+          "tag_only_information_nats": 0.017090858634419476,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.09996097097217295,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.08287011233775347
+        },
+        {
+          "copy": "19/100",
+          "tag_only_information_nats": 0.017608535735108607,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.09874193474080498,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.08113339900569637
+        },
+        {
+          "copy": "1/5",
+          "tag_only_information_nats": 0.018091913396010836,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.09752289850943704,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.07943098511342621
+        },
+        {
+          "copy": "21/100",
+          "tag_only_information_nats": 0.01854220250120553,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.09630386227806906,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.07776165977686353
+        },
+        {
+          "copy": "11/50",
+          "tag_only_information_nats": 0.018960552801121536,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.09508482604670108,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.07612427324557955
+        },
+        {
+          "copy": "23/100",
+          "tag_only_information_nats": 0.0193480569950773,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.09386578981533314,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.07451773282025584
+        },
+        {
+          "copy": "6/25",
+          "tag_only_information_nats": 0.019705754472251452,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.09264675358396515,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0729409991117137
+        },
+        {
+          "copy": "1/4",
+          "tag_only_information_nats": 0.020034634745480423,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.0914277173525972,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.07139308260711677
+        },
+        {
+          "copy": "13/50",
+          "tag_only_information_nats": 0.020335640608234395,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.09020868112122926,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.06987304051299487
+        },
+        {
+          "copy": "27/100",
+          "tag_only_information_nats": 0.020609671041622424,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.08898964488986127,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.06837997384823885
+        },
+        {
+          "copy": "7/25",
+          "tag_only_information_nats": 0.020857583895237064,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.08777060865849332,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.06691302476325625
+        },
+        {
+          "copy": "29/100",
+          "tag_only_information_nats": 0.021080198362997918,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.08655157242712534,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.06547137406412742
+        },
+        {
+          "copy": "3/10",
+          "tag_only_information_nats": 0.02127829727284676,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.08533253619575738,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.06405423892291062
+        },
+        {
+          "copy": "31/100",
+          "tag_only_information_nats": 0.02145262920711745,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.08411349996438942,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.06266087075727197
+        },
+        {
+          "copy": "8/25",
+          "tag_only_information_nats": 0.021603910468631894,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.08289446373302148,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.061290553264389584
+        },
+        {
+          "copy": "33/100",
+          "tag_only_information_nats": 0.021732826906010062,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.08167542750165352,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.05994260059564346
+        },
+        {
+          "copy": "17/50",
+          "tag_only_information_nats": 0.021840035610305814,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.08045639127028555,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.05861635565997973
+        },
+        {
+          "copy": "7/20",
+          "tag_only_information_nats": 0.021926166493862448,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.07923735503891757,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.057311188545055125
+        },
+        {
+          "copy": "9/25",
+          "tag_only_information_nats": 0.02199182376120721,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.07801831880754963,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.05602649504634242
+        },
+        {
+          "copy": "37/100",
+          "tag_only_information_nats": 0.022037587280847065,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.07679928257618165,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.05476169529533459
+        },
+        {
+          "copy": "19/50",
+          "tag_only_information_nats": 0.022064013865978595,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.0755802463448137,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0535162324788351
+        },
+        {
+          "copy": "39/100",
+          "tag_only_information_nats": 0.022071638471370024,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.07436121011344572,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0522895716420757
+        },
+        {
+          "copy": "2/5",
+          "tag_only_information_nats": 0.022060975312997597,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.07314217388207778,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.05108119856908018
+        },
+        {
+          "copy": "41/100",
+          "tag_only_information_nats": 0.022032518916414362,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.07192313765070982,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.049890618734295455
+        },
+        {
+          "copy": "21/50",
+          "tag_only_information_nats": 0.021986745099292576,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.07070410141934183,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.048717356320049254
+        },
+        {
+          "copy": "43/100",
+          "tag_only_information_nats": 0.021924111893092693,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.06948506518797389,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.04756095329488119
+        },
+        {
+          "copy": "11/25",
+          "tag_only_information_nats": 0.021845060408379274,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.06826602895660593,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.04642096854822665
+        },
+        {
+          "copy": "9/20",
+          "tag_only_information_nats": 0.021750015647912957,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.06704699272523794,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.04529697707732498
+        },
+        {
+          "copy": "23/50",
+          "tag_only_information_nats": 0.021639387271292658,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.06582795649387,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.044188569222577335
+        },
+        {
+          "copy": "47/100",
+          "tag_only_information_nats": 0.02151357031460601,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.06460892026250203,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.043095349947896024
+        },
+        {
+          "copy": "12/25",
+          "tag_only_information_nats": 0.021372945868257547,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.06338988403113407,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.04201693816287653
+        },
+        {
+          "copy": "49/100",
+          "tag_only_information_nats": 0.02121788171588397,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.0621708477997661,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.04095296608388213
+        },
+        {
+          "copy": "1/2",
+          "tag_only_information_nats": 0.02104873293702894,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.060951811568398136,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.039903078631369195
+        },
+        {
+          "copy": "51/100",
+          "tag_only_information_nats": 0.020865842476038184,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.059732775337030176,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.03886693286099199
+        },
+        {
+          "copy": "13/25",
+          "tag_only_information_nats": 0.020669541679437874,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.05851373910566222,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.037844197426224344
+        },
+        {
+          "copy": "53/100",
+          "tag_only_information_nats": 0.02046015080388526,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.057294702874294244,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.036834552070408984
+        },
+        {
+          "copy": "27/50",
+          "tag_only_information_nats": 0.02023797949661814,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.0560756666429263,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.03583768714630816
+        },
+        {
+          "copy": "11/20",
+          "tag_only_information_nats": 0.020003327250181703,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.054856630411558326,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.03485330316137662
+        },
+        {
+          "copy": "14/25",
+          "tag_only_information_nats": 0.019756483833080166,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.05363759418019038,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.033881110347110215
+        },
+        {
+          "copy": "57/100",
+          "tag_only_information_nats": 0.019497729697873993,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.05241855794882239,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0329208282509484
+        },
+        {
+          "copy": "29/50",
+          "tag_only_information_nats": 0.019227336368135256,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.05119952171745443,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.03197218534931917
+        },
+        {
+          "copy": "59/100",
+          "tag_only_information_nats": 0.018945566805567887,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.049980485486086475,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.031034918680518588
+        },
+        {
+          "copy": "3/5",
+          "tag_only_information_nats": 0.018652675758506945,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.04876144925471852,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.030108773496211577
+        },
+        {
+          "copy": "61/100",
+          "tag_only_information_nats": 0.01834891009292503,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.04754241302335054,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.029193502930425514
+        },
+        {
+          "copy": "31/50",
+          "tag_only_information_nats": 0.01803450910699177,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.046323376791982576,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.028288867684990806
+        },
+        {
+          "copy": "63/100",
+          "tag_only_information_nats": 0.017709704830163306,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.04510434056061463,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.027394635730451325
+        },
+        {
+          "copy": "16/25",
+          "tag_only_information_nats": 0.017374722307708052,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.04388530432924666,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.026510582021538606
+        },
+        {
+          "copy": "13/20",
+          "tag_only_information_nats": 0.017029779871514893,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.04266626809787869,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.025636488226363798
+        },
+        {
+          "copy": "33/50",
+          "tag_only_information_nats": 0.016675089397972003,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.04144723186651074,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.024772142468538736
+        },
+        {
+          "copy": "67/100",
+          "tag_only_information_nats": 0.016310856553652227,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.04022819563514277,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.023917339081490546
+        },
+        {
+          "copy": "17/25",
+          "tag_only_information_nats": 0.01593728102949282,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.039009159403774814,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.023071878374281995
+        },
+        {
+          "copy": "69/100",
+          "tag_only_information_nats": 0.015554556764109675,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.03779012317240685,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.022235566408297172
+        },
+        {
+          "copy": "7/10",
+          "tag_only_information_nats": 0.015162872156848983,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.03657108694103889,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.021408214784189906
+        },
+        {
+          "copy": "71/100",
+          "tag_only_information_nats": 0.014762410271136079,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.035352050709670915,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.020589640438534836
+        },
+        {
+          "copy": "18/25",
+          "tag_only_information_nats": 0.014353349028649029,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.03413301447830296,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.019779665449653934
+        },
+        {
+          "copy": "73/100",
+          "tag_only_information_nats": 0.013935861394808756,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.032913978246935,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.01897811685212624
+        },
+        {
+          "copy": "37/50",
+          "tag_only_information_nats": 0.013510115556048544,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.03169494201556704,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.018184826459518494
+        },
+        {
+          "copy": "3/4",
+          "tag_only_information_nats": 0.013076275089296388,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.030475905784199068,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.01739963069490268
+        },
+        {
+          "copy": "19/25",
+          "tag_only_information_nats": 0.012634499124077131,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.02925686955283111,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.016622370428753978
+        },
+        {
+          "copy": "77/100",
+          "tag_only_information_nats": 0.012184942497616723,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.02803783332146315,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.015852890823846427
+        },
+        {
+          "copy": "39/50",
+          "tag_only_information_nats": 0.01172775590330788,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.02681879709009519,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.01509104118678731
+        },
+        {
+          "copy": "79/100",
+          "tag_only_information_nats": 0.011263086032874875,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.025599760858727214,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.014336674825852339
+        },
+        {
+          "copy": "4/5",
+          "tag_only_information_nats": 0.01079107571255598,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.02438072462735926,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.013589648914803281
+        },
+        {
+          "copy": "81/100",
+          "tag_only_information_nats": 0.01031186403360212,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.023161688395991288,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.012849824362389168
+        },
+        {
+          "copy": "41/50",
+          "tag_only_information_nats": 0.009825586477373653,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.02194265216462333,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.012117065687249675
+        },
+        {
+          "copy": "83/100",
+          "tag_only_information_nats": 0.009332375035301646,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.02072361593325537,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.011391240897953724
+        },
+        {
+          "copy": "21/25",
+          "tag_only_information_nats": 0.008832358323963814,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.019504579701887407,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.010672221377923593
+        },
+        {
+          "copy": "17/20",
+          "tag_only_information_nats": 0.008325661695511076,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.018285543470519444,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.009959881775008369
+        },
+        {
+          "copy": "43/50",
+          "tag_only_information_nats": 0.0078124073436681585,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.01706650723915148,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.009254099895483323
+        },
+        {
+          "copy": "87/100",
+          "tag_only_information_nats": 0.007292714405518836,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.01584747100778352,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.008554756602264683
+        },
+        {
+          "copy": "22/25",
+          "tag_only_information_nats": 0.006766699059275544,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.014628434776415554,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.00786173571714001
+        },
+        {
+          "copy": "89/100",
+          "tag_only_information_nats": 0.006234474618219476,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.013409398545047595,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.007174923926828119
+        },
+        {
+          "copy": "9/10",
+          "tag_only_information_nats": 0.005696151620991484,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.01219036231367963,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.006494210692688147
+        },
+        {
+          "copy": "91/100",
+          "tag_only_information_nats": 0.0051518379184005035,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.010971326082311664,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.005819488163911161
+        },
+        {
+          "copy": "23/25",
+          "tag_only_information_nats": 0.004601638756909727,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.009752289850943703,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.005150651094033977
+        },
+        {
+          "copy": "93/100",
+          "tag_only_information_nats": 0.004045656858950269,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.00853325361957574,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.004487596760625471
+        },
+        {
+          "copy": "47/50",
+          "tag_only_information_nats": 0.0034839925002067207,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.007314217388207777,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0038302248880010565
+        },
+        {
+          "copy": "19/20",
+          "tag_only_information_nats": 0.002916743584009029,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.006095181156839815,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0031784375728307864
+        },
+        {
+          "copy": "24/25",
+          "tag_only_information_nats": 0.0023440057129592057,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.004876144925471852,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.002532139212512646
+        },
+        {
+          "copy": "97/100",
+          "tag_only_information_nats": 0.0017658722579151262,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.0036571086941038886,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0018912364361887623
+        },
+        {
+          "copy": "49/50",
+          "tag_only_information_nats": 0.0011824344244472926,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.002438072462735926,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0012556380382886332
+        },
+        {
+          "copy": "99/100",
+          "tag_only_information_nats": 0.0005937813168764937,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.001219036231367963,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0006252549144914692
+        },
+        {
+          "copy": "1",
+          "tag_only_information_nats": 0.0,
+          "tag_price_ceiling_nats": 0.0,
+          "tagged_action": "fresh",
+          "tagged_information_nats": 0.0,
+          "untagged_action": "fresh",
+          "untagged_information_nats": 0.0
+        }
+      ],
+      "maximum_tag_information": {
+        "copy": "39/100",
+        "tag_only_information_nats": 0.022071638471370024,
+        "tag_price_ceiling_nats": 0.0,
+        "tagged_action": "fresh",
+        "tagged_information_nats": 0.07436121011344572,
+        "untagged_action": "fresh",
+        "untagged_information_nats": 0.0522895716420757
+      }
+    }
+  },
+  "plot": {
+    "caption": "At frozen settings, a copy flag disambiguates the repeated positive outcome.",
+    "labels": [
+      "Swarm",
+      "Replication",
+      "Proof repair"
+    ],
+    "title": "Information in a copy flag",
+    "unit": "nats per repeat",
+    "values": [
+      0.031315075778973994,
+      0.02240998162997216,
+      0.01079107571255598
+    ]
+  },
+  "question": "What is the value of observing the provenance of a repeat report?"
+}

@@ -1,0 +1,37 @@
+# Version 2026.12.15.dev9
+
+Add separately registered independent validation, two fresh 512-world comparisons per study, paired Monte Carlo error, native backend checks and a revised manuscript. The 128-world ledgers are retained.
+
+# Inference edition
+
+Version 2026.12.15.dev8 adds paired outcome inference and covariance estimates for changes across shared seeds. The distribution includes JAX policy replays and independent RxInfer checks of the probability models. The two earlier study ledgers and membership of each phase are unchanged.
+
+# Domain edition
+
+Version 2026.12.15.dev7 adds the new registry, shared methods and coordinated study verification.
+
+# Change log
+
+## 2026.12.15.dev3 · Publication review
+
+Information about the earlier state fell short of information about the current state in 5 of 7 filters. The largest gap was 0.176181 nats in transit.
+
+The cover now shows correspondence details and DOI status. Display equations use automatic numbers in print and offline HTML. The original pilot and first follow-up remain reproducible.
+
+## 2026.12.15.dev2 · Extended analysis
+
+Doubling fresh-source cost changed fresh choices from 41 to 10 in swarm, 93 to 32 in replication and 101 to 101 in proof repair across 101 copy probabilities per case.
+
+The added comparison has a separate evidence record and executable checks. The first edition’s pilot remains unchanged.
+
+## 2026.12.15.dev1 · Local research candidate
+
+How can we audit synthetic GNN outputs and quantify the penalties of treating copied evidence as fresh?
+
+All ten frozen controls agree within tolerance, and ignoring copying raises expected log loss plus cost in two of the three frozen decision cases. The results concern shared synthetic inputs, a static one-step decision model and two-observation passive filters.
+
+Adds the standalone experiment or evaluation workflow, executable checks, evidence-producing scripts, graphical abstracts and an independent manuscript build.
+
+## 2026.12.14.dev0 · Initial handoff
+
+Restorable synthetic baseline and original task specification on `main`. The v1 numerical interface remains available.

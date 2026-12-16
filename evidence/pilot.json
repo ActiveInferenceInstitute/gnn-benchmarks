@@ -1,0 +1,651 @@
+{
+  "cases": {
+    "01-swarm-choice": {
+      "metrics": {
+        "fresh_net": {
+          "deviation": 4.6199155612214327e-14,
+          "expected": 0.0632663881210462,
+          "observed": 0.063266388121,
+          "tolerance": 1e-12
+        },
+        "repeat_net": {
+          "deviation": 9.80118763926896e-14,
+          "expected": 0.056622615876098015,
+          "observed": 0.056622615876,
+          "tolerance": 1e-12
+        },
+        "stop_net": {
+          "deviation": 0.0,
+          "expected": 0.0,
+          "observed": -0.0,
+          "tolerance": 1e-12
+        }
+      },
+      "repository": "gnn-swarm-choice",
+      "source_sha256": "567f3a04b141fe5364dcd9e9fc7ee8423e1c11019af92cd3e4e3556b30e16c61",
+      "status": "success"
+    },
+    "02-replication": {
+      "metrics": {
+        "fresh_net": {
+          "deviation": 4.1994185906446546e-13,
+          "expected": 0.11851794374541995,
+          "observed": 0.118517943745,
+          "tolerance": 1e-12
+        },
+        "repeat_net": {
+          "deviation": 1.5632634076112595e-13,
+          "expected": 0.042279807438156326,
+          "observed": 0.042279807438,
+          "tolerance": 1e-12
+        },
+        "stop_net": {
+          "deviation": 0.0,
+          "expected": 0.0,
+          "observed": -0.0,
+          "tolerance": 1e-12
+        }
+      },
+      "repository": "gnn-replication",
+      "source_sha256": "0b3dd0b6cb05125e67c3b36744921c05c6905aed368da699cbab5a03788fec97",
+      "status": "success"
+    },
+    "03-proof-repair": {
+      "metrics": {
+        "fresh_net": {
+          "deviation": 3.4217073618947325e-13,
+          "expected": 0.38410333020234216,
+          "observed": 0.384103330202,
+          "tolerance": 1e-12
+        },
+        "repeat_net": {
+          "deviation": 1.9671926847902865e-13,
+          "expected": -0.00041035108519671924,
+          "observed": -0.000410351085,
+          "tolerance": 1e-12
+        },
+        "stop_net": {
+          "deviation": 0.0,
+          "expected": 0.0,
+          "observed": -0.0,
+          "tolerance": 1e-12
+        }
+      },
+      "repository": "gnn-proof-repair",
+      "source_sha256": "363155fd8b75da0d64ddbb31548a8f1bdf75aecdbd533543371684c2fa907c72",
+      "status": "success"
+    },
+    "04-ensemble-music": {
+      "metrics": {
+        "first_posterior": {
+          "deviation": 2.324807013565078e-13,
+          "expected": 0.7151162790697675,
+          "observed": 0.71511627907,
+          "tolerance": 1e-12
+        },
+        "last_posterior": {
+          "deviation": 1.8224310949221945e-13,
+          "expected": 0.29482811839081774,
+          "observed": 0.294828118391,
+          "tolerance": 1e-12
+        },
+        "prediction": {
+          "deviation": 2.09277040141842e-13,
+          "expected": 0.6663953488372093,
+          "observed": 0.666395348837,
+          "tolerance": 1e-12
+        },
+        "sequence_probability": {
+          "deviation": 0.0,
+          "expected": 0.1399568,
+          "observed": 0.1399568,
+          "tolerance": 1e-12
+        }
+      },
+      "repository": "gnn-ensemble-music",
+      "source_sha256": "28145abda9a3db0a7c056f067bcfa4d32804551ed83ffc35376acca878ba0958",
+      "status": "success"
+    },
+    "05-supply-chains": {
+      "metrics": {
+        "first_posterior": {
+          "deviation": 2.927658115936538e-13,
+          "expected": 0.6829268292682927,
+          "observed": 0.682926829268,
+          "tolerance": 1e-12
+        },
+        "last_posterior": {
+          "deviation": 3.489430966396867e-13,
+          "expected": 0.30679156908665106,
+          "observed": 0.306791569087,
+          "tolerance": 1e-12
+        },
+        "prediction": {
+          "deviation": 9.758860386455126e-14,
+          "expected": 0.6390243902439025,
+          "observed": 0.639024390244,
+          "tolerance": 1e-12
+        },
+        "sequence_probability": {
+          "deviation": 0.0,
+          "expected": 0.1708,
+          "observed": 0.1708,
+          "tolerance": 1e-12
+        }
+      },
+      "repository": "gnn-supply-chains",
+      "source_sha256": "58637aab1a3518eaecd168615f50431197296dbc2a9a4f1d9c766e583213d377",
+      "status": "success"
+    },
+    "06-transients": {
+      "metrics": {
+        "first_posterior": {
+          "deviation": 3.33288951992472e-13,
+          "expected": 0.4791666666666667,
+          "observed": 0.479166666667,
+          "tolerance": 1e-12
+        },
+        "last_posterior": {
+          "deviation": 4.25659507641285e-13,
+          "expected": 0.08641691565157435,
+          "observed": 0.086416915652,
+          "tolerance": 1e-12
+        },
+        "prediction": {
+          "deviation": 0.0,
+          "expected": 0.47,
+          "observed": 0.47,
+          "tolerance": 1e-12
+        },
+        "sequence_probability": {
+          "deviation": 0.0,
+          "expected": 0.1670784,
+          "observed": 0.1670784,
+          "tolerance": 1e-12
+        }
+      },
+      "repository": "gnn-transients",
+      "source_sha256": "b6361a0d0bbc1802e02b0ee759bb7dccaa33c387ce139de60398fae82abb854d",
+      "status": "success"
+    },
+    "07-ant-labor": {
+      "metrics": {
+        "first_posterior": {
+          "deviation": 2.972067036921544e-13,
+          "expected": 0.7027027027027027,
+          "observed": 0.702702702703,
+          "tolerance": 1e-12
+        },
+        "last_posterior": {
+          "deviation": 4.001243780749064e-13,
+          "expected": 0.35879077167859985,
+          "observed": 0.358790771679,
+          "tolerance": 1e-12
+        },
+        "prediction": {
+          "deviation": 1.3511414209688155e-13,
+          "expected": 0.6648648648648648,
+          "observed": 0.664864864865,
+          "tolerance": 1e-12
+        },
+        "sequence_probability": {
+          "deviation": 0.0,
+          "expected": 0.181008,
+          "observed": 0.181008,
+          "tolerance": 1e-12
+        }
+      },
+      "repository": "gnn-ant-labor",
+      "source_sha256": "50fe7be39f66797b1feb0c5efd0c9de06506f53e77a3f7e0318aa09fe712c910",
+      "status": "success"
+    },
+    "08-causal-discovery": {
+      "metrics": {
+        "first_posterior": {
+          "deviation": 3.846367668813855e-13,
+          "expected": 0.38461538461538464,
+          "observed": 0.384615384615,
+          "tolerance": 1e-12
+        },
+        "last_posterior": {
+          "deviation": 2.4424906541753444e-14,
+          "expected": 0.6097560975609756,
+          "observed": 0.609756097561,
+          "tolerance": 1e-12
+        },
+        "prediction": {
+          "deviation": 3.846367668813855e-13,
+          "expected": 0.38461538461538464,
+          "observed": 0.384615384615,
+          "tolerance": 1e-12
+        },
+        "sequence_probability": {
+          "deviation": 0.0,
+          "expected": 0.205,
+          "observed": 0.205,
+          "tolerance": 1e-12
+        }
+      },
+      "repository": "gnn-causal-discovery",
+      "source_sha256": "9c5f2b3583390addd2dc8d967f839a5a94214e984be4d804a65c72a535f44ea8",
+      "status": "success"
+    },
+    "09-transit": {
+      "metrics": {
+        "first_posterior": {
+          "deviation": 2.475797344914099e-14,
+          "expected": 0.7024793388429752,
+          "observed": 0.702479338843,
+          "tolerance": 1e-12
+        },
+        "last_posterior": {
+          "deviation": 3.618216837253385e-13,
+          "expected": 0.21807305883036182,
+          "observed": 0.21807305883,
+          "tolerance": 1e-12
+        },
+        "prediction": {
+          "deviation": 2.0661250488274163e-13,
+          "expected": 0.6206611570247934,
+          "observed": 0.620661157025,
+          "tolerance": 1e-12
+        },
+        "sequence_probability": {
+          "deviation": 0.0,
+          "expected": 0.1291425,
+          "observed": 0.1291425,
+          "tolerance": 1e-12
+        }
+      },
+      "repository": "gnn-transit",
+      "source_sha256": "45f6c42ed4ee2063d7adcf4f383639c619f331a8481aad7660e385669fb11754",
+      "status": "success"
+    },
+    "10-precedent": {
+      "metrics": {
+        "first_posterior": {
+          "deviation": 3.6365355171597e-13,
+          "expected": 0.32386363636363635,
+          "observed": 0.323863636364,
+          "tolerance": 1e-12
+        },
+        "last_posterior": {
+          "deviation": 2.8985147615401274e-13,
+          "expected": 0.13768115942028986,
+          "observed": 0.13768115942,
+          "tolerance": 1e-12
+        },
+        "prediction": {
+          "deviation": 3.6365355171597e-13,
+          "expected": 0.32386363636363635,
+          "observed": 0.323863636364,
+          "tolerance": 1e-12
+        },
+        "sequence_probability": {
+          "deviation": 0.0,
+          "expected": 0.19872,
+          "observed": 0.19872,
+          "tolerance": 1e-12
+        }
+      },
+      "repository": "gnn-precedent",
+      "source_sha256": "7f1b1dfa7337c549bdf205e3d292f92940185d3a92349aea81883c4012122deb",
+      "status": "success"
+    }
+  },
+  "copy_sweeps": {
+    "01-swarm-choice": {
+      "choice_disagreements": 401,
+      "frozen": {
+        "belief_penalty": 0.12852107344267105,
+        "choice_penalty": 0.006643772244948276,
+        "copy": 0.63,
+        "entropy_crosscheck_max_deviation": 1.249000902703301e-16,
+        "naive_action": "repeat",
+        "naive_action_net": {
+          "fresh": 0.06326638812104629,
+          "repeat": 0.2581018693380325,
+          "stop": -0.0
+        },
+        "naive_choice_naive_posterior_loss_plus_cost": 0.6648517750140475,
+        "naive_choice_true_posterior_loss_plus_cost": 0.5363307015713764,
+        "optimal_loss_plus_cost": 0.5296869293264281,
+        "total_penalty": 0.13516484568761933,
+        "true_action": "fresh",
+        "true_action_net": {
+          "fresh": 0.06326638812104629,
+          "repeat": 0.05662261587609814,
+          "stop": -0.0
+        }
+      },
+      "full_copy": {
+        "belief_penalty": 0.25370817336769036,
+        "choice_penalty": 0.07526638812104636,
+        "copy": 1.0,
+        "entropy_crosscheck_max_deviation": 9.71445146547012e-17,
+        "naive_action": "repeat",
+        "naive_action_net": {
+          "fresh": 0.06326638812104629,
+          "repeat": 0.2581018693380325,
+          "stop": -0.0
+        },
+        "naive_choice_naive_posterior_loss_plus_cost": 0.8586614908151649,
+        "naive_choice_true_posterior_loss_plus_cost": 0.6049533174474745,
+        "optimal_loss_plus_cost": 0.5296869293264281,
+        "total_penalty": 0.3289745614887367,
+        "true_action": "fresh",
+        "true_action_net": {
+          "fresh": 0.06326638812104629,
+          "repeat": -0.012,
+          "stop": -0.0
+        }
+      },
+      "grid_points": 1001,
+      "max_belief_penalty": 0.25370817336769036,
+      "max_choice_penalty": 0.07526638812104636,
+      "max_entropy_crosscheck_deviation": 2.3592239273284576e-16,
+      "max_total_penalty": 0.3289745614887367,
+      "true_action_switches": [
+        {
+          "copy": 0.6,
+          "from": "repeat",
+          "to": "fresh"
+        }
+      ],
+      "zero_copy": {
+        "belief_penalty": 0.0,
+        "choice_penalty": 0.0,
+        "copy": 0.0,
+        "entropy_crosscheck_max_deviation": 9.71445146547012e-17,
+        "naive_action": "repeat",
+        "naive_action_net": {
+          "fresh": 0.06326638812104629,
+          "repeat": 0.2581018693380325,
+          "stop": -0.0
+        },
+        "naive_choice_naive_posterior_loss_plus_cost": 0.33485144810944206,
+        "naive_choice_true_posterior_loss_plus_cost": 0.33485144810944206,
+        "optimal_loss_plus_cost": 0.33485144810944206,
+        "total_penalty": 0.0,
+        "true_action": "repeat",
+        "true_action_net": {
+          "fresh": 0.06326638812104629,
+          "repeat": 0.2581018693380325,
+          "stop": -0.0
+        }
+      }
+    },
+    "02-replication": {
+      "choice_disagreements": 928,
+      "frozen": {
+        "belief_penalty": 0.04395063708139335,
+        "choice_penalty": 0.07623813630726373,
+        "copy": 0.48,
+        "entropy_crosscheck_max_deviation": 1.6653345369377348e-16,
+        "naive_action": "repeat",
+        "naive_action_net": {
+          "fresh": 0.11851794374541978,
+          "repeat": 0.13824959436178552,
+          "stop": -0.0
+        },
+        "naive_choice_naive_posterior_loss_plus_cost": 0.6704189164950466,
+        "naive_choice_true_posterior_loss_plus_cost": 0.6264682794136532,
+        "optimal_loss_plus_cost": 0.5502301431063895,
+        "total_penalty": 0.12018877338865708,
+        "true_action": "fresh",
+        "true_action_net": {
+          "fresh": 0.11851794374541978,
+          "repeat": 0.042279807438156194,
+          "stop": -0.0
+        }
+      },
+      "full_copy": {
+        "belief_penalty": 0.1382512889820119,
+        "choice_penalty": 0.13351794374541992,
+        "copy": 1.0,
+        "entropy_crosscheck_max_deviation": 1.6653345369377348e-16,
+        "naive_action": "repeat",
+        "naive_action_net": {
+          "fresh": 0.11851794374541978,
+          "repeat": 0.13824959436178552,
+          "stop": -0.0
+        },
+        "naive_choice_naive_posterior_loss_plus_cost": 0.8219993758338213,
+        "naive_choice_true_posterior_loss_plus_cost": 0.6837480868518094,
+        "optimal_loss_plus_cost": 0.5502301431063895,
+        "total_penalty": 0.2717692327274318,
+        "true_action": "fresh",
+        "true_action_net": {
+          "fresh": 0.11851794374541978,
+          "repeat": -0.015,
+          "stop": -0.0
+        }
+      },
+      "grid_points": 1001,
+      "max_belief_penalty": 0.1382512889820119,
+      "max_choice_penalty": 0.13351794374541992,
+      "max_entropy_crosscheck_deviation": 2.7755575615628914e-16,
+      "max_total_penalty": 0.2717692327274318,
+      "true_action_switches": [
+        {
+          "copy": 0.073,
+          "from": "repeat",
+          "to": "fresh"
+        }
+      ],
+      "zero_copy": {
+        "belief_penalty": 0.0,
+        "choice_penalty": 0.0,
+        "copy": 0.0,
+        "entropy_crosscheck_max_deviation": 1.6653345369377348e-16,
+        "naive_action": "repeat",
+        "naive_action_net": {
+          "fresh": 0.11851794374541978,
+          "repeat": 0.13824959436178552,
+          "stop": -0.0
+        },
+        "naive_choice_naive_posterior_loss_plus_cost": 0.5304984924900238,
+        "naive_choice_true_posterior_loss_plus_cost": 0.5304984924900238,
+        "optimal_loss_plus_cost": 0.5304984924900238,
+        "total_penalty": 0.0,
+        "true_action": "repeat",
+        "true_action_net": {
+          "fresh": 0.11851794374541978,
+          "repeat": 0.13824959436178552,
+          "stop": -0.0
+        }
+      }
+    },
+    "03-proof-repair": {
+      "choice_disagreements": 0,
+      "frozen": {
+        "belief_penalty": 0.0,
+        "choice_penalty": 0.0,
+        "copy": 0.8,
+        "entropy_crosscheck_max_deviation": 1.1102230246251565e-16,
+        "naive_action": "fresh",
+        "naive_action_net": {
+          "fresh": 0.38410333020234205,
+          "repeat": 0.10790362313679626,
+          "stop": -0.0
+        },
+        "naive_choice_naive_posterior_loss_plus_cost": 0.3018264700500309,
+        "naive_choice_true_posterior_loss_plus_cost": 0.3018264700500309,
+        "optimal_loss_plus_cost": 0.3018264700500309,
+        "total_penalty": 0.0,
+        "true_action": "fresh",
+        "true_action_net": {
+          "fresh": 0.38410333020234205,
+          "repeat": -0.0004103510851967574,
+          "stop": -0.0
+        }
+      },
+      "full_copy": {
+        "belief_penalty": 0.0,
+        "choice_penalty": 0.0,
+        "copy": 1.0,
+        "entropy_crosscheck_max_deviation": 1.1102230246251565e-16,
+        "naive_action": "fresh",
+        "naive_action_net": {
+          "fresh": 0.38410333020234205,
+          "repeat": 0.10790362313679626,
+          "stop": -0.0
+        },
+        "naive_choice_naive_posterior_loss_plus_cost": 0.3018264700500309,
+        "naive_choice_true_posterior_loss_plus_cost": 0.3018264700500309,
+        "optimal_loss_plus_cost": 0.3018264700500309,
+        "total_penalty": 0.0,
+        "true_action": "fresh",
+        "true_action_net": {
+          "fresh": 0.38410333020234205,
+          "repeat": -0.014,
+          "stop": -0.0
+        }
+      },
+      "grid_points": 1001,
+      "max_belief_penalty": 0.0,
+      "max_choice_penalty": 0.0,
+      "max_entropy_crosscheck_deviation": 2.498001805406602e-16,
+      "max_total_penalty": 0.0,
+      "true_action_switches": [],
+      "zero_copy": {
+        "belief_penalty": 0.0,
+        "choice_penalty": 0.0,
+        "copy": 0.0,
+        "entropy_crosscheck_max_deviation": 1.1102230246251565e-16,
+        "naive_action": "fresh",
+        "naive_action_net": {
+          "fresh": 0.38410333020234205,
+          "repeat": 0.10790362313679626,
+          "stop": -0.0
+        },
+        "naive_choice_naive_posterior_loss_plus_cost": 0.3018264700500309,
+        "naive_choice_true_posterior_loss_plus_cost": 0.3018264700500309,
+        "optimal_loss_plus_cost": 0.3018264700500309,
+        "total_penalty": 0.0,
+        "true_action": "fresh",
+        "true_action_net": {
+          "fresh": 0.38410333020234205,
+          "repeat": 0.10790362313679626,
+          "stop": -0.0
+        }
+      }
+    }
+  },
+  "evaluator_version": "1.0.0",
+  "findings": "All ten frozen controls agree within tolerance, and ignoring copying raises expected log loss plus cost in two of the three frozen decision cases.",
+  "limits": "The results concern shared synthetic inputs, a static one-step decision model and two-observation passive filters.",
+  "negative_controls": {
+    "NaN": {
+      "case": "01-swarm-choice",
+      "reason": "receipt: non-finite JSON constant NaN",
+      "status": "invalid"
+    },
+    "duplicate key": {
+      "case": "01-swarm-choice",
+      "reason": "receipt: duplicate JSON key 'case'",
+      "status": "invalid"
+    },
+    "missing field": {
+      "case": "01-swarm-choice",
+      "reason": "receipt: missing fields: stage",
+      "status": "invalid"
+    },
+    "missing receipt": {
+      "case": "01-swarm-choice",
+      "reason": "receipt: envelope file is missing",
+      "status": "missing"
+    },
+    "numeric string": {
+      "case": "01-swarm-choice",
+      "reason": "receipt: each metric must be a finite JSON number: fresh_net",
+      "status": "invalid"
+    },
+    "plausible posterior": {
+      "case": "10-precedent",
+      "reason": "receipt: absolute deviation exceeds tolerance: last_posterior",
+      "status": "numerical_failure"
+    },
+    "stale digest": {
+      "case": "01-swarm-choice",
+      "reason": "receipt: identity mismatch: source_sha256",
+      "status": "incompatible"
+    },
+    "swapped case": {
+      "case": "01-swarm-choice",
+      "reason": "receipt: identity mismatch: repository, case, source_sha256",
+      "status": "incompatible"
+    },
+    "truncated JSON": {
+      "case": "01-swarm-choice",
+      "reason": "receipt: malformed JSON at line 1, column 297",
+      "status": "invalid"
+    }
+  },
+  "panels": [
+    {
+      "caption": "Accounting for copying changes the selected action in two cases and leaves the strong fresh option preferred in proof repair.",
+      "labels": [
+        "swarm-choice",
+        "replication",
+        "proof-repair"
+      ],
+      "title": "Copy-blind action disagreements",
+      "unit": "grid points",
+      "values": [
+        401,
+        928,
+        0
+      ]
+    },
+    {
+      "caption": "Correcting beliefs after a copy-blind choice leaves a positive action penalty in two of the three frozen cases.",
+      "labels": [
+        "swarm-choice",
+        "replication",
+        "proof-repair"
+      ],
+      "title": "Frozen action-choice penalty",
+      "unit": "nats",
+      "values": [
+        0.006643772244948276,
+        0.07623813630726373,
+        0.0
+      ]
+    },
+    {
+      "caption": "Copy-blind beliefs add expected log loss when the copy-blind policy selects repeat.",
+      "labels": [
+        "swarm-choice",
+        "replication",
+        "proof-repair"
+      ],
+      "title": "Frozen posterior belief penalty",
+      "unit": "nats",
+      "values": [
+        0.12852107344267105,
+        0.04395063708139335,
+        0.0
+      ]
+    },
+    {
+      "caption": "The largest combined penalty across the grid reflects both the sampling decision and the ensuing beliefs.",
+      "labels": [
+        "swarm-choice",
+        "replication",
+        "proof-repair"
+      ],
+      "title": "Maximum combined penalty",
+      "unit": "nats",
+      "values": [
+        0.3289745614887367,
+        0.2717692327274318,
+        0.0
+      ]
+    }
+  ],
+  "question": "How can we audit synthetic GNN outputs and quantify the penalties of treating copied evidence as fresh?",
+  "short": "Independent controls",
+  "title": "Independent numerical controls for copied evidence and passive filtering",
+  "tolerance": 1e-12
+}

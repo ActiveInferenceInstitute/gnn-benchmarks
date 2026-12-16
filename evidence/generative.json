@@ -1,0 +1,230 @@
+{
+  "gnn_sha256": null,
+  "implementation_sha256": "2e29d540dc25168f068b2e9455586fa7df7bc43b467e6136023582920e6eaf69",
+  "ledger": {
+    "evaluator.jsonl": "a63b7d1334e6a04a5dc54df74b99dc7dde302803c898d4e9ea0e3f98e3fa8f19",
+    "trials.jsonl": "6b7350d86095731ce5ca1ab799bb03a0dbff866c83425c83d7fdcdbfdb4bbaec"
+  },
+  "methods_sha256": "3ca5eb6e0f59171b6af1d0db55f63d819c1689c46868f277aa4855a4271eaa03",
+  "microcase": {
+    "ignored_disagreement": 0.4,
+    "prior": 0.4,
+    "shifted_fresh_only": 0.51793804177,
+    "shifted_ignore_flag": 0.45922520126,
+    "shifted_recalibrated": 0.39697771255,
+    "shifted_transported": 0.52755522401,
+    "source_fresh_only": 0.51793804177,
+    "source_ignore_flag": 0.45922520126,
+    "source_recalibrated": 0.44521500265,
+    "source_transported": 0.44521500265
+  },
+  "phases": {
+    "development": {
+      "contrast": {
+        "adverse": 31,
+        "favorable": 33,
+        "max": 0.5014519577,
+        "mean": -0.0019048068198,
+        "min": -0.52424864409,
+        "se": 0.021539595099,
+        "ties": 0
+      },
+      "n": 64,
+      "recovery": {
+        "fresh_only_brier": {
+          "max": 0.9216,
+          "mean": 0.14994285714,
+          "min": 0.0016,
+          "se": 0.038314011947
+        },
+        "fresh_only_cost": {
+          "max": 2.0,
+          "mean": 0.25,
+          "min": 0.0,
+          "se": 0.070429521227
+        },
+        "ignore_flag_brier": {
+          "max": 0.78448979592,
+          "mean": 0.13972038425,
+          "min": 0.01306122449,
+          "se": 0.029581616849
+        },
+        "ignore_flag_cost": {
+          "max": 2.0,
+          "mean": 0.25,
+          "min": 0.0,
+          "se": 0.070429521227
+        },
+        "missing": {
+          "max": 1,
+          "mean": 0.265625,
+          "min": 0,
+          "se": 0.055644614876
+        },
+        "recalibrated_brier": {
+          "max": 0.8663565906,
+          "mean": 0.13704397654,
+          "min": 0.0024850216945,
+          "se": 0.030222800619
+        },
+        "recalibrated_cost": {
+          "max": 2.0,
+          "mean": 0.25,
+          "min": 0.0,
+          "se": 0.070429521227
+        },
+        "transported_brier": {
+          "max": 0.8663565906,
+          "mean": 0.13704397654,
+          "min": 0.0024850216945,
+          "se": 0.030222800619
+        },
+        "transported_cost": {
+          "max": 2.0,
+          "mean": 0.25,
+          "min": 0.0,
+          "se": 0.070429521227
+        }
+      },
+      "scores": {
+        "fresh_only": {
+          "max": 3.2188758249,
+          "mean": 0.50346018107,
+          "min": 0.04082199452,
+          "se": 0.12084898718
+        },
+        "ignore_flag": {
+          "max": 2.1690537004,
+          "mean": 0.44529722699,
+          "min": 0.121360857,
+          "se": 0.074002905898
+        },
+        "recalibrated": {
+          "max": 2.6705056581,
+          "mean": 0.44339242017,
+          "min": 0.051135403612,
+          "se": 0.079528974256
+        },
+        "transported": {
+          "max": 2.6705056581,
+          "mean": 0.44339242017,
+          "min": 0.051135403612,
+          "se": 0.079528974256
+        }
+      }
+    },
+    "heldout": {
+      "contrast": {
+        "adverse": 62,
+        "favorable": 66,
+        "max": 0.8296832442,
+        "mean": 0.047170589067,
+        "min": -0.52424864409,
+        "se": 0.018291697527,
+        "ties": 0
+      },
+      "n": 128,
+      "recovery": {
+        "fresh_only_brier": {
+          "max": 0.9216,
+          "mean": 0.13673035714,
+          "min": 0.0016,
+          "se": 0.025508500975
+        },
+        "fresh_only_cost": {
+          "max": 2.0,
+          "mean": 0.203125,
+          "min": 0.0,
+          "se": 0.043470528923
+        },
+        "ignore_flag_brier": {
+          "max": 0.78448979592,
+          "mean": 0.12955367108,
+          "min": 0.01306122449,
+          "se": 0.019276037257
+        },
+        "ignore_flag_cost": {
+          "max": 2.0,
+          "mean": 0.203125,
+          "min": 0.0,
+          "se": 0.043470528923
+        },
+        "missing": {
+          "max": 1,
+          "mean": 0.28125,
+          "min": 0,
+          "se": 0.039896365503
+        },
+        "recalibrated_brier": {
+          "max": 0.89148700959,
+          "mean": 0.11863759881,
+          "min": 0.0031152140055,
+          "se": 0.018841619812
+        },
+        "recalibrated_cost": {
+          "max": 2.0,
+          "mean": 0.1953125,
+          "min": 0.0,
+          "se": 0.044448991144
+        },
+        "transported_brier": {
+          "max": 0.90278503785,
+          "mean": 0.14902015335,
+          "min": 0.0024850216945,
+          "se": 0.022086296134
+        },
+        "transported_cost": {
+          "max": 2.0,
+          "mean": 0.25,
+          "min": 0.0,
+          "se": 0.05082972966
+        }
+      },
+      "scores": {
+        "fresh_only": {
+          "max": 3.2188758249,
+          "mean": 0.45330360592,
+          "min": 0.04082199452,
+          "se": 0.078229831098
+        },
+        "ignore_flag": {
+          "max": 2.1690537004,
+          "mean": 0.41743682819,
+          "min": 0.121360857,
+          "se": 0.047228007846
+        },
+        "recalibrated": {
+          "max": 2.8857287137,
+          "mean": 0.38300433141,
+          "min": 0.057432206599,
+          "se": 0.051058923265
+        },
+        "transported": {
+          "max": 2.9987369446,
+          "mean": 0.46460741726,
+          "min": 0.051135403612,
+          "se": 0.058346277856
+        }
+      }
+    }
+  },
+  "schema": "gnn-generative/2",
+  "spec": {
+    "baseline": "ignore_flag",
+    "development": "source",
+    "direction": "min",
+    "finding": "Logarithmic loss under calibrated, ignored and transported provenance",
+    "heldout": "shifted",
+    "limitation": "The experiment supplies the changed channel to the recalibrated oracle. An operating system would have to estimate it.",
+    "parameters": {
+      "accuracy": 0.8,
+      "copy_rate": 0.65,
+      "false_negative_cost": 2.0,
+      "prior": 0.4
+    },
+    "proposal": "transported",
+    "question": "When does using a provenance tag harm prediction after an unobserved change in its channel?",
+    "roles": {},
+    "unit": "nats per decision"
+  }
+}

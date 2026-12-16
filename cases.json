@@ -1,0 +1,257 @@
+{
+  "gnn-ant-labor": {
+    "case": "07-ant-labor",
+    "fixture": {
+      "case": "07-ant-labor",
+      "metrics": {
+        "first_posterior": 0.702702702703,
+        "last_posterior": 0.358790771679,
+        "prediction": 0.664864864865,
+        "sequence_probability": 0.181008
+      },
+      "repository": "gnn-ant-labor",
+      "schema": "gnn-research/reference-v1",
+      "source_sha256": "50fe7be39f66797b1feb0c5efd0c9de06506f53e77a3f7e0318aa09fe712c910",
+      "stage": "synthetic"
+    },
+    "parameters": {
+      "emission_no": 0.22,
+      "emission_yes": 0.78,
+      "enter_yes": 0.18,
+      "prior_yes": 0.4,
+      "stay_yes": 0.87
+    },
+    "sha256": "50fe7be39f66797b1feb0c5efd0c9de06506f53e77a3f7e0318aa09fe712c910"
+  },
+  "gnn-causal-discovery": {
+    "case": "08-causal-discovery",
+    "fixture": {
+      "case": "08-causal-discovery",
+      "metrics": {
+        "first_posterior": 0.384615384615,
+        "last_posterior": 0.609756097561,
+        "prediction": 0.384615384615,
+        "sequence_probability": 0.205
+      },
+      "repository": "gnn-causal-discovery",
+      "schema": "gnn-research/reference-v1",
+      "source_sha256": "9c5f2b3583390addd2dc8d967f839a5a94214e984be4d804a65c72a535f44ea8",
+      "stage": "synthetic"
+    },
+    "parameters": {
+      "emission_no": 0.8,
+      "emission_yes": 0.5,
+      "enter_yes": 0,
+      "prior_yes": 0.5,
+      "stay_yes": 1
+    },
+    "sha256": "9c5f2b3583390addd2dc8d967f839a5a94214e984be4d804a65c72a535f44ea8"
+  },
+  "gnn-ensemble-music": {
+    "case": "04-ensemble-music",
+    "fixture": {
+      "case": "04-ensemble-music",
+      "metrics": {
+        "first_posterior": 0.71511627907,
+        "last_posterior": 0.294828118391,
+        "prediction": 0.666395348837,
+        "sequence_probability": 0.1399568
+      },
+      "repository": "gnn-ensemble-music",
+      "schema": "gnn-research/reference-v1",
+      "source_sha256": "28145abda9a3db0a7c056f067bcfa4d32804551ed83ffc35376acca878ba0958",
+      "stage": "synthetic"
+    },
+    "parameters": {
+      "emission_no": 0.14,
+      "emission_yes": 0.82,
+      "enter_yes": 0.08,
+      "prior_yes": 0.3,
+      "stay_yes": 0.9
+    },
+    "sha256": "28145abda9a3db0a7c056f067bcfa4d32804551ed83ffc35376acca878ba0958"
+  },
+  "gnn-precedent": {
+    "case": "10-precedent",
+    "fixture": {
+      "case": "10-precedent",
+      "metrics": {
+        "first_posterior": 0.323863636364,
+        "last_posterior": 0.13768115942,
+        "prediction": 0.323863636364,
+        "sequence_probability": 0.19872
+      },
+      "repository": "gnn-precedent",
+      "schema": "gnn-research/reference-v1",
+      "source_sha256": "7f1b1dfa7337c549bdf205e3d292f92940185d3a92349aea81883c4012122deb",
+      "stage": "synthetic"
+    },
+    "parameters": {
+      "emission_no": 0.28,
+      "emission_yes": 0.76,
+      "enter_yes": 0,
+      "prior_yes": 0.15,
+      "stay_yes": 1
+    },
+    "sha256": "7f1b1dfa7337c549bdf205e3d292f92940185d3a92349aea81883c4012122deb"
+  },
+  "gnn-proof-repair": {
+    "case": "03-proof-repair",
+    "fixture": {
+      "case": "03-proof-repair",
+      "metrics": {
+        "fresh_net": 0.384103330202,
+        "repeat_net": -0.000410351085,
+        "stop_net": -0.0
+      },
+      "repository": "gnn-proof-repair",
+      "schema": "gnn-research/reference-v1",
+      "source_sha256": "363155fd8b75da0d64ddbb31548a8f1bdf75aecdbd533543371684c2fa907c72",
+      "stage": "synthetic"
+    },
+    "parameters": {
+      "copy_probability": 0.8,
+      "fresh_cost": 0.052,
+      "fresh_missing": 0.21,
+      "fresh_no": 0.03,
+      "fresh_yes": 0.97,
+      "precision": 12.0,
+      "prior_yes": 0.56,
+      "repeat_cost": 0.014,
+      "repeat_missing": 0.13,
+      "repeat_no": 0.24,
+      "repeat_yes": 0.76
+    },
+    "sha256": "363155fd8b75da0d64ddbb31548a8f1bdf75aecdbd533543371684c2fa907c72"
+  },
+  "gnn-replication": {
+    "case": "02-replication",
+    "fixture": {
+      "case": "02-replication",
+      "metrics": {
+        "fresh_net": 0.118517943745,
+        "repeat_net": 0.042279807438,
+        "stop_net": -0.0
+      },
+      "repository": "gnn-replication",
+      "schema": "gnn-research/reference-v1",
+      "source_sha256": "0b3dd0b6cb05125e67c3b36744921c05c6905aed368da699cbab5a03788fec97",
+      "stage": "synthetic"
+    },
+    "parameters": {
+      "copy_probability": 0.48,
+      "fresh_cost": 0.102,
+      "fresh_missing": 0.15,
+      "fresh_no": 0.16,
+      "fresh_yes": 0.86,
+      "precision": 12.0,
+      "prior_yes": 0.61,
+      "repeat_cost": 0.015,
+      "repeat_missing": 0.05,
+      "repeat_no": 0.26,
+      "repeat_yes": 0.82
+    },
+    "sha256": "0b3dd0b6cb05125e67c3b36744921c05c6905aed368da699cbab5a03788fec97"
+  },
+  "gnn-supply-chains": {
+    "case": "05-supply-chains",
+    "fixture": {
+      "case": "05-supply-chains",
+      "metrics": {
+        "first_posterior": 0.682926829268,
+        "last_posterior": 0.306791569087,
+        "prediction": 0.639024390244,
+        "sequence_probability": 0.1708
+      },
+      "repository": "gnn-supply-chains",
+      "schema": "gnn-research/reference-v1",
+      "source_sha256": "58637aab1a3518eaecd168615f50431197296dbc2a9a4f1d9c766e583213d377",
+      "stage": "synthetic"
+    },
+    "parameters": {
+      "emission_no": 0.2,
+      "emission_yes": 0.8,
+      "enter_yes": 0.12,
+      "prior_yes": 0.35,
+      "stay_yes": 0.88
+    },
+    "sha256": "58637aab1a3518eaecd168615f50431197296dbc2a9a4f1d9c766e583213d377"
+  },
+  "gnn-swarm-choice": {
+    "case": "01-swarm-choice",
+    "fixture": {
+      "case": "01-swarm-choice",
+      "metrics": {
+        "fresh_net": 0.063266388121,
+        "repeat_net": 0.056622615876,
+        "stop_net": -0.0
+      },
+      "repository": "gnn-swarm-choice",
+      "schema": "gnn-research/reference-v1",
+      "source_sha256": "567f3a04b141fe5364dcd9e9fc7ee8423e1c11019af92cd3e4e3556b30e16c61",
+      "stage": "synthetic"
+    },
+    "parameters": {
+      "copy_probability": 0.63,
+      "fresh_cost": 0.06,
+      "fresh_missing": 0.1,
+      "fresh_no": 0.24,
+      "fresh_yes": 0.8,
+      "precision": 12.0,
+      "prior_yes": 0.72,
+      "repeat_cost": 0.012,
+      "repeat_missing": 0.05,
+      "repeat_no": 0.14,
+      "repeat_yes": 0.91
+    },
+    "sha256": "567f3a04b141fe5364dcd9e9fc7ee8423e1c11019af92cd3e4e3556b30e16c61"
+  },
+  "gnn-transients": {
+    "case": "06-transients",
+    "fixture": {
+      "case": "06-transients",
+      "metrics": {
+        "first_posterior": 0.479166666667,
+        "last_posterior": 0.086416915652,
+        "prediction": 0.47,
+        "sequence_probability": 0.1670784
+      },
+      "repository": "gnn-transients",
+      "schema": "gnn-research/reference-v1",
+      "source_sha256": "b6361a0d0bbc1802e02b0ee759bb7dccaa33c387ce139de60398fae82abb854d",
+      "stage": "synthetic"
+    },
+    "parameters": {
+      "emission_no": 0.25,
+      "emission_yes": 0.92,
+      "enter_yes": 0.01,
+      "prior_yes": 0.2,
+      "stay_yes": 0.97
+    },
+    "sha256": "b6361a0d0bbc1802e02b0ee759bb7dccaa33c387ce139de60398fae82abb854d"
+  },
+  "gnn-transit": {
+    "case": "09-transit",
+    "fixture": {
+      "case": "09-transit",
+      "metrics": {
+        "first_posterior": 0.702479338843,
+        "last_posterior": 0.21807305883,
+        "prediction": 0.620661157025,
+        "sequence_probability": 0.1291425
+      },
+      "repository": "gnn-transit",
+      "schema": "gnn-research/reference-v1",
+      "source_sha256": "45f6c42ed4ee2063d7adcf4f383639c619f331a8481aad7660e385669fb11754",
+      "stage": "synthetic"
+    },
+    "parameters": {
+      "emission_no": 0.12,
+      "emission_yes": 0.85,
+      "enter_yes": 0.15,
+      "prior_yes": 0.25,
+      "stay_yes": 0.82
+    },
+    "sha256": "45f6c42ed4ee2063d7adcf4f383639c619f331a8481aad7660e385669fb11754"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "filter_count": 7,
+  "filters": {
+    "gnn-ant-labor": {
+      "case": "07-ant-labor",
+      "direct_gain_nats": 0.14909343846857762,
+      "first": 0.7027027027027027,
+      "gain_nats": 0.06457397555219369,
+      "gap_nats": 0.08451946291638393,
+      "negative": {
+        "mass": 0.4076756756756757,
+        "smoothed_first": 0.5046937151949085
+      },
+      "positive": {
+        "mass": 0.5923243243243244,
+        "smoothed_first": 0.8389852162803432
+      },
+      "reset_gain_nats": 0.0
+    },
+    "gnn-causal-discovery": {
+      "case": "08-causal-discovery",
+      "direct_gain_nats": 0.04880641543951042,
+      "first": 0.38461538461538464,
+      "gain_nats": 0.048806415439510364,
+      "gap_nats": 5.551115123125783e-17,
+      "negative": {
+        "mass": 0.3153846153846154,
+        "smoothed_first": 0.6097560975609756
+      },
+      "positive": {
+        "mass": 0.6846153846153846,
+        "smoothed_first": 0.2808988764044944
+      },
+      "reset_gain_nats": 0.0
+    },
+    "gnn-ensemble-music": {
+      "case": "04-ensemble-music",
+      "direct_gain_nats": 0.22645983922657575,
+      "first": 0.7151162790697675,
+      "gain_nats": 0.1348191006283972,
+      "gap_nats": 0.09164073859817856,
+      "negative": {
+        "mass": 0.40685116279069766,
+        "smoothed_first": 0.4359059366890355
+      },
+      "positive": {
+        "mass": 0.5931488372093023,
+        "smoothed_first": 0.9066315368510198
+      },
+      "reset_gain_nats": 0.0
+    },
+    "gnn-precedent": {
+      "case": "10-precedent",
+      "direct_gain_nats": 0.10539960217458744,
+      "first": 0.32386363636363635,
+      "gain_nats": 0.10539960217458744,
+      "gap_nats": 0.0,
+      "negative": {
+        "mass": 0.5645454545454546,
+        "smoothed_first": 0.13768115942028986
+      },
+      "positive": {
+        "mass": 0.4354545454545454,
+        "smoothed_first": 0.5652400835073069
+      },
+      "reset_gain_nats": 0.0
+    },
+    "gnn-supply-chains": {
+      "case": "05-supply-chains",
+      "direct_gain_nats": 0.17876347338934462,
+      "first": 0.6829268292682927,
+      "gain_nats": 0.093927943065094,
+      "gap_nats": 0.08483553032425062,
+      "negative": {
+        "mass": 0.4165853658536585,
+        "smoothed_first": 0.4459016393442623
+      },
+      "positive": {
+        "mass": 0.5834146341463414,
+        "smoothed_first": 0.8521739130434782
+      },
+      "reset_gain_nats": 0.0
+    },
+    "gnn-transients": {
+      "case": "06-transients",
+      "direct_gain_nats": 0.25564011360816974,
+      "first": 0.4791666666666667,
+      "gain_nats": 0.23217055784491447,
+      "gap_nats": 0.023469555763255268,
+      "negative": {
+        "mass": 0.4351,
+        "smoothed_first": 0.11023806787711637
+      },
+      "positive": {
+        "mass": 0.5649,
+        "smoothed_first": 0.7633246297279754
+      },
+      "reset_gain_nats": 0.0
+    },
+    "gnn-transit": {
+      "case": "09-transit",
+      "direct_gain_nats": 0.2808786566013989,
+      "first": 0.7024793388429752,
+      "gain_nats": 0.10469788126405732,
+      "gap_nats": 0.17618077533734156,
+      "negative": {
+        "mass": 0.42691735537190084,
+        "smoothed_first": 0.46303501945525294
+      },
+      "positive": {
+        "mass": 0.5730826446280992,
+        "smoothed_first": 0.8808531502819319
+      },
+      "reset_gain_nats": 0.0
+    }
+  },
+  "finding": "Information about the earlier state fell short of information about the current state in 5 of 7 filters. The largest gap was 0.176181 nats in transit.",
+  "largest_gap": "gnn-transit",
+  "limitation": "Both gains condition on an initial positive observation under the frozen binary channels.",
+  "question": "How much can the next observation teach us about the earlier hidden state?",
+  "strict_gap_count": 5
+}
