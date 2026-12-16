@@ -1,0 +1,175 @@
+{
+  "checker": "276a52e470bdfc996c07ff2d672e48df77e70be285d1bae36874821dd276bc4b",
+  "crosswalk": {
+    "canonical_candidate": {
+      "Outcome": "term-outcome"
+    },
+    "declared_resolved": 60,
+    "historical_bridge": "ad808b12d51ec990227d52c528f62db36dfd54bc",
+    "historical_commit": "65363ceda82a1ee5e048e307bef96078de625829",
+    "not_declared": 20,
+    "records": [
+      {
+        "reference": "ba3dd0ab42c1c1dfc75ee08d3e33c6cc7359a2198751117cea6da16dd152a726",
+        "source": "49305623f5b69df9bd8336eff49fcee7f0dbf1cc8164f3cb997b57a5a74d1af7",
+        "study": "01.primary"
+      },
+      {
+        "reference": "ee6d967cee4efbe53a1e8f44576b2eea92ca0e7024450e0ec0775da2b1d25f68",
+        "source": "bf6331bbb5c334267a57ab5ae48c44c647494da83d0da8f2f1662e177af0b6d4",
+        "study": "01.second"
+      },
+      {
+        "reference": "c665d12b91978d1d2c4cad7c32bc5a1bea1645c84baa3645bd2f2df62711dc15",
+        "source": "077ebb4bf7136e6884a46aac87bd4df2aea9ba318b8fde8bb0c8d468c6503713",
+        "study": "02.primary"
+      },
+      {
+        "reference": "610b69bb97c113d16d8cce67d1b9de1647ce1f507e8d34ee18e137e0565e74e6",
+        "source": "9f7d24d5f5e967ecc7166548cf4c7cdec93b0a2bf798700de39b6c6e5e4a14bf",
+        "study": "02.second"
+      },
+      {
+        "reference": "c94caeb8b38fa851ecc67d82cc49b879f3f16bede3518cb72564647a6788ba1e",
+        "source": "f3e0a167e0dd5f6b0444738b45de5719b790735cb4d6bb5faa7637f5b7bf0eb4",
+        "study": "03.primary"
+      },
+      {
+        "reference": "a4fc8be6a29e772fe396fd6d596aa89c58b4592c82d449be40f2d7790936c192",
+        "source": "1c064652cc95c87af7e0d8df2c8e95374438bc2769fcdf1da193568ba9522688",
+        "study": "03.second"
+      },
+      {
+        "reference": "898b057e4b93a735ed20db24a525b88ab5c69dac0fba086b498c1493b6bd5c28",
+        "source": "4ccb0b5a4bc9b9eb4bc9472f152691630fdbce97be4ce50e31b1cc96888c00e2",
+        "study": "04.primary"
+      },
+      {
+        "reference": "170fe32f7f45023911b44778b160e515564a8f798bd0c4b1461cd630787f70ae",
+        "source": "132926fb89b3226bcaefbcccb86dfe3ec7706ab82296ac2fd868d2143abae0c4",
+        "study": "04.second"
+      },
+      {
+        "reference": "8eeed8cd39dde8818564a9a22b608e4bc32ab8d83a799c50636fa044a30fde55",
+        "source": "651ab15d295d15f1ef8658ad691bdb4c089045337efea348cd335b1b31c4222c",
+        "study": "05.primary"
+      },
+      {
+        "reference": "9d89a982c8584a41669f20e68712f71b0001f888ae16d6a2bb3476cc6b1c402c",
+        "source": "0215a55d88c43bbef5d03f3deea97a7135703093987c521f96e1e0421b1707f6",
+        "study": "05.second"
+      },
+      {
+        "reference": "2f36242d8a24fdd8ec1ab41956d1af83478dbe6d5c85cab41128239816c39cf3",
+        "source": "4fd73283b81a66f3abebc8564ca8a9254cdc9c0feb8f588860e58b3e1f9cf3dd",
+        "study": "06.primary"
+      },
+      {
+        "reference": "d183996215618e58215d6aa9cff0fff559faa8d0c0b3ccde57cc4fdb409b9030",
+        "source": "3b0a4fba2a7bc984f63c4e85427c3308662539a4413904d72811c64fd78242e4",
+        "study": "06.second"
+      },
+      {
+        "reference": "8cd92114076617d8e9361375a8971d1b40210ec203bf5b13f3ad313e6b759dd6",
+        "source": "e35daff050ec696de9079be6b450997771dec38d26ff145450f86f35ca9ca8df",
+        "study": "07.primary"
+      },
+      {
+        "reference": "f01bcd957c1be3d387083005bbeb4a3967e08ec729c44b7ba1d6f49ff69cc514",
+        "source": "1197a75f91b30bf48cde1fa69d620da08ebb376f763656308580a7b85c59e25e",
+        "study": "07.second"
+      },
+      {
+        "reference": "3535b9ae7fcde340c36e27efa34447f3ba8a9338568f17432ededa1f6db3d4b8",
+        "source": "957798d7f16e261fca674945516604306145565cce53a41c46b358d19ec349a7",
+        "study": "08.primary"
+      },
+      {
+        "reference": "24d8df5aba8e5dad3eab3681a10adc592fe6f32b2ec4268c14f86fdc39d844ed",
+        "source": "7a9055888d36f88a72e5199ecb6950c7a98a623020b6f9f9057097bcd40e7766",
+        "study": "08.second"
+      },
+      {
+        "reference": "4d3cf650df67e9e72db136c9bb35c849b7980c75c7a91b35f40de289cdc827c8",
+        "source": "756b0b30bbba3be63341df0fb05ab54b12fde13b9291b1bee955e0683a3ca492",
+        "study": "09.primary"
+      },
+      {
+        "reference": "7758388314f78be07488670764bf80a784ae898860616dce0b5505f43f7875f2",
+        "source": "35a6a8ddbd405909294380f92bd78f3b507f0f8754cf99a091317e947d82c7d5",
+        "study": "09.second"
+      },
+      {
+        "reference": "028bd46c0948776129408286003521772f12568b217adc93a2efc919973da8f5",
+        "source": "fc0e6665f30a259ddaf986de4d7ac831affc00da36561367149636eeb1a3a126",
+        "study": "10.primary"
+      },
+      {
+        "reference": "8bcfdff4255b352f5a9440ea9cc854f7ae13760d7a1e5f9d271beaee33bd6e07",
+        "source": "95cdd183a1b96c54fef82c1f10e848707e033dc3a17c7d87dd8c5e1c20437e8c",
+        "study": "10.second"
+      }
+    ],
+    "roles": {
+      "Action": "term-action",
+      "HiddenState": "term-hidden-state",
+      "Observation": "term-observation",
+      "Outcome": null
+    },
+    "version": "2026.12.12"
+  },
+  "jsonschema": "4.26.0",
+  "numpy": "2.5.5",
+  "ontology": {
+    "bridge": "a63f6ab25d8f3ba8fb7922913ad9a39e02949ba09329ff8113381bb35c57a2e0",
+    "commit": "4891a2110c355c7581cf171f9724423d4bf561fc",
+    "counts": {
+      "declaredLabels": 64,
+      "resolvedDeclaredLabels": 15,
+      "terms": 429,
+      "unresolvedDeclaredLabels": 49
+    },
+    "export": "7d1ef87d4f26e06fc0ce9837ec212f6b09bcf3b9bcd7cbe261f929763533841f",
+    "negative_control": true,
+    "release": {
+      "date": "2023-05-25",
+      "label": "May 25, 2023",
+      "version": "v5"
+    },
+    "schema": "2cc958c9307edef5cb488e638cff42018721dac61eedbee84ad3792cccace8e1",
+    "source": "5ce48583956ebf20769464864332cf66519dc51303bbe973862577a3288a0f59",
+    "validator": "56dd161a33249c271c49347389a49d08f0806864daa26c9d0aa16317d27561ff"
+  },
+  "python": "3.14.10",
+  "readers": [
+    {
+      "commit": "7a50479c0f899f95022b224432092f01a789c354",
+      "reader_sha256": "731f51706d5e9dfce682e0f9c7badb983825a968dcab8e0b1b7b909278aab913"
+    },
+    {
+      "commit": "7849ea84edc5abe82a988590a6cf39d62f5fa559",
+      "reader_sha256": "731f51706d5e9dfce682e0f9c7badb983825a968dcab8e0b1b7b909278aab913"
+    },
+    {
+      "commit": "736e74491ccecaa41101e4b117582be36122f09c",
+      "reader_sha256": "731f51706d5e9dfce682e0f9c7badb983825a968dcab8e0b1b7b909278aab913"
+    }
+  ],
+  "schema": "gnn-reader-qualification/v1",
+  "sensing": {
+    "combinations": 3125,
+    "enumeration_sha256": "c54e67c0f2f58095c91c39e30b2410d05761e85ea6d59113081b99546dc5e3be",
+    "fep_commit": "be32b8e6daf0eeed1972381a26e863d8ae6eb629",
+    "formula_sha256": "43087d35a45131f1de5299b1d3fed6e75d15202e15a90ea1a5737d6c7a46c6bd",
+    "informative_zero": 1856,
+    "max_abs_error": {
+      "channel": 5.551115123125783e-17,
+      "costs": 4.440892098500626e-16,
+      "preference": 0.0,
+      "terminal_efe": 1.1102230246251565e-16
+    },
+    "policies_per_case": 4,
+    "positive": 644,
+    "sensing_sha256": "ec3321fa11c8c78ba314d6c0ff625a2b2238b00d94b8f26dea316ac8bf2a36c0"
+  }
+}
