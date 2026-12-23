@@ -41,6 +41,6 @@ The controls cover shared synthetic inputs and two narrow generative structures.
 
 ## Passive controls with two inference targets
 
-Run `python3.13 scripts/model_study.py`. The forward reference computes the current latent belief for a positive then negative sequence. The backward analysis changes the target to the earlier state and integrates over both possible second observations. It leaves the receipt definition unchanged. Compare the direct and retrospective gains in `evidence/model-study.json` using the conditional law after the first positive observation.
+Run `python3.15 scripts/model_study.py`. The forward reference computes the current latent belief for a positive then negative sequence. The backward analysis changes the target to the earlier state and integrates over both possible second observations. It leaves the receipt definition unchanged. Compare the direct and retrospective gains in `evidence/model-study.json` using the conditional law after the first positive observation.
 
 When entering the positive state is just as likely as staying in it, the later reading cannot teach us about the earlier hidden state. With an identity transition the two labels denote the same random variable. These limiting cases catch index reversals that can survive an otherwise plausible posterior. The tests also enumerate all eight state and second-emission combinations. No domain simulator is imported.

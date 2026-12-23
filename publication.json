@@ -1,10 +1,10 @@
 {
-  "alt": "Targeted omissions needed to erase the leading score across twenty paired comparisons.",
+  "alt": "Graphical abstract. Question: when does copied evidence mislead a calibrated reader? A repeat report copies the previous report with probability c and carries a flag that can flip with error e. Flag-only information at frozen copy rates is 0.031315 nats per repeat in swarm, 0.022410 in replication and 0.010791 in proof repair, changing the preferred action on 13, 5 and 0 of 101 copy probabilities. On 128 held-out worlds, reader losses in nats per decision are: Ignore flag 0.41744; Transported 0.46461; Fresh only 0.45330; Recalibrated 0.38300. The paired transported minus ignore-flag contrast is +0.04717 nats per decision (SE 0.01829; better in 66, worse in 62); lower loss is better, so transported is worse on average (0.46461 vs 0.41744 nats per decision). Across twenty studies there are 20480 paired comparisons with 7918 ties and 6 of 40 settings all-tie; 10 of 10 frozen controls agree on 37 metrics within tolerance 1e-12 (max deviation 4.257e-13); 5 of 7 passive filters show a strict earlier-state gain gap (maximum 0.176181 nats). Scope: synthetic finite models only; no field validation, producer attestation or peer review.",
   "category": "Numerical verification",
   "components": {
-    "scripts/illustrate.py": "51144c051c10d715bb41eb047f5d6a98ba1a4dcb5a6396004ba33a0ab15ac4f2",
-    "scripts/offline.py": "9ca981a87f091c9e172a5f0c33ffbf9ed24ba2fe72502eedcb7dd45635ab18ee",
-    "tests/test_publication.py": "dabb28a90cedaa53caf037f2c54b4944ecc5c9f6cde9bf586f43cfc4f5126a32"
+    "scripts/illustrate.py": "95af9a82e96c0556788a9681a85c0d7b0e51495e5eae16d5af83b75904219d41",
+    "scripts/offline.py": "77b723d5e171f51dc21e52ccc5f5232fb834be0f58836cd92bc6f86f84defc31",
+    "tests/test_publication.py": "fb4a01c149e93eb8016d3033cd02917a7222be7c33a286b7c2bebffca4de51dd"
   },
   "doi": "10.5281/zenodo.25247820",
   "domains": [
@@ -19,7 +19,7 @@
     "Transit",
     "Case law"
   ],
-  "heading": "How much does a result depend on a few pairs?",
+  "heading": "When does copied evidence mislead a calibrated reader?",
   "phase": "mechanism",
   "previous": "d727269950ee75151e9047f432c8bdbb7c425af8",
   "title": "Independent checks for generative models under changing observation laws",

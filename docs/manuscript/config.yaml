@@ -2,7 +2,8 @@ paper:
   title: Independent checks for generative models under changing observation laws
   cover:
     image: docs/manuscript/figures/cover.png
-    alt: Targeted omissions needed to erase the leading score across twenty paired comparisons.
+    alt: 'Graphical abstract. Question: when does copied evidence mislead a calibrated reader? A repeat report copies the previous report with probability c and carries a flag that can flip with error e. Flag-only information at frozen copy rates is 0.031315 nats per repeat in swarm, 0.022410 in replication and 0.010791 in proof repair, changing the preferred action on 13, 5 and 0 of 101 copy probabilities. On 128 held-out worlds, reader losses in nats per decision are: Ignore flag 0.41744; Transported 0.46461; Fresh only 0.45330; Recalibrated 0.38300. The paired transported minus ignore-flag contrast is +0.04717 nats per decision (SE 0.01829; better in 66, worse in 62); lower loss is better, so transported is worse on average (0.46461 vs 0.41744 nats per decision). Across twenty studies there are 20480 paired comparisons with 7918 ties and 6 of 40 settings all-tie; 10 of 10 frozen controls agree on 37 metrics within tolerance 1e-12 (max deviation 4.257e-13); 5 of 7 passive filters show
+      a strict earlier-state gain gap (maximum 0.176181 nats). Scope: synthetic finite models only; no field validation, producer attestation or peer review.'
   frontmatter:
   - 00a_plate.md
   - 00b_plate.md
