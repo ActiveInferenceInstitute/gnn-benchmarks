@@ -5,10 +5,10 @@ type: software
 authors:
 - name: Active Inference Institute
 license: Apache-2.0
-version: 2026.12.16
+version: 2026.12.23
 abstract: A verifier with access only to recorded outcomes can detect an incorrect average while accepting a score computed from an impossible action. We tested the boundary of such verification in twenty synthetic studies. An independent calculation reconstructed 20,480 mechanism and stress comparisons and 10,240 paired diagnostics. Without importing policy code it checked two prior specifications, enumerated latent paths for eighteen categorical probes and detected deliberately altered records. In six settings the policies tied on every label, so the observed data left the probability of winning conditional on a decisive outcome unmeasured. A separate channel experiment showed that a reader calibrated to a provenance tag could lose more than one that ignored it after tag errors shifted. These results distinguish what can be established by checking arithmetic, replaying actions and validating an observation model.
 repository-code: https://github.com/ActiveInferenceInstitute/gnn-benchmarks
-date-released: '2026-12-16'
+date-released: '2026-12-23'
 preferred-citation:
   type: unpublished
   title: Independent checks for generative models under changing observation laws
@@ -17,7 +17,7 @@ preferred-citation:
     given-names: Daniel Ari
     affiliation: Active Inference Institute
     orcid: https://orcid.org/0000-0001-6232-9096
-  doi: 10.5281/zenodo.25247820
+  doi: 10.5281/zenodo.25580284
   year: 2026
-  version: 2026.12.16
-  url: https://doi.org/10.5281/zenodo.25247820
+  version: 2026.12.23
+  url: https://doi.org/10.5281/zenodo.25580284
