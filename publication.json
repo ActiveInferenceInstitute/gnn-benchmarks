@@ -6,7 +6,9 @@
     "scripts/offline.py": "77b723d5e171f51dc21e52ccc5f5232fb834be0f58836cd92bc6f86f84defc31",
     "tests/test_publication.py": "fb4a01c149e93eb8016d3033cd02917a7222be7c33a286b7c2bebffca4de51dd"
   },
-  "doi": "10.5281/zenodo.25247820",
+  "concept_doi": "10.5281/zenodo.25247819",
+  "conceptrecid": "25247819",
+  "doi": "10.5281/zenodo.25580284",
   "domains": [
     "Bees",
     "Replication",
@@ -19,9 +21,15 @@
     "Transit",
     "Case law"
   ],
+  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-benchmarks/releases/tag/v2026.12.23",
   "heading": "When does copied evidence mislead a calibrated reader?",
   "phase": "mechanism",
   "previous": "d727269950ee75151e9047f432c8bdbb7c425af8",
+  "publication_date": "2026-12-23",
+  "release_status": "published",
+  "release_tag": "v2026.12.23",
   "title": "Independent checks for generative models under changing observation laws",
-  "version": "2026.12.16"
+  "version": "2026.12.23",
+  "zenodo_record_id": "25580284",
+  "zenodo_record_url": "https://zenodo.org/records/25580284"
 }

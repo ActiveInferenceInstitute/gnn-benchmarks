@@ -47,7 +47,7 @@ The registration index links the twenty protocols to their public commits. Use t
 
 ## Sensitivity analysis, figures and source access
 
-Use [the versioned source](https://github.com/ActiveInferenceInstitute/gnn-benchmarks/tree/v2026.12.16) to reproduce the figures. The `exploratory` directory records the additional analysis, and `exploratory/README.md` describes its role. Regenerate the figures and the graphical abstract deterministically with the pinned renderer environment:
+Use [the versioned source](https://github.com/ActiveInferenceInstitute/gnn-benchmarks/tree/v2026.12.23) to reproduce the figures. The `exploratory` directory records the additional analysis, and `exploratory/README.md` describes its role. Regenerate the figures and the graphical abstract deterministically with the pinned renderer environment:
 
 ```sh
 export TEMPLATE_ROOT=/path/to/pinned/template
@@ -55,7 +55,7 @@ export TEMPLATE_ROOT=/path/to/pinned/template
 python3.15 scripts/number_equations.py --check
 ```
 
-Registry entries in `docs/manuscript/figures/figure_registry.json` bind each image file to its label, caption, generator and alternative text; all plotted values are read from the evidence JSON by `scripts/illustrate.py`. The [formal checks](https://github.com/ActiveInferenceInstitute/gnn-research/tree/v2026.12.16/formal/recovery-check) separate calculations on recorded scores from conditional statements proved in Lean. The earlier experiments retain their own labels, protocols and numerical checks. The manuscript build requires the pinned Template tree and can be exercised from a clean revision with `sh run.sh paper` once `TEMPLATE_ROOT` and `PYTHON` are set as described in `docs/manuscript/README.md`.
+Registry entries in `docs/manuscript/figures/figure_registry.json` bind each image file to its label, caption, generator and alternative text; all plotted values are read from the evidence JSON by `scripts/illustrate.py`. The [formal checks](https://github.com/ActiveInferenceInstitute/gnn-research/tree/v2026.12.23.1/formal/recovery-check) separate calculations on recorded scores from conditional statements proved in Lean. The earlier experiments retain their own labels, protocols and numerical checks. The manuscript build requires the pinned Template tree and can be exercised from a clean revision with `sh run.sh paper` once `TEMPLATE_ROOT` and `PYTHON` are set as described in `docs/manuscript/README.md`.
 
 ## Authorship and AI assistance
 
