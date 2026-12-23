@@ -4,7 +4,7 @@
 
 Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.institute](mailto:daniel@activeinference.institute)
 
-**Preprint** · [DOI 10.5281/zenodo.25580284](https://doi.org/10.5281/zenodo.25580284) · [Concept DOI 10.5281/zenodo.25247819](https://doi.org/10.5281/zenodo.25247819) · [Source release v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-benchmarks/tree/v2026.12.23) · [Zenodo record 25580284](https://zenodo.org/records/25580284) · [Exploratory analysis](exploratory/) · [Offline HTML](paper/gnn-benchmarks.html)
+**Preprint** · [DOI 10.5281/zenodo.25580284](https://doi.org/10.5281/zenodo.25580284) · [Concept DOI 10.5281/zenodo.25247819](https://doi.org/10.5281/zenodo.25247819) · [Source release v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-benchmarks/tree/v2026.12.23) · [Zenodo record 25580284](https://zenodo.org/records/25580284) · [alphaXiv AI Track discussion](https://www.alphaxiv.org/abs/2612.independent-checks-generative-models-observation-laws) · [Exploratory analysis](exploratory/) · [Offline HTML](paper/gnn-benchmarks.html)
 
 For software citations, use the [GNN release index](https://github.com/ActiveInferenceInstitute/.github/blob/main/standards/gnn-releases.md) and the [core archive](https://doi.org/10.5281/zenodo.25306355). For an exact replay, follow the original engine revisions recorded with each result. The calendar date groups releases and does not override those pins.
 
