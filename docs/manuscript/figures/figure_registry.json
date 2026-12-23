@@ -6,7 +6,7 @@
       "caption": "Accounting for copying changes the selected action in two cases and leaves the strong fresh option preferred in proof repair.",
       "label": "fig:panel1",
       "metadata": {
-        "alt_text": "grid points. swarm-choice 401, replication 928, proof-repair 0."
+        "alt_text": "Deterministic copy-grid disagreement counts out of 1001 per case: Swarm choice 401 (40.1%); Replication 928 (92.7%); Proof repair 0 (0.0%). Copy-aware switch points: Swarm choice c=0.600; Replication c=0.073; Proof repair none."
       },
       "generated_by": "scripts/illustrate.py"
     },
@@ -15,7 +15,7 @@
       "caption": "Correcting beliefs after a copy-blind choice leaves a positive action penalty in two of the three frozen cases.",
       "label": "fig:panel2",
       "metadata": {
-        "alt_text": "nats. swarm-choice 0.0066438, replication 0.076238, proof-repair 0."
+        "alt_text": "Frozen action-choice penalties in nats: Swarm choice 0.006644 (copy-blind repeat vs optimum fresh at c=0.63); Replication 0.076238 (copy-blind repeat vs optimum fresh at c=0.48); Proof repair 0.000000 (copy-blind fresh vs optimum fresh at c=0.80)."
       },
       "generated_by": "scripts/illustrate.py"
     },
@@ -24,7 +24,7 @@
       "caption": "Copy-blind beliefs add expected log loss when the copy-blind policy selects repeat.",
       "label": "fig:panel3",
       "metadata": {
-        "alt_text": "nats. swarm-choice 0.12852, replication 0.043951, proof-repair 0."
+        "alt_text": "Frozen posterior belief penalties in nats with choice and total decomposition: Swarm choice belief 0.128521, choice 0.006644, total 0.135165; Replication belief 0.043951, choice 0.076238, total 0.120189; Proof repair belief 0.000000, choice 0.000000, total 0.000000."
       },
       "generated_by": "scripts/illustrate.py"
     },
@@ -33,7 +33,7 @@
       "caption": "The largest combined penalty across the grid reflects both the sampling decision and the ensuing beliefs.",
       "label": "fig:panel4",
       "metadata": {
-        "alt_text": "nats. swarm-choice 0.32897, replication 0.27177, proof-repair 0."
+        "alt_text": "Maximum combined penalties in nats over 1,001 copy probabilities, with separate component maxima: Swarm choice total 0.328975, choice 0.075266, belief 0.253708; Replication total 0.271769, choice 0.133518, belief 0.138251; Proof repair total 0.000000, choice 0.000000, belief 0.000000."
       },
       "generated_by": "scripts/illustrate.py"
     },
@@ -42,7 +42,7 @@
       "caption": "Each pair shows the number of copy probabilities favoring fresh at its original and doubled price.",
       "label": "fig:panel5",
       "metadata": {
-        "alt_text": "copy-grid points. Swarm 1x 41, Swarm 2x 10, Replication 1x 93, Replication 2x 32, Proof repair 1x 101, Proof repair 2x 101."
+        "alt_text": "Number of the 101 copy probabilities selecting fresh at original and doubled fresh-source price: Swarm 1x 41; Swarm 2x 10; Replication 1x 93; Replication 2x 32; Proof repair 1x 101; Proof repair 2x 101."
       },
       "generated_by": "scripts/illustrate.py"
     },
@@ -51,16 +51,43 @@
       "caption": "At frozen settings, a copy flag disambiguates the repeated positive outcome.",
       "label": "fig:panel6",
       "metadata": {
-        "alt_text": "nats per repeat. Swarm 0.031315, Replication 0.02241, Proof repair 0.010791."
+        "alt_text": "Information in a copy flag at frozen settings in nats per repeat (ordinary + flag-only = tagged): Swarm flag-only 0.031315 (ordinary 0.068623, tagged 0.099938, ceiling 0.024671); Replication flag-only 0.022410 (ordinary 0.057280, tagged 0.079690, ceiling 0.000000); Proof repair flag-only 0.010791 (ordinary 0.013590, tagged 0.024381, ceiling 0.000000)."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-7.png",
-      "caption": "Mean nats per decision across the held-out worlds. Lower values are preferred. The first two rows form the paired comparison.",
+      "caption": "Mean nats per decision across the 128 held-out worlds. Lower values are preferred; whiskers show ±1 SE and the first two rows form the paired comparison.",
       "label": "fig:panel7",
       "metadata": {
-        "alt_text": "nats per decision. ignore flag 0.41744, transported 0.46461, fresh only 0.4533, recalibrated 0.383."
+        "alt_text": "Held-out reader losses in nats per decision over 128 worlds with +/-1 SE: ignore flag 0.41744 (SE 0.04723); transported 0.46461 (SE 0.05835); fresh only 0.45330 (SE 0.07823); recalibrated 0.38300 (SE 0.05106). Paired transported minus ignore_flag contrast +0.04717 nats/decision (SE 0.01829; better in 66 worlds, worse in 62, ties 0)."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "protocol.png",
+      "caption": "Audit design and information boundary: frozen arithmetic controls, prospective paired studies, decision and channel sweeps, and the held-out transport test.",
+      "label": "fig:protocol",
+      "metadata": {
+        "alt_text": "Audit design schematic with four streams. Frozen arithmetic controls: 10 cases, 37 metrics, tolerance 1e-12, max deviation 4.257e-13, 9 altered receipts rejected. Prospective paired audit: 20 studies, 40 main settings, 20480 pairs, 7918 ties, 2340 changed ties, 60 settings with restored, 120 posterior rows, 18 categorical probes, 27 corruption classes rejected. Decision and channel sweeps: 3003 copy-grid points, 3 flag cases, 7 filters. Held-out transport: 128 worlds, contrast +0.04717 with SE 0.01829. Boundary: synthetic models only, no field validation or producer attestation."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "sensitivity.png",
+      "caption": "Preferred action across 101 repeat copy probabilities and four fresh-source price multipliers for the three frozen decision cases.",
+      "label": "fig:sensitivity",
+      "metadata": {
+        "alt_text": "Categorical action heatmap over 101 copy probabilities and four fresh-price multipliers for three frozen decision cases. Swarm choice: 0x fresh 65/101 repeat 36 stop 0, 1x fresh 41/101 repeat 60 stop 0, 2x fresh 10/101 repeat 91 stop 0, 4x fresh 0/101 repeat 93 stop 8; Replication: 0x fresh 101/101 repeat 0 stop 0, 1x fresh 93/101 repeat 8 stop 0, 2x fresh 32/101 repeat 69 stop 0, 4x fresh 0/101 repeat 84 stop 17; Proof repair: 0x fresh 101/101 repeat 0 stop 0, 1x fresh 101/101 repeat 0 stop 0, 2x fresh 101/101 repeat 0 stop 0, 4x fresh 101/101 repeat 0 stop 0."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "filter-gap.png",
+      "caption": "Earlier-state and current-state information from the second observation across seven passive filters; the gap is nonnegative and vanishes under an identity transition.",
+      "label": "fig:filter-gap",
+      "metadata": {
+        "alt_text": "Earlier-state versus current-state information in nats across 7 passive filters, conditioned on an initial positive observation: Ensemble music earlier 0.134819, current 0.226460, gap 0.091641; Supply chains earlier 0.093928, current 0.178763, gap 0.084836; Transients earlier 0.232171, current 0.255640, gap 0.023470; Ant labor earlier 0.064574, current 0.149093, gap 0.084519; Causal discovery earlier 0.048806, current 0.048806, gap 0.000000; Transit earlier 0.104698, current 0.280879, gap 0.176181; Precedent earlier 0.105400, current 0.105400, gap 0.000000. Strict gap in 5 of 7 filters; largest gap 0.176181 nats in transit."
       },
       "generated_by": "scripts/illustrate.py"
     }
