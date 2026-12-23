@@ -8,9 +8,12 @@ The empirical scope of the executable check is narrower than a claim about real-
 
 ## Reproduction
 
-Run `python3 scripts/domain_check.py` from the repository root and compare `evidence/domain-check.json` to the committed version. Run `python3 -m unittest discover -s tests -p test_domain_check.py` for independent boundary cases.
+Run `python3.15 scripts/domain_check.py` from the repository root and compare `evidence/domain-check.json` to the committed version. Run `python3.15 -m unittest discover -s tests -p test_domain_check.py` for independent boundary cases.
 
-For the separate proof audit, extract `Program/Proofs/PaidRead.zip` from the local restart and follow its README. Use a local copy of the dependencies pinned in `lean/lake-manifest.json`. Compare `formal/Domain.lean` to `PaidRead/lean/Domains/gnn-benchmarks.lean` byte for byte. Run `sh check.sh` from the extracted `PaidRead` folder. The verifier reports the axioms used by every theorem. No Mathlib installation is required for the standard numerical comparisons.
+For the separate proof audit, extract `Program/Proofs/PaidRead.zip` from the local restart and follow its README. Use a local copy of the dependencies pinned in `lean/lake-manifest.json`. Compare `formal/Domain.lean` to `PaidRead/lean/Domains/gnn-benchmarks.lean` byte for byte. Run `sh check.sh` from the extracted `PaidRead` folder. The verifier reports the axioms used by every theorem. No Mathlib installation is
+required for the standard numerical comparisons. This checkout carries only the
+`.lean` modules: the lakefile, manifest and `check.sh` live in the extracted
+archive, so Lean verification is external to this repository.
 
 ## Terminal reports
 
