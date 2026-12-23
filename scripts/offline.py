@@ -204,6 +204,7 @@ def create() -> None:
         "integration_sha256": digest(ROOT / "evidence/integration.json"),
         "offline_sha256": digest(path),
         "figures": a.figures,
+        "pages": printed.count("\f"),
         "mathml": a.maths,
         "numbered_equations": dict(expected),
         "contact": contact,

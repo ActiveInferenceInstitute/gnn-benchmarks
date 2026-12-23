@@ -3,7 +3,7 @@
   "category": "Numerical verification",
   "components": {
     "scripts/illustrate.py": "0a71f3fc6881f39e31569f975351d6a97f1c00c51c2ff48533792387ce26a618",
-    "scripts/offline.py": "a32df3e61f27f0867cd2a27e49e19daaf6155c1a1d5610d0b7fd43db006b085d",
+    "scripts/offline.py": "77b723d5e171f51dc21e52ccc5f5232fb834be0f58836cd92bc6f86f84defc31",
     "tests/test_publication.py": "4e2bfd3d23f9b0af45f6abced826738dc1a6ca6de064d10abf70f90c7ab1198f"
   },
   "doi": "10.5281/zenodo.25247820",
