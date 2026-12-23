@@ -2,7 +2,7 @@
 
 ## Primary contrast: the held-out reader reverses in the shifted environment
 
-The preassigned held-out contrast compares `transported` with the `ignore_flag` baseline on the same 128 worlds, subtracting the baseline mean from the transported mean within each world. The transported reader has a higher mean log loss by $+0.04717$ nats per decision (paired SE $0.01829$; an interval using $\pm1.96$ SE is $[0.01132, 0.08302]$). It has lower loss than the baseline in 66 worlds and higher loss in 62, with no ties. The 62 losses are larger on average than the 66 gains, so the more frequent favorable outcomes do not translate into a lower mean. [Table @tbl:readers] and [Figure @fig:panel7] display the four readers and this paired contrast; [@ex:heldout-reversal] records the exact source and shifted values alongside the held-out counts.
+The preassigned held-out contrast compares `transported` with the `ignore_flag` baseline on the same 128 worlds, subtracting the baseline mean from the transported mean within each world. The transported reader has a higher mean log loss by $+0.04717$ nats per decision (paired SE $0.01829$; an interval of about two standard errors around the contrast lies above zero). It has lower loss than the baseline in 66 worlds and higher loss in 62, with no ties. The 62 losses are larger on average than the 66 gains, so the more frequent favorable outcomes do not translate into a lower mean. [Table @tbl:readers] and [Figure @fig:panel7] display the four readers and this paired contrast; [@ex:heldout-reversal] records the exact source and shifted values alongside the held-out counts.
 
 | Reader | Source, exact | Shifted, exact | Held-out simulation |
 |:--|--:|--:|--:|

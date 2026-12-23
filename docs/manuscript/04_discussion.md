@@ -166,7 +166,7 @@ Each term is at most its capped part plus the positive excess. Sorting contribut
 
 The exploratory margins record these omission counts under the mechanism setting in `exploratory/margins.json`; the label "all" marks a comparison in which every contribution favors the same arm. For a strict sample lead, ranking paired contributions from most to least favorable to the leading arm and removing that prefix gives the smallest number of omissions capable of erasing the lead. Among 50 strict score comparisons, 47 admit such an omission while retaining at least one pair. In three, every pair favors the same arm. This diagnostic measures concentration in the released ledgers. It does not estimate a probability of failure.
 
-These calculations take the stored binary floating-point scores as exact rationals. In the telescope scheduling comparison, removing six selected pairs leaves a mean lead of about $10^{-19}$, negligible at the precision of the original arithmetic. The exact count of seven should be read with that qualification. The accompanying Lean development proves the conditional inequalities and checks recorded comparisons. The proofs do not establish field validity or the appropriateness of any recovery weight.
+These calculations take the stored binary floating-point scores as exact rationals. In the telescope scheduling comparison, removing six selected pairs leaves a mean lead negligible at the precision of the original binary64 arithmetic. The exact count of seven should be read with that qualification. The accompanying Lean development proves the conditional inequalities and checks recorded comparisons. The proofs do not establish field validity or the appropriateness of any recovery weight.
 
 ## What a sample of ties can exclude
 
