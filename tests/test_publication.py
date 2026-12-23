@@ -117,6 +117,11 @@ class PublicationTests(previous.PublicationTests):
         self.assertIn(str(summary["pairs"]), protocol_alt)
         self.assertIn(str(summary["ties"]), protocol_alt)
         self.assertIn(str(audit["categorical_probes"]), protocol_alt)
+        self.assertIn(f"{audit['settings']} settings with restored", protocol_alt)
+        self.assertIn(
+            f"{len(audit['rejected_corruptions'])} corruption classes rejected",
+            protocol_alt,
+        )
         self.assertIn(f"{contrast['mean']:.5f}", protocol_alt)
         self.assertIn(f"{contrast['se']:.5f}", protocol_alt)
         sensitivity_alt = rows["fig:sensitivity"]["metadata"]["alt_text"]
@@ -137,6 +142,10 @@ class PublicationTests(previous.PublicationTests):
         self.assertIn(f"SE {contrast['se']:.5f}", held_alt)
         cover = json.loads((ROOT / "publication.json").read_bytes())
         self.assertIn(f"{contrast['mean']:.5f}", cover["alt"])
+        self.assertIn(
+            f"{model['strict_gap_count']} of {model['filter_count']} passive filters",
+            cover["alt"],
+        )
         self.assertIn("Scope: synthetic finite models", cover["alt"])
 
     def test_formal_blocks_equations_and_tables(self):

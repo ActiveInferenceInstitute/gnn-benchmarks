@@ -2,7 +2,7 @@
 
 ## Design at a glance
 
-The paper combines six finite controls and audit streams. [Table @tbl:design] states their questions, units, comparators, information boundaries, outcomes, pairing rules, sample sizes and uncertainty. [Figure @fig:protocol] summarizes how the streams draw on separate frozen records and where the evidence boundary lies. All inputs are synthetic and all numerical constants are declared in the repository; no stream estimates a real-world prevalence.
+The paper reports four evidence streams built on ten frozen controls: numerical receipt checks, a twenty-study paired audit, decision and channel sweeps, and a held-out transport test. [Table @tbl:design] states their questions, units, comparators, information boundaries, outcomes, pairing rules, sample sizes and uncertainty. [Figure @fig:protocol] summarizes how the streams draw on separate frozen records and where the evidence boundary lies. All inputs are synthetic and all numerical constants are declared in the repository; no stream estimates a real-world prevalence.
 
 | Design element | Specification across the evidence streams |
 |:--|:--|
@@ -13,11 +13,11 @@ The paper combines six finite controls and audit streams. [Table @tbl:design] st
 | Primary outcome | Absolute metric deviation against tolerance $10^{-12}$; paired stress mean gain in study units; choice and belief penalties in nats; flag-only information and price ceiling in nats; held-out log loss in nats per decision (lower preferred); earlier- and current-state mutual information with their gap in nats. |
 | Pairing | Shared declared case parameters and fixed channel; shared seed labels across mechanism, stress and restoration settings within each study; shared true distribution within each penalty term; shared first positive event across the two passive targets; matched worlds for readers with paired subtraction `transported − ignore_flag`. |
 | Sample sizes | 10 frozen cases, 37 metrics and 1,001 copy-probability points per decision case (3,003 total); 20 prospective studies × 512 labels = 10,240 labels, 20,480 mechanism-and-stress pairs, 40 main settings (60 with restoration); 3 × 101 flag-grid points; 7 passive filters; 64 development and 128 held-out worlds. |
-| Uncertainty | Exact rational arithmetic up to floating-point logarithms in the frozen controls (observed maximum deviation $4.257\times10^{-13}$); paired standard errors over world differences in the prospective studies; deterministic enumeration with no sampling interval in the grids and filters; paired standard error 0.01829 for the held-out contrast, with 66 better and 62 worse worlds and 7,918 ties overall (six of forty settings all-tie). |
+| Uncertainty | Exact rational arithmetic up to floating-point logarithms in the frozen controls (observed maximum deviation $4.257\times10^{-13}$); paired standard errors over world differences in the prospective studies; deterministic enumeration with no sampling interval in the grids and filters; paired standard error 0.01829 for the held-out contrast, with 66 better and 62 worse worlds; across the twenty prospective studies, 7,918 ties overall (six of forty settings all-tie). |
 
 : Design at a glance: questions, units, comparators, information boundaries, outcomes, pairing, sample sizes and uncertainty. {#tbl:design}
 
-![Audit design and information boundary: frozen arithmetic controls, prospective paired studies, decision and channel sweeps, and the held-out transport test.](figures/protocol.png){#fig:protocol width=96% fig-alt="Audit design schematic with four streams. Frozen arithmetic controls: 10 cases, 37 metrics, max deviation 4.257e-13. Prospective paired audit: 20 studies, 20480 pairs, 7918 ties, 2340 changed ties. Decision and channel sweeps: 3003 copy-grid points, 3 flag cases, 7 filters. Held-out transport: 128 worlds, contrast +0.04717 with SE 0.01829. Boundary: synthetic models only, no field validation or producer attestation."}
+![Audit design and information boundary: frozen arithmetic controls, prospective paired studies, decision and channel sweeps, and the held-out transport test.](figures/protocol.png){#fig:protocol width=96% fig-alt="Audit design schematic with four streams. Frozen arithmetic controls: 10 cases, 37 metrics, tolerance 1e-12, max deviation 4.257e-13, 9 altered receipts rejected. Prospective paired audit: 20 studies, 40 main settings, 20480 pairs, 7918 ties, 2340 changed ties, 60 settings with restored, 120 posterior rows, 18 categorical probes, 27 corruption classes rejected. Decision and channel sweeps: 3003 copy-grid points, 3 flag cases, 7 filters. Held-out transport: 128 worlds, contrast +0.04717 with SE 0.01829. Boundary: synthetic models only, no field validation or producer attestation."}
 
 ## Asymmetric observation and transport
 
@@ -60,7 +60,7 @@ The threshold in [@prop:action-threshold] depends only on the relative costs and
 
 ## Frozen decision and filter controls
 
-The earlier numerical tests hold the reporting mechanism fixed or introduce symmetric corruption. They isolate arithmetic, price and postprocessing from the calibration shift. In cases 01–03, the prior $\pi(s)$ over a binary state $S$ already conditions on a positive report. Each sensing action $a$ specifies a live positive rate $u_{as}$ and a state-independent missing rate $m_a$. For repeat, an independent copying event with probability $c_a$ reproduces the earlier positive report. Fresh uses $c_a=0$. The normalized report channel in [@eq:mc0cec57afbe2] is
+The earlier numerical tests hold the reporting mechanism fixed or introduce symmetric corruption. They isolate arithmetic, price and postprocessing from the calibration shift. In cases 01–03, the prior $\pi(s)$ over a binary state $S$ already conditions on a positive report. Each sensing action $a$ specifies a live positive rate $u_{as}$ and a state-independent missing rate $m_a$. For repeat, an independent copying event with probability $c_a$ reproduces the earlier positive report. Fresh uses $c_a=0$. The normalized report channel in [@eq:report-channel] is
 
 $$
 \begin{aligned}
@@ -68,14 +68,14 @@ P(+\mid s,a)&=c_a+(1-c_a)(1-m_a)u_{as},\\
 P(-\mid s,a)&=(1-c_a)(1-m_a)(1-u_{as}),\\
 P(\varnothing\mid s,a)&=(1-c_a)m_a.
 \end{aligned}
-$$ {#eq:mc0cec57afbe2}
+$$ {#eq:report-channel}
 
-Stop yields a single uninformative outcome and has zero cost. With $J_a(s,o)=\pi(s)P(o\mid s,a)$ and sampling cost $k_a$, the benchmark evaluates the net value in [@eq:mdf1d3a6d9e00],
+Stop yields a single uninformative outcome and has zero cost. With $J_a(s,o)=\pi(s)P(o\mid s,a)$ and sampling cost $k_a$, the benchmark evaluates the net value in [@eq:net-value],
 
 $$
 N(a)=\sum_{s,o:\,J_a(s,o)>0}J_a(s,o)
   \log\frac{J_a(s,o)}{\pi(s)\sum_t J_a(t,o)}-k_a.
-$$ {#eq:mdf1d3a6d9e00}
+$$ {#eq:net-value}
 
 The separate comparison computes information gain as $H(O\mid a)-\sum_s\pi(s)H(O\mid S=s,a)$. Both calculations use natural logarithms. The primary calculation preserves rational probability masses up to float conversion for the weighted logarithms. Net values are in nats and use neutral outcome preferences. When two actions tie exactly, the benchmark prefers stop, then repeat, then fresh.
 
@@ -89,9 +89,9 @@ For a predictive posterior $q$ and chosen action $a$, expected log loss plus cos
 
 $$
 L(a,q)=k_a-\sum_{s,o:\,J_a(s,o)>0} J_a(s,o)\log q(s\mid o,a).
-$$ {#eq:ma1622e335525}
+$$ {#eq:expected-log-loss}
 
-The choice penalty is $L(a_0,p)-L(a^*,p)$, where $p$ supplies the true posterior for the respective action. The belief penalty is $L(a_0,q_0)-L(a_0,p)$, where $q_0$ supplies the copy-blind posterior. Each term uses the true distribution generated by the action in that term, so the belief comparison holds the action and distribution fixed. The belief increment equals $\mathbb E_{O\mid a_0} D_{\mathrm{KL}}(p(\cdot\mid O,a_0)\Vert q_0(\cdot\mid O,a_0))$ [@gneiting2007]. The sum is the excess expected objective of choosing and updating with the copy-blind model in [@eq:ma1622e335525]; both additive terms are nonnegative because the posterior is Bayes-optimal for its own action and the true action maximizes net entropy gain.
+The choice penalty is $L(a_0,p)-L(a^*,p)$, where $p$ supplies the true posterior for the respective action. The belief penalty is $L(a_0,q_0)-L(a_0,p)$, where $q_0$ supplies the copy-blind posterior. Each term uses the true distribution generated by the action in that term, so the belief comparison holds the action and distribution fixed. The belief increment equals $\mathbb E_{O\mid a_0} D_{\mathrm{KL}}(p(\cdot\mid O,a_0)\Vert q_0(\cdot\mid O,a_0))$ [@gneiting2007]. The sum is the excess expected objective of choosing and updating with the copy-blind model in [@eq:expected-log-loss]; both additive terms are nonnegative because the posterior is Bayes-optimal for its own action and the true action maximizes net entropy gain.
 
 ## Sensitivity to fresh sampling cost
 
@@ -109,21 +109,21 @@ The evaluator compares each observed field with the stated expected identity and
 
 ## Retrospective test of the passive filters
 
-Fix the first observation at positive and denote that event by $D$. Let $q_s=P(S_1=s\mid D)$. To find how a later observation $y$ changes belief about the earlier state, first average the second emission law over transitions and then condition backwards using [@eq:m3dc2bc0d2902].
+Fix the first observation at positive and denote that event by $D$. Let $q_s=P(S_1=s\mid D)$. To find how a later observation $y$ changes belief about the earlier state, first average the second emission law over transitions and then condition backwards using [@eq:passive-backward].
 
 $$
 b_s(y)=\sum_t T(t\mid s)P(y\mid t),\qquad
 P(S_1=s\mid D,y)=\frac{q_s b_s(y)}{\sum_u q_u b_u(y)}.
-$$ {#eq:m3dc2bc0d2902}
+$$ {#eq:passive-backward}
 
-We average over both possible second observations under $P(y\mid D)$, including neither a posterior nor a loss contribution for an impossible outcome. Write $I_j=I(S_j;Y_2\mid D)$ in nats. Because the emission depends on $S_1$ only through $S_2$, the entropy chain rule gives the nonnegative gap in [@eq:m0e84cd859c89],
+We average over both possible second observations under $P(y\mid D)$, including neither a posterior nor a loss contribution for an impossible outcome. Write $I_j=I(S_j;Y_2\mid D)$ in nats. Because the emission depends on $S_1$ only through $S_2$, the entropy chain rule gives the nonnegative gap in [@eq:passive-gap],
 
 $$
 I_2-I_1=I(S_2;Y_2\mid S_1,D)\geq 0.
-$$ {#eq:m0e84cd859c89}
+$$ {#eq:passive-gap}
 
 ::: {#prop:passive-gap .proposition title="Nonnegative information gap for the earlier state"}
-Condition on the first observation $D=\{S_1=+\}$ in a two-state hidden Markov model whose second emission depends on $S_1$ only through $S_2$. For the second observation $Y_2$, $I(S_2;Y_2\mid D)-I(S_1;Y_2\mid D)=I(S_2;Y_2\mid S_1,D)\ge 0$. Equality holds when $S_2$ is independent of $S_1$ given $D$, in particular under an identity transition where $S_2=S_1$. If both transition rows are equal, then $S_1$ and $S_2$ are independent and $I(S_1;Y_2\mid D)=0$.
+Condition on the first observation $D=\{S_1=+\}$ in a two-state hidden Markov model whose second emission depends on $S_1$ only through $S_2$. For the second observation $Y_2$, $I(S_2;Y_2\mid D)-I(S_1;Y_2\mid D)=I(S_2;Y_2\mid S_1,D)\ge 0$. Equality (zero gap) holds when $S_2$ and $Y_2$ are conditionally independent given $(S_1,D)$; in particular, under an identity transition $S_2=S_1$, the state $S_2$ is determined by $S_1$. If both transition rows are equal, then $S_1$ and $S_2$ are independent given $D$ and $I(S_1;Y_2\mid D)=0$.
 :::
 
 [@prop:passive-gap] makes the two limiting controls explicit. The implementation computes $I_1$ by the expected decrease in first-state entropy and $I_2$ by the difference between predictive and emission entropies. It uses rational masses before logarithms. An identity transition implies equality; a control setting both transition rows to the same distribution removes all first-state information from the next report. Each case runs under the frozen transition and this reset. Differences below the benchmark tolerance count as numerical ties.
@@ -171,7 +171,7 @@ For $0\leq e_1<e_2\leq 1/2$, a second independent flip with probability $(e_2-e_
 The validation protocol separates the aims, data-generating mechanisms, estimands, methods and performance measures [@morris2019simulation]. A second implementation draws each world. Both policies receive the same admissible observations. A second evaluator reconstructs charges and recovery from the realized decisions. The experiment shares model assumptions and policy definitions with the earlier study, and the protocol and scoring rules were committed before labels were drawn, following the logic of preregistration [@nosek2018].
 
 ::: {#def:paired-world .definition title="Matched world contrast and information boundary"}
-A matched world $i$ has an exogenous condition $z_i$ fixed before any action and shared by two policies $P$ and $B$. Each policy receives only the observations admissible to it at the time of its action; evaluator-only truth and unreleased reports are excluded. With oriented arm scores $Y_{i,P}$ and $Y_{i,B}$, where orientation $\sigma$ equals one for maximization and is negated for minimization, the paired contrast is $D_i=\sigma(Y_{i,P}-Y_{i,B})$, with positive values favoring $P$. Differences are formed within world before averaging; successive actions and nested readouts are not treated as independent replications.
+A matched world $i$ has an exogenous condition $z_i$ fixed before any action and shared by two policies $P$ and $B$. Each policy receives only the observations admissible to it at the time of its action; evaluator-only truth and unreleased reports are excluded. With raw arm scores $S_{i,P}$ and $S_{i,B}$, where orientation $\sigma$ equals one for maximization and is negated for minimization, the paired contrast is $D_i=\sigma(S_{i,P}-S_{i,B})$, with positive values favoring $P$. Differences are formed within world before averaging; successive actions and nested readouts are not treated as independent replications.
 :::
 
 Let $g_{ic}$ be the score gain for world $i$ in condition $c$, oriented so a benefit is positive. Each label is reused across the mechanism and stress conditions. By [@def:paired-world], the unit of uncertainty is the paired world. For $n=512$ we estimate the change in effect and its Monte Carlo variance by
@@ -181,10 +181,10 @@ d_i = g_{i,S}-g_{i,M}, \qquad
 \widehat{\Delta}=\frac{1}{n}\sum_{i=1}^{n}d_i, \qquad
 \widehat{\mathrm{Var}}(\widehat{\Delta}) =
 \frac{\sum_{i=1}^{n}(d_i-\widehat{\Delta})^2}{n(n-1)}.
-$$ {#eq:m5e24285ad9e2}
+$$ {#eq:paired-contrast-variance}
 
-The estimator in [@eq:m5e24285ad9e2] retains within-label dependence. Differences between settings can combine several changes to the world law. Sensitivity checks using development labels isolate particular changes; the exploratory two-factor interactions are reported separately and are not multiplicity-adjusted. Uncertainty about a real population or a misspecified simulator is outside this calculation.
+The estimator in [@eq:paired-contrast-variance] retains within-label dependence. Differences between settings can combine several changes to the world law. Sensitivity checks using development labels isolate particular changes; the exploratory two-factor interactions are reported separately and are not multiplicity-adjusted. Uncertainty about a real population or a misspecified simulator is outside this calculation.
 
 ## Held-out transport comparators
 
-The transported-provenance experiment separates the source environment (64 development worlds) from a shifted environment (128 held-out worlds). Every reader sees the same pair of reports and tag; the readers differ only in the channel law used to form their posterior. The flag-blind baseline ignores the tag, the transported proposal applies the source law regardless of the actual environment, the fresh-only comparator ignores copying, and the recalibrated oracle uses the shifted law. The preassigned contrast is the paired mean log loss of `transported` minus `ignore_flag` in nats per decision, with lower loss preferred; positive values therefore favor the baseline. Paired standard errors use the world-level differences. The oracle represents a reference available only when the shifted channel parameters are known; an operating system would have to estimate them from separate data. The primary health check compares the entropy and log-loss decompositions on every copy-grid point, while the held-out contrast tests transport under one specified shift rather than a distribution of shifts.
+The transported-provenance experiment separates the source environment (64 development worlds) from a shifted environment (128 held-out worlds). Every reader sees the same pair of reports and tag; the readers differ only in the channel law used to form their posterior. The flag-blind baseline ignores the tag, the transported proposal applies the source law regardless of the actual environment, the fresh-only comparator ignores copying, and the recalibrated oracle uses the shifted law. The preassigned contrast is the paired mean log loss of `transported` minus `ignore_flag` in nats per decision, with lower loss preferred; positive values therefore favor the baseline. Paired standard errors use the world-level differences. The oracle represents a reference available only when the shifted channel parameters are known; an operating system would have to estimate them from separate data. The frozen-control health check compares the entropy and log-loss decompositions on every copy-grid point, while the held-out contrast tests transport under one specified shift rather than a distribution of shifts.

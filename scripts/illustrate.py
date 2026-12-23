@@ -154,18 +154,18 @@ def plate_frame(title, number, subtitle):
     im = Image.new("RGB", (1800, 1350), WHITE)
     d = ImageDraw.Draw(im)
     d.rectangle((64, 32, 1736, 42), fill=ACCENT)
-    text(d, (72, 88), "GNN   /   " + SPEC["series"].upper(), 25, ACCENT, BOLD)
-    text(d, (1728, 88), f"PLATE {number:02d}  /  04", 24, INK, MONO, anchor="rm")
-    text(d, (72, 172), title, 46, INK, BOLD, width=1656)
-    text(d, (72, 238), subtitle, 26, MUTED, width=1656)
+    text(d, (72, 88), "GNN   /   " + SPEC["series"].upper(), 27, ACCENT, BOLD)
+    text(d, (1728, 88), f"PLATE {number:02d}  /  04", 25, INK, MONO, anchor="rm")
+    text(d, (72, 172), title, 48, INK, BOLD, width=1656)
+    text(d, (72, 240), subtitle, 28, MUTED, width=1656)
     return im, d
 
 
 def plate_takeaway(d, note, source):
     d.line((72, 1090, 1728, 1090), fill=RULE, width=2)
-    text(d, (72, 1138), "TAKEAWAY", 22, ACCENT, BOLD)
-    paragraph(d, (72, 1182), note, 28, 1656, INK, leading=40)
-    text(d, (72, 1306), source, 19, MUTED, MONO, width=1656)
+    text(d, (72, 1136), "TAKEAWAY", 24, ACCENT, BOLD)
+    paragraph(d, (72, 1182), note, 30, 1656, INK, leading=42)
+    text(d, (72, 1306), source, 21, MUTED, MONO, width=1656)
 
 
 def draw_panel_1(p):
@@ -179,19 +179,19 @@ def draw_panel_1(p):
     values = p["values"]
     cases = list(PILOT["copy_sweeps"].values())
     total = cases[0]["grid_points"]
-    left, right = 470, 1380
+    left, right = 490, 1380
     top, bottom = 330, 900
     gap = (bottom - top) / len(values)
     for i, (name, value, sweep) in enumerate(zip(names, values, cases, strict=True)):
         y = top + gap * (i + 0.5)
-        text(d, (72, y - 34), name, 34, INK, BOLD, width=370)
+        text(d, (72, y - 34), name, 36, INK, BOLD, width=400)
         switches = sweep["true_action_switches"]
         if switches:
             switch = switches[0]
             annotation = f"switch at c={switch['copy']:.3f}: {switch['from']} to {switch['to']}"
         else:
             annotation = "no switch: fresh preferred throughout"
-        text(d, (72, y + 12), annotation, 21, MUTED, width=370)
+        paragraph(d, (72, y + 12), annotation, 23, 400, MUTED, leading=28)
         d.rounded_rectangle((left, y - 23, right, y + 23), 12, fill=SOFT_ACCENT)
         width = round((right - left) * value / total)
         if width > 0:
@@ -199,14 +199,14 @@ def draw_panel_1(p):
         if value == 0:
             dot(d, left + 4, y, 10, INK)
         text(d, (1728, y - 4), f"{value} / {total}", 35, INK, MONO_BOLD, anchor="rm")
-        text(d, (1728, y + 38), pct(value, total), 23, MUTED, MONO, anchor="rm")
+        text(d, (1728, y + 38), pct(value, total), 25, MUTED, MONO, anchor="rm")
     axis_y = 962
     d.line((left, axis_y, right, axis_y), fill=INK, width=3)
     for tick in (0, 250, 500, 750, 1000):
         x = left + (right - left) * tick / total
         d.line((x, axis_y - 8, x, axis_y + 8), fill=INK, width=2)
-        text(d, (x, axis_y + 38), str(tick), 22, MUTED, MONO, anchor="mm")
-    text(d, (right, axis_y + 82), f"copy-grid points (of {total})", 22, MUTED, anchor="rm")
+        text(d, (x, axis_y + 38), str(tick), 24, MUTED, MONO, anchor="mm")
+    text(d, (right, axis_y + 82), f"copy-grid points (of {total})", 24, MUTED, anchor="rm")
     plate_takeaway(
         d,
         SPEC["interpretation"][0],
@@ -236,17 +236,15 @@ def draw_panel_2(p):
     values = p["values"]
     sweeps = list(PILOT["copy_sweeps"].values())
     vmax = max(values) * 1.18 or 1.0
-    left, right = 470, 1360
+    left, right = 490, 1360
     top, bottom = 340, 860
     gap = (bottom - top) / len(values)
     for i, (name, value, sweep) in enumerate(zip(names, values, sweeps, strict=True)):
         y = top + gap * (i + 0.5)
         frozen = sweep["frozen"]
-        text(d, (72, y - 30), name, 34, INK, BOLD, width=370)
-        annotation = (
-            f"frozen c={frozen['copy']:.2f} · copy-blind {frozen['naive_action']} · optimum {frozen['true_action']}"
-        )
-        text(d, (72, y + 14), annotation, 20, MUTED, width=370)
+        text(d, (72, y - 34), name, 36, INK, BOLD, width=400)
+        text(d, (72, y + 2), f"c={frozen['copy']:.2f} · copy-blind {frozen['naive_action']}", 22, MUTED, width=400)
+        text(d, (72, y + 32), f"optimum {frozen['true_action']}", 22, MUTED, width=400)
         d.line((left, y, right, y), fill=SOFT_ACCENT, width=12)
         x = left + (right - left) * value / vmax
         d.line((left, y, x, y), fill=ACCENT, width=12)
@@ -261,8 +259,8 @@ def draw_panel_2(p):
         val = k * step
         x = left + (right - left) * val / vmax
         d.line((x, axis_y - 8, x, axis_y + 8), fill=INK, width=2)
-        text(d, (x, axis_y + 36), fmt(val, 3), 22, MUTED, MONO, anchor="mm")
-    text(d, (72, axis_y), "nats", 23, MUTED)
+        text(d, (x, axis_y + 36), fmt(val, 3), 24, MUTED, MONO, anchor="mm")
+    text(d, (72, axis_y), "nats", 24, MUTED)
     plate_takeaway(d, SPEC["interpretation"][1], "Source: evidence/pilot.json · copy_sweeps.*.frozen.choice_penalty")
     save(im, "panel-2.png")
     alt = (
@@ -288,15 +286,15 @@ def draw_panel_3(p):
     totals = [s["frozen"]["total_penalty"] for s in sweeps]
     choices = [s["frozen"]["choice_penalty"] for s in sweeps]
     vmax = max(totals) * 1.18 or 1.0
-    left, right = 500, 1300
+    left, right = 520, 1300
     top, bottom = 330, 900
     gap = (bottom - top) / len(values)
     for i, (name, belief, total, choice) in enumerate(
         zip(names, values, totals, choices, strict=True)
     ):
         y = top + gap * (i + 0.5)
-        text(d, (72, y - 30), name, 34, INK, BOLD, width=390)
-        text(d, (72, y + 14), f"total penalty {total:.6f} nats", 21, MUTED, width=390)
+        text(d, (72, y - 32), name, 36, INK, BOLD, width=420)
+        text(d, (72, y + 12), f"total penalty {total:.6f} nats", 23, MUTED, width=420)
         w_choice = (right - left) * choice / vmax
         w_belief = (right - left) * belief / vmax
         d.rounded_rectangle((left, y - 24, left + w_choice, y + 24), 8, fill=ORANGE)
@@ -304,10 +302,10 @@ def draw_panel_3(p):
             d.rounded_rectangle((left + w_choice, y - 24, left + w_choice + w_belief, y + 24), 8, fill=ACCENT)
         else:
             dot(d, left, y, 9, INK)
-        text(d, (left + w_choice / 2, y - 48), "choice", 18, ORANGE, BOLD, anchor="mm")
-        text(d, (left + w_choice + w_belief / 2, y + 48), "belief", 18, ACCENT, BOLD, anchor="mm")
+        text(d, (left + w_choice / 2, y - 48), "choice", 20, ORANGE, BOLD, anchor="mm")
+        text(d, (left + w_choice + w_belief / 2, y + 48), "belief", 20, ACCENT, BOLD, anchor="mm")
         text(d, (1728, y - 4), f"{belief:.6f} nats", 31, INK, MONO_BOLD, anchor="rm")
-        text(d, (1728, y + 38), f"choice {choice:.6f}", 20, MUTED, MONO, anchor="rm")
+        text(d, (1728, y + 38), f"choice {choice:.6f}", 22, MUTED, MONO, anchor="rm")
     axis_y = 950
     step = 0.05
     ticks = [k * step for k in range(0, int(math.floor(vmax / step)) + 1)]
@@ -315,8 +313,8 @@ def draw_panel_3(p):
     for val in ticks:
         x = left + (right - left) * val / vmax
         d.line((x, axis_y - 8, x, axis_y + 8), fill=INK, width=2)
-        text(d, (x, axis_y + 36), fmt(val, 2), 22, MUTED, MONO, anchor="mm")
-    text(d, (72, axis_y), "nats", 23, MUTED)
+        text(d, (x, axis_y + 36), fmt(val, 2), 24, MUTED, MONO, anchor="mm")
+    text(d, (72, axis_y), "nats", 24, MUTED)
     plate_takeaway(d, SPEC["interpretation"][2], "Source: evidence/pilot.json · copy_sweeps.*.frozen.belief_penalty and total_penalty")
     save(im, "panel-3.png")
     alt = (
@@ -342,15 +340,16 @@ def draw_panel_4(p):
     max_choice = [s["max_choice_penalty"] for s in sweeps]
     max_belief = [s["max_belief_penalty"] for s in sweeps]
     vmax = max(values) * 1.15 or 1.0
-    left, right = 470, 1370
+    left, right = 490, 1370
     top, bottom = 350, 850
     gap = (bottom - top) / len(values)
     for i, (name, total, choice, belief) in enumerate(
         zip(names, values, max_choice, max_belief, strict=True)
     ):
         y = top + gap * (i + 0.5)
-        text(d, (72, y - 30), name, 34, INK, BOLD, width=370)
-        text(d, (72, y + 14), f"max choice {choice:.6f} · max belief {belief:.6f}", 20, MUTED, width=370)
+        text(d, (72, y - 34), name, 36, INK, BOLD, width=400)
+        text(d, (72, y + 2), f"max choice {choice:.6f}", 22, MUTED, width=400)
+        text(d, (72, y + 32), f"max belief {belief:.6f}", 22, MUTED, width=400)
         d.line((left, y, right, y), fill=SOFT_ACCENT, width=8)
         d.line((left, y, left + (right - left) * total / vmax, y), fill=ACCENT, width=8)
         marker(d, left + (right - left) * total / vmax, y, "diamond", ACCENT, 17)
@@ -359,11 +358,11 @@ def draw_panel_4(p):
         text(d, (1728, y - 4), f"{total:.6f} nats", 31, INK, MONO_BOLD, anchor="rm")
     legend_y = 920
     marker(d, left, legend_y, "diamond", ACCENT, 13)
-    text(d, (left + 24, legend_y), "max combined", 21, INK)
-    marker(d, left + 270, legend_y, "triangle", ORANGE, 11)
-    text(d, (left + 294, legend_y), "max choice", 21, INK)
-    marker(d, left + 500, legend_y, "square", TEAL, 10)
-    text(d, (left + 524, legend_y), "max belief", 21, INK)
+    text(d, (left + 24, legend_y), "max combined", 23, INK)
+    marker(d, left + 290, legend_y, "triangle", ORANGE, 11)
+    text(d, (left + 314, legend_y), "max choice", 23, INK)
+    marker(d, left + 520, legend_y, "square", TEAL, 10)
+    text(d, (left + 544, legend_y), "max belief", 23, INK)
     axis_y = 985
     step = 0.1
     ticks = [k * step for k in range(0, int(math.floor(vmax / step)) + 1)]
@@ -371,8 +370,8 @@ def draw_panel_4(p):
     for val in ticks:
         x = left + (right - left) * val / vmax
         d.line((x, axis_y - 8, x, axis_y + 8), fill=INK, width=2)
-        text(d, (x, axis_y + 34), fmt(val, 2), 22, MUTED, MONO, anchor="mm")
-    text(d, (72, axis_y), "nats", 23, MUTED)
+        text(d, (x, axis_y + 34), fmt(val, 2), 24, MUTED, MONO, anchor="mm")
+    text(d, (72, axis_y), "nats", 24, MUTED)
     plate_takeaway(d, SPEC["interpretation"][3], "Source: evidence/pilot.json · copy_sweeps.*.max_total_penalty, max_choice_penalty, max_belief_penalty")
     save(im, "panel-4.png")
     alt = (
@@ -390,14 +389,14 @@ def draw_panel_5(p):
     im = Image.new("RGB", (1800, 1120), WHITE)
     d = ImageDraw.Draw(im)
     d.rectangle((64, 32, 1736, 42), fill=ACCENT)
-    text(d, (72, 88), "GNN   /   " + SPEC["series"].upper(), 25, ACCENT, BOLD)
-    text(d, (1728, 88), "FOLLOW-UP", 24, INK, MONO, anchor="rm")
-    text(d, (72, 170), p["title"], 46, INK, BOLD, width=1656)
+    text(d, (72, 88), "GNN   /   " + SPEC["series"].upper(), 27, ACCENT, BOLD)
+    text(d, (1728, 88), "FOLLOW-UP", 25, INK, MONO, anchor="rm")
+    text(d, (72, 170), p["title"], 48, INK, BOLD, width=1656)
     text(
         d,
-        (72, 236),
+        (72, 238),
         "Fresh choices out of 101 copy probabilities per case at the original (1x) and doubled (2x) fresh-source price.",
-        25,
+        26,
         MUTED,
         width=1656,
     )
@@ -411,9 +410,9 @@ def draw_panel_5(p):
     for case_index, key in enumerate(case_keys):
         case = ROBUST["cases"][key]
         y = top + case_index * row_gap
-        text(d, (72, y - 14), case_name(key[3:]), 31, INK, BOLD, width=330)
+        text(d, (72, y - 14), case_name(key[3:]), 32, INK, BOLD, width=340)
         cost = case["parameters"]["fresh_cost"]
-        text(d, (72, y + 30), f"fresh price {cost:.3f} to {2 * cost:.3f} nats", 21, MUTED, width=330)
+        text(d, (72, y + 30), f"fresh price {cost:.3f} to {2 * cost:.3f} nats", 22, MUTED, width=340)
         one = values[case_index * 2]
         two = values[case_index * 2 + 1]
         d.line((left, y, right, y), fill=SOFT_ACCENT, width=10)
@@ -423,23 +422,23 @@ def draw_panel_5(p):
         marker(d, x1, y, "circle", ACCENT, 16)
         marker(d, x2, y, "square", ORANGE, 14)
         offset = 44 if one == two else 0
-        text(d, (x1, y - 44 - offset), f"1x: {one}/101", 22, ACCENT, MONO_BOLD, anchor="mm")
-        text(d, (x2, y + 44 + offset), f"2x: {two}/101", 22, ORANGE, MONO_BOLD, anchor="mm")
+        text(d, (x1, y - 44 - offset), f"1x: {one}/101", 24, ACCENT, MONO_BOLD, anchor="mm")
+        text(d, (x2, y + 44 + offset), f"2x: {two}/101", 24, ORANGE, MONO_BOLD, anchor="mm")
         delta = two - one
-        text(d, (1728, y - 6), f"{delta:+d} fresh points" if delta else "no change", 26, INK, MONO_BOLD, anchor="rm")
+        text(d, (1728, y - 6), f"{delta:+d} fresh points" if delta else "no change", 27, INK, MONO_BOLD, anchor="rm")
     axis_y = 960
     d.line((left, axis_y, right, axis_y), fill=INK, width=3)
     for tick in (0, 25, 50, 75, 100):
         x = left + (right - left) * tick / total
         d.line((x, axis_y - 8, x, axis_y + 8), fill=INK, width=2)
-        text(d, (x, axis_y + 32), str(tick), 21, MUTED, MONO, anchor="mm")
-    text(d, (72, axis_y), "copy-grid points (of 101)", 22, MUTED)
+        text(d, (x, axis_y + 32), str(tick), 22, MUTED, MONO, anchor="mm")
+    text(d, (72, axis_y), "copy-grid points (of 101)", 23, MUTED)
     d.line((72, 1024, 1728, 1024), fill=RULE, width=2)
     text(
         d,
         (72, 1068),
         "Deterministic fixture sensitivity with fixed repeat cost and observation channels; counts are not sampling estimates.",
-        22,
+        23,
         MUTED,
         width=1656,
     )
@@ -456,14 +455,14 @@ def draw_panel_6(p):
     im = Image.new("RGB", (1800, 1120), WHITE)
     d = ImageDraw.Draw(im)
     d.rectangle((64, 32, 1736, 42), fill=ACCENT)
-    text(d, (72, 88), "GNN   /   " + SPEC["series"].upper(), 25, ACCENT, BOLD)
-    text(d, (1728, 88), "CONTRAST", 24, INK, MONO, anchor="rm")
-    text(d, (72, 170), p["title"], 46, INK, BOLD, width=1656)
+    text(d, (72, 88), "GNN   /   " + SPEC["series"].upper(), 27, ACCENT, BOLD)
+    text(d, (1728, 88), "CONTRAST", 25, INK, MONO, anchor="rm")
+    text(d, (72, 170), p["title"], 48, INK, BOLD, width=1656)
     text(
         d,
-        (72, 236),
+        (72, 238),
         "Ordinary repeat information (light) plus the information supplied by the copy flag (violet), in nats per repeat.",
-        25,
+        26,
         MUTED,
         width=1656,
     )
@@ -481,15 +480,15 @@ def draw_panel_6(p):
         zip(labels, values, untagged, tagged, ceilings, cases, strict=True)
     ):
         y = top + gap * (i + 0.5)
-        text(d, (72, y - 30), name, 33, INK, BOLD, width=380)
-        text(d, (72, y + 12), f"frozen copy c={float(Fraction(case['frozen']['copy'])):.2f}", 20, MUTED, width=380)
+        text(d, (72, y - 32), name, 35, INK, BOLD, width=390)
+        text(d, (72, y + 12), f"frozen copy c={float(Fraction(case['frozen']['copy'])):.2f}", 22, MUTED, width=390)
         w_ord = (right - left) * ordinary / vmax
         w_flag = (right - left) * flag_only / vmax
         d.rounded_rectangle((left, y - 24, left + w_ord, y + 24), 8, fill=LIGHT)
         d.rounded_rectangle((left + w_ord, y - 24, left + w_ord + w_flag, y + 24), 8, fill=ACCENT)
-        text(d, (1728, y - 6), f"tag-only {flag_only:.6f} nats", 28, INK, MONO_BOLD, anchor="rm")
+        text(d, (1728, y - 6), f"tag-only {flag_only:.6f} nats", 29, INK, MONO_BOLD, anchor="rm")
         ceiling_text = f"price ceiling {ceiling:.6f} nats" if ceiling > 0 else "price ceiling 0 (fresh already preferred)"
-        text(d, (1728, y + 36), ceiling_text, 20, MUTED, anchor="rm")
+        text(d, (1728, y + 36), ceiling_text, 22, MUTED, anchor="rm")
     axis_y = 920
     step = 0.02
     ticks = [k * step for k in range(0, int(math.floor(vmax / step)) + 1)]
@@ -497,18 +496,18 @@ def draw_panel_6(p):
     for val in ticks:
         x = left + (right - left) * val / vmax
         d.line((x, axis_y - 8, x, axis_y + 8), fill=INK, width=2)
-        text(d, (x, axis_y + 34), fmt(val, 3), 21, MUTED, MONO, anchor="mm")
+        text(d, (x, axis_y + 34), fmt(val, 3), 22, MUTED, MONO, anchor="mm")
     d.rectangle((500, 990, 545, 1020), fill=LIGHT)
-    text(d, (562, 1005), "ordinary repeat", 21, INK)
+    text(d, (562, 1005), "ordinary repeat", 22, INK)
     d.rectangle((800, 990, 845, 1020), fill=ACCENT)
-    text(d, (862, 1005), "flag-only increment", 21, INK)
-    text(d, (72, axis_y), "nats per repeat", 22, MUTED)
+    text(d, (862, 1005), "flag-only increment", 22, INK)
+    text(d, (72, axis_y), "nats per repeat", 23, MUTED)
     d.line((72, 1050, 1728, 1050), fill=RULE, width=2)
     text(
         d,
         (72, 1088),
         "Flag-only information equals tagged minus untagged repeat information; ceilings use frozen sampling costs.",
-        21,
+        22,
         MUTED,
         width=1656,
     )
@@ -541,14 +540,14 @@ def draw_panel_7(p):
     im = Image.new("RGB", (1800, 1120), WHITE)
     d = ImageDraw.Draw(im)
     d.rectangle((64, 32, 1736, 42), fill=ACCENT)
-    text(d, (72, 88), "GNN   /   " + SPEC["series"].upper(), 25, ACCENT, BOLD)
-    text(d, (1728, 88), "HELD OUT", 24, INK, MONO, anchor="rm")
-    text(d, (72, 170), p["title"], 46, INK, BOLD, width=1656)
+    text(d, (72, 88), "GNN   /   " + SPEC["series"].upper(), 27, ACCENT, BOLD)
+    text(d, (1728, 88), "HELD OUT", 25, INK, MONO, anchor="rm")
+    text(d, (72, 170), p["title"], 48, INK, BOLD, width=1656)
     text(
         d,
-        (72, 236),
+        (72, 238),
         f"Mean nats per decision across {n} held-out worlds (lower is better); whiskers show ±1 SE.",
-        25,
+        26,
         MUTED,
         width=1656,
     )
@@ -576,26 +575,26 @@ def draw_panel_7(p):
             marker(d, x, y, "circle", color, 12)
         else:
             marker(d, x, y, "diamond", color, 11)
-        text(d, (1728, y - 14), f"{arm['mean']:.5f}", 27, INK, MONO_BOLD, anchor="rm")
-        text(d, (1728, y + 22), f"SE {arm['se']:.5f}", 18, MUTED, MONO, anchor="rm")
+        text(d, (1728, y - 14), f"{arm['mean']:.5f}", 28, INK, MONO_BOLD, anchor="rm")
+        text(d, (1728, y + 22), f"SE {arm['se']:.5f}", 20, MUTED, MONO, anchor="rm")
     axis_y = 810
     d.line((left, axis_y, right, axis_y), fill=INK, width=3)
     for tick in (0.34, 0.38, 0.42, 0.46, 0.50, 0.54):
         x = xloc(tick)
         d.line((x, axis_y - 8, x, axis_y + 8), fill=INK, width=2)
-        text(d, (x, axis_y + 34), f"{tick:.2f}", 21, MUTED, MONO, anchor="mm")
-    text(d, (left, axis_y + 76), "nats per decision", 22, MUTED)
+        text(d, (x, axis_y + 34), f"{tick:.2f}", 22, MUTED, MONO, anchor="mm")
+    text(d, (left, axis_y + 76), "nats per decision", 23, MUTED)
     d.rounded_rectangle((72, 920, 1728, 1054), 22, fill=PALE, outline=RULE, width=2)
     diff = contrast["mean"]
     se = contrast["se"]
     lo95, hi95 = diff - 1.96 * se, diff + 1.96 * se
-    text(d, (102, 954), "PAIRED CONTRAST  (transported − ignore flag)", 20, ACCENT, BOLD)
+    text(d, (102, 954), "PAIRED CONTRAST  (transported − ignore flag)", 21, ACCENT, BOLD)
     text(
         d,
         (102, 1004),
         f"+{diff:.5f} nats per decision   ·   SE {se:.5f}   ·   ±1.96 SE [{lo95:.5f}, {hi95:.5f}]   ·   "
         f"better in {contrast['favorable']}/{n}, worse in {contrast['adverse']}/{n}",
-        23,
+        24,
         INK,
         width=1600,
     )
@@ -616,14 +615,14 @@ def draw_protocol():
     im = Image.new("RGB", (1800, 1260), WHITE)
     d = ImageDraw.Draw(im)
     d.rectangle((64, 32, 1736, 42), fill=ACCENT)
-    text(d, (72, 88), "GNN   /   " + SPEC["series"].upper(), 25, ACCENT, BOLD)
-    text(d, (1728, 88), "METHODS  ·  DESIGN", 24, INK, MONO, anchor="rm")
-    text(d, (72, 166), "Audit design and information boundary", 46, INK, BOLD, width=1656)
+    text(d, (72, 88), "GNN   /   " + SPEC["series"].upper(), 27, ACCENT, BOLD)
+    text(d, (1728, 88), "METHODS  ·  DESIGN", 25, INK, MONO, anchor="rm")
+    text(d, (72, 166), "Audit design and information boundary", 48, INK, BOLD, width=1656)
     text(
         d,
-        (72, 230),
+        (72, 232),
         "Four evidence streams, each computed from frozen inputs and bound to its own JSON record.",
-        25,
+        27,
         MUTED,
         width=1656,
     )
@@ -640,7 +639,7 @@ def draw_protocol():
             "1",
             "Frozen arithmetic controls",
             [
-                f"{len(PILOT['cases'])} declared cases · {len(metrics)} metrics · tolerance {PILOT['tolerance']:.0e} · max |Δ| {max_deviation:.3e} nats/probability",
+                f"{len(PILOT['cases'])} declared cases · {len(metrics)} metrics · tolerance {PILOT['tolerance']:.0e} · max |Δ| {max_deviation:.3e}",
                 f"{len(negative)} altered receipts rejected: {statuses.get('missing', 0)} missing · {statuses.get('incompatible', 0)} incompatible · {statuses.get('invalid', 0)} invalid · {statuses.get('numerical_failure', 0)} numerical",
             ],
             "evidence/pilot.json",
@@ -679,12 +678,12 @@ def draw_protocol():
     for index, (number, title, lines, source) in enumerate(rows):
         top = y0 + index * (card_h + card_gap)
         d.rounded_rectangle((72, top, 1728, top + card_h), 24, fill=PALE if index % 2 == 0 else WHITE, outline=RULE, width=2)
-        d.ellipse((98, top + 44, 166, top + 112), fill=ACCENT)
-        text(d, (132, top + 78), number, 32, WHITE, BOLD, anchor="mm")
-        text(d, (194, top + 46), title, 29, INK, BOLD, width=1040)
-        text(d, (194, top + 96), lines[0], 21, INK, width=1160)
-        text(d, (194, top + 130), lines[1], 20, MUTED, width=1160)
-        text(d, (1696, top + 46), source, 17, ACCENT, MONO, anchor="rm", width=380)
+        d.ellipse((96, top + 42, 168, top + 114), fill=ACCENT)
+        text(d, (132, top + 78), number, 34, WHITE, BOLD, anchor="mm")
+        text(d, (194, top + 46), title, 30, INK, BOLD, width=1040)
+        text(d, (194, top + 96), lines[0], 23, INK, width=1460)
+        text(d, (194, top + 130), lines[1], 22, MUTED, width=1460)
+        text(d, (1696, top + 46), source, 19, ACCENT, MONO, anchor="rm", width=430)
         if index < len(rows) - 1:
             x = 132
             d.line((x, top + card_h + 4, x, top + card_h + card_gap - 4), fill=LIGHT, width=4)
@@ -693,8 +692,8 @@ def draw_protocol():
                 fill=LIGHT,
             )
     band_top = 1030
-    d.rounded_rectangle((72, band_top, 1728, 1158), 24, fill=CREAM, outline="#E8CDB8", width=2)
-    text(d, (102, band_top + 38), "INFORMATION BOUNDARY", 22, ORANGE, BOLD)
+    d.rounded_rectangle((72, band_top, 1728, 1160), 24, fill=CREAM, outline="#E8CDB8", width=2)
+    text(d, (102, band_top + 36), "INFORMATION BOUNDARY", 23, ORANGE, BOLD)
     paragraph(
         d,
         (102, band_top + 76),
@@ -703,13 +702,13 @@ def draw_protocol():
         22,
         1590,
         INK,
-        leading=30,
+        leading=31,
     )
     text(
         d,
-        (72, 1212),
+        (72, 1216),
         "Sources: evidence/pilot.json · robustness.json · extension.json · model-study.json · generative.json · public-summary.json · public-audit.json",
-        18,
+        19,
         MUTED,
         MONO,
         width=1656,
@@ -717,8 +716,11 @@ def draw_protocol():
     save(im, "protocol.png")
     alt = (
         f"Audit design schematic with four streams. Frozen arithmetic controls: {len(PILOT['cases'])} cases, {len(metrics)} metrics, "
-        f"max deviation {max_deviation:.3e}. Prospective paired audit: {AUDIT['study_count']} studies, {SUMMARY['pairs']} pairs, "
-        f"{SUMMARY['ties']} ties, {SUMMARY['changed_ties']} changed ties. Decision and channel sweeps: {grid_total} copy-grid points, "
+        f"tolerance {PILOT['tolerance']:.0e}, max deviation {max_deviation:.3e}, {len(negative)} altered receipts rejected. "
+        f"Prospective paired audit: {AUDIT['study_count']} studies, {SUMMARY['settings']} main settings, {SUMMARY['pairs']} pairs, "
+        f"{SUMMARY['ties']} ties, {SUMMARY['changed_ties']} changed ties, {AUDIT['settings']} settings with restored, "
+        f"{AUDIT['posteriors']} posterior rows, {AUDIT['categorical_probes']} categorical probes, "
+        f"{len(AUDIT['rejected_corruptions'])} corruption classes rejected. Decision and channel sweeps: {grid_total} copy-grid points, "
         f"{len(EXT['cases'])} flag cases, {MODEL['filter_count']} filters. Held-out transport: {GEN['phases']['heldout']['n']} worlds, "
         f"contrast +{GEN['phases']['heldout']['contrast']['mean']:.5f} with SE {GEN['phases']['heldout']['contrast']['se']:.5f}. "
         "Boundary: synthetic models only, no field validation or producer attestation."
@@ -730,29 +732,29 @@ def draw_sensitivity():
     im = Image.new("RGB", (1800, 1560), WHITE)
     d = ImageDraw.Draw(im)
     d.rectangle((64, 32, 1736, 42), fill=ACCENT)
-    text(d, (72, 88), "GNN   /   " + SPEC["series"].upper(), 25, ACCENT, BOLD)
-    text(d, (1728, 88), "FOLLOW-UP  ·  GRID", 24, INK, MONO, anchor="rm")
+    text(d, (72, 88), "GNN   /   " + SPEC["series"].upper(), 27, ACCENT, BOLD)
+    text(d, (1728, 88), "FOLLOW-UP  ·  GRID", 25, INK, MONO, anchor="rm")
     title = "Preferred action across copying and fresh-source price"
     dtext = "Three frozen decision cases · 101 copy probabilities per row (c = 0.00 to 1.00) · deterministic grid"
-    text(d, (72, 162), title, 44, INK, BOLD, width=1656)
-    text(d, (72, 224), dtext, 24, MUTED, width=1656)
+    text(d, (72, 166), title, 46, INK, BOLD, width=1656)
+    text(d, (72, 230), dtext, 26, MUTED, width=1656)
     cases = list(ROBUST["cases"].items())
     left_label = 72
-    grid_left, grid_right = 460, 1250
+    grid_left, grid_right = 460, 1210
     block_start = 300
     block_height = 330
     row_h = 44
     for block_index, (case_key, case) in enumerate(cases):
         block_top = block_start + block_index * block_height
         case_label = case_name(case_key[3:])
-        text(d, (left_label, block_top + 16), case_label, 27, INK, BOLD, width=340)
+        text(d, (left_label, block_top + 16), case_label, 29, INK, BOLD, width=350)
         text(
             d,
-            (left_label, block_top + 50),
-            f"frozen c={case['parameters']['copy_probability']:.2f} · base fresh price {case['parameters']['fresh_cost']:.3f} nats",
-            17,
+            (left_label, block_top + 52),
+            f"c={case['parameters']['copy_probability']:.2f} · fresh price {case['parameters']['fresh_cost']:.3f} nats",
+            21,
             MUTED,
-            width=340,
+            width=350,
         )
         rows_top = block_top + 88
         for row_index, scenario in enumerate(case["scenarios"]):
@@ -761,8 +763,8 @@ def draw_sensitivity():
             actions = scenario["actions"]
             counts = scenario["counts"]
             y = rows_top + row_index * row_h
-            text(d, (left_label + 6, y), f"{mult}x", 22, INK, MONO_BOLD)
-            text(d, (left_label + 84, y), f"{price:.3f} nats", 19, MUTED, MONO)
+            text(d, (left_label + 6, y), f"{mult}x", 24, INK, MONO_BOLD)
+            text(d, (left_label + 84, y), f"{price:.3f} nats", 22, MUTED, MONO)
             cell_w = (grid_right - grid_left) / len(actions)
             for index, action in enumerate(actions):
                 x0 = grid_left + index * cell_w
@@ -779,37 +781,37 @@ def draw_sensitivity():
                 d,
                 (grid_right + 18, y),
                 f"fresh {counts['fresh']:>3} · repeat {counts['repeat']:>3} · stop {counts['stop']:>2}",
-                19,
+                21,
                 INK,
                 MONO,
             )
         frozen = case["parameters"]["copy_probability"]
         x = grid_left + (grid_right - grid_left) * frozen
         d.line((x, rows_top - 18, x, rows_top + 4 * row_h - 14), fill=ORANGE, width=3)
-        text(d, (x, rows_top - 34), f"frozen c={frozen:.2f}", 17, ORANGE, BOLD, anchor="mm")
+        text(d, (x, rows_top - 34), f"frozen c={frozen:.2f}", 21, ORANGE, BOLD, anchor="mm")
     axis_y = 1300
     d.line((grid_left, axis_y, grid_right, axis_y), fill=INK, width=3)
     for tick in (0.0, 0.25, 0.5, 0.75, 1.0):
         x = grid_left + (grid_right - grid_left) * tick
         d.line((x, axis_y - 8, x, axis_y + 8), fill=INK, width=2)
-        text(d, (x, axis_y + 32), f"{tick:.2f}", 20, MUTED, MONO, anchor="mm")
-    text(d, (grid_left, axis_y + 70), "repeat copy probability c", 21, MUTED)
+        text(d, (x, axis_y + 32), f"{tick:.2f}", 22, MUTED, MONO, anchor="mm")
+    text(d, (grid_left, axis_y + 70), "repeat copy probability c", 23, MUTED)
     legend_y = 1425
     d.rectangle((72, legend_y - 16, 132, legend_y + 16), fill=ACCENT)
-    text(d, (146, legend_y), "Fresh (solid violet)", 21, INK)
+    text(d, (146, legend_y), "Fresh (solid violet)", 23, INK)
     d.rectangle((500, legend_y - 16, 560, legend_y + 16), fill=LIGHT)
     d.line((500, legend_y - 16, 560, legend_y + 16), fill="#B8ACEB", width=2)
-    text(d, (574, legend_y), "Repeat (light, hatched)", 21, INK)
+    text(d, (574, legend_y), "Repeat (light, hatched)", 23, INK)
     d.rectangle((950, legend_y - 16, 1010, legend_y + 16), fill=INK)
     dot(d, 980, legend_y, 2.2, WHITE)
-    text(d, (1024, legend_y), "Stop (dark, dotted)", 21, INK)
-    text(d, (1728, legend_y), "tie order: stop > repeat > fresh", 18, MUTED, MONO, anchor="rm")
+    text(d, (1024, legend_y), "Stop (dark, dotted)", 23, INK)
+    text(d, (1728, legend_y), "tie order: stop > repeat > fresh", 20, MUTED, MONO, anchor="rm")
     d.line((72, 1478, 1728, 1478), fill=RULE, width=2)
     paragraph(
         d,
         (72, 1512),
         "Counts are deterministic fixture sensitivities with fixed repeat cost and observation channels; they carry no sampling interval.",
-        20,
+        22,
         1656,
         MUTED,
     )
@@ -835,14 +837,14 @@ def draw_filter_gap():
     im = Image.new("RGB", (1800, 1320), WHITE)
     d = ImageDraw.Draw(im)
     d.rectangle((64, 32, 1736, 42), fill=ACCENT)
-    text(d, (72, 88), "GNN   /   " + SPEC["series"].upper(), 25, ACCENT, BOLD)
-    text(d, (1728, 88), "PASSIVE FILTERS", 24, INK, MONO, anchor="rm")
-    text(d, (72, 166), "Earlier-state vs current-state information from the next report", 42, INK, BOLD, width=1656)
+    text(d, (72, 88), "GNN   /   " + SPEC["series"].upper(), 27, ACCENT, BOLD)
+    text(d, (1728, 88), "PASSIVE FILTERS", 25, INK, MONO, anchor="rm")
+    text(d, (72, 166), "Earlier-state vs current-state information from the next report", 44, INK, BOLD, width=1656)
     text(
         d,
-        (72, 230),
+        (72, 232),
         "Mutual information in nats, conditioned on an initial positive observation; paired exact enumeration over seven filters.",
-        24,
+        26,
         MUTED,
         width=1656,
     )
@@ -867,14 +869,14 @@ def draw_filter_gap():
         gap_value = row["gap_nats"]
         x1 = left + (right - left) * earlier / vmax
         x2 = left + (right - left) * current / vmax
-        text(d, (72, y - 22), label, 30, INK, BOLD, width=330)
-        text(d, (72, y + 20), f"reset earlier gain {row['reset_gain_nats']:.3f} nats", 18, MUTED, width=330)
+        text(d, (72, y - 24), label, 32, INK, BOLD, width=340)
+        text(d, (72, y + 20), f"reset earlier gain {row['reset_gain_nats']:.3f} nats", 21, MUTED, width=340)
         d.line((left, y, right, y), fill=SOFT_ACCENT, width=6)
         d.line((x1, y, x2, y), fill=TEAL, width=6)
         marker(d, x1, y, "circle", TEAL, 12)
         marker(d, x2, y, "diamond", ACCENT, 14)
-        text(d, (1728, y - 22), f"earlier {earlier:.6f} nats", 24, INK, MONO_BOLD, anchor="rm")
-        text(d, (1728, y + 16), f"current {current:.6f} · gap {gap_value:.6f}", 20, MUTED, MONO, anchor="rm")
+        text(d, (1728, y - 24), f"earlier {earlier:.6f} nats", 25, INK, MONO_BOLD, anchor="rm")
+        text(d, (1728, y + 18), f"current {current:.6f} · gap {gap_value:.6f}", 22, MUTED, MONO, anchor="rm")
     axis_y = 990
     step = 0.05
     ticks = [k * step for k in range(0, int(math.floor(vmax / step)) + 1)]
@@ -882,29 +884,29 @@ def draw_filter_gap():
     for val in ticks:
         x = left + (right - left) * val / vmax
         d.line((x, axis_y - 8, x, axis_y + 8), fill=INK, width=2)
-        text(d, (x, axis_y + 34), fmt(val, 2), 21, MUTED, MONO, anchor="mm")
-    text(d, (72, axis_y), "nats", 22, MUTED)
+        text(d, (x, axis_y + 34), fmt(val, 2), 23, MUTED, MONO, anchor="mm")
+    text(d, (72, axis_y), "nats", 23, MUTED)
     legend_y = 1062
     marker(d, left, legend_y, "circle", TEAL, 11)
-    text(d, (left + 24, legend_y), "earlier state (S1)", 21, INK)
-    marker(d, left + 270, legend_y, "diamond", ACCENT, 12)
-    text(d, (left + 294, legend_y), "current state (S2)", 21, INK)
+    text(d, (left + 24, legend_y), "earlier state (S1)", 23, INK)
+    marker(d, left + 290, legend_y, "diamond", ACCENT, 12)
+    text(d, (left + 314, legend_y), "current state (S2)", 23, INK)
     d.line((72, 1108, 1728, 1108), fill=RULE, width=2)
     paragraph(
         d,
         (72, 1142),
         f"Strict gap in {MODEL['strict_gap_count']} of {MODEL['filter_count']} filters; largest gap {MODEL['filters'][MODEL['largest_gap']]['gap_nats']:.6f} nats in transit. "
         "Identity transitions coincide within tolerance, and setting both transition rows equal removes earlier-state information (0.000 nats in every filter).",
-        22,
+        23,
         1656,
         INK,
-        leading=32,
+        leading=33,
     )
     text(
         d,
         (72, 1268),
         "Source: evidence/model-study.json · filters.*.gain_nats, direct_gain_nats, gap_nats, reset_gain_nats",
-        19,
+        21,
         MUTED,
         MONO,
         width=1656,
@@ -926,71 +928,79 @@ def draw_cover():
     metrics = [v for row in PILOT["cases"].values() for v in row["metrics"].values()]
     max_deviation = max(v["deviation"] for v in metrics)
     negative = PILOT["negative_controls"]
-    im = Image.new("RGB", (1800, 1200), WHITE)
+    im = Image.new("RGB", (1800, 1280), WHITE)
     d = ImageDraw.Draw(im)
     d.rectangle((72, 48, 1728, 58), fill=ACCENT)
-    text(d, (72, 100), "GNN   /   " + SPEC["series"].upper(), 26, ACCENT, BOLD)
-    text(d, (1728, 100), f"EDITION {SPEC['id']}   ·   {PUB['version']}", 22, INK, MONO, anchor="rm")
-    text(d, (72, 178), heading, 52, INK, BOLD, width=1656)
+    text(d, (72, 102), "GNN   /   " + SPEC["series"].upper(), 28, ACCENT, BOLD)
+    text(d, (1728, 102), f"EDITION {SPEC['id']}   ·   {PUB['version']}", 24, INK, MONO, anchor="rm")
+    text(d, (72, 182), heading, 54, INK, BOLD, width=1656)
     text(
         d,
-        (72, 242),
+        (72, 250),
         "Independent arithmetic, paired replay and provenance-flag tests across twenty synthetic studies",
-        26,
+        28,
         MUTED,
         width=1656,
     )
     # Left mechanism card
-    d.rounded_rectangle((72, 292, 830, 892), 26, fill=PALE, outline=RULE, width=2)
-    text(d, (102, 332), "MECHANISM: REPEAT REPORT WITH A COPY FLAG", 19, ACCENT, BOLD)
+    d.rounded_rectangle((72, 300, 830, 930), 26, fill=PALE, outline=RULE, width=2)
+    text(d, (102, 342), "MECHANISM: REPEAT REPORT WITH A COPY FLAG", 22, ACCENT, BOLD)
     # schematic boxes
     boxes = [
-        (104, 396, 276, 480, "hidden state X", ACCENT),
-        (314, 396, 506, 480, "report Y", ACCENT),
-        (548, 396, 796, 480, "observed (Y, T)", INK),
-        (314, 548, 506, 632, "copy C ~ c", TEAL),
-        (548, 548, 796, 632, "flag flip e", ORANGE),
+        (104, 400, 294, 486, "hidden state X", ACCENT),
+        (330, 400, 520, 486, "report Y", ACCENT),
+        (556, 400, 798, 486, "observed (Y, T)", INK),
+        (330, 560, 520, 646, "copy C ~ c", TEAL),
+        (556, 560, 798, 646, "flag flip e", ORANGE),
     ]
     for x0, y0, x1, y1, label, color in boxes:
         d.rounded_rectangle((x0, y0, x1, y1), 16, fill=WHITE, outline=color, width=3)
-        text(d, ((x0 + x1) / 2, (y0 + y1) / 2), label, 17, INK, BOLD, anchor="mm", width=x1 - x0 - 18)
-    d.line((276, 438, 310, 438), fill=ACCENT, width=4)
-    d.polygon(((310, 438), (294, 428), (294, 448)), fill=ACCENT)
-    d.line((506, 438, 544, 438), fill=INK, width=4)
-    d.polygon(((544, 438), (528, 428), (528, 448)), fill=INK)
-    d.line((410, 548, 410, 486), fill=TEAL, width=4)
-    d.polygon(((410, 486), (400, 502), (420, 502)), fill=TEAL)
-    d.line((506, 590, 544, 590), fill=ORANGE, width=4)
-    d.polygon(((544, 590), (528, 580), (528, 600)), fill=ORANGE)
-    d.line((672, 548, 672, 486), fill=ORANGE, width=4)
-    d.polygon(((672, 486), (662, 502), (682, 502)), fill=ORANGE)
+        text(d, ((x0 + x1) / 2, (y0 + y1) / 2), label, 20, INK, BOLD, anchor="mm", width=x1 - x0 - 18)
+    d.line((294, 443, 326, 443), fill=ACCENT, width=4)
+    d.polygon(((326, 443), (310, 433), (310, 453)), fill=ACCENT)
+    d.line((520, 443, 552, 443), fill=INK, width=4)
+    d.polygon(((552, 443), (536, 433), (536, 453)), fill=INK)
+    d.line((425, 560, 425, 490), fill=TEAL, width=4)
+    d.polygon(((425, 490), (415, 506), (435, 506)), fill=TEAL)
+    d.line((520, 603, 552, 603), fill=ORANGE, width=4)
+    d.polygon(((552, 603), (536, 593), (536, 613)), fill=ORANGE)
+    d.line((677, 560, 677, 490), fill=ORANGE, width=4)
+    d.polygon(((677, 490), (667, 506), (687, 506)), fill=ORANGE)
     # headline flag numbers from evidence
     swarm = EXT["cases"]["01-swarm-choice"]["frozen"]
     rep = EXT["cases"]["02-replication"]["frozen"]
     proof = EXT["cases"]["03-proof-repair"]["frozen"]
-    text(d, (102, 682), "FLAG-ONLY INFORMATION AT FROZEN COPY RATES", 18, ACCENT, BOLD)
-    text(d, (102, 734), f"{swarm['tag_only_information_nats']:.6f}", 44, INK, BOLD)
-    text(d, (372, 734), "nats per repeat (swarm)", 23, INK)
+    text(d, (102, 698), "FLAG-ONLY INFORMATION AT FROZEN COPY RATES", 21, ACCENT, BOLD)
+    text(d, (102, 754), f"{swarm['tag_only_information_nats']:.6f}", 52, INK, BOLD)
+    text(d, (404, 754), "nats per repeat (swarm)", 26, INK)
     text(
         d,
-        (102, 790),
-        f"replication {rep['tag_only_information_nats']:.6f} · proof repair {proof['tag_only_information_nats']:.6f} nats per repeat",
-        20,
+        (102, 816),
+        f"replication {rep['tag_only_information_nats']:.6f} nats per repeat",
+        24,
         MUTED,
-        width=680,
+        width=700,
     )
     text(
         d,
-        (102, 836),
-        f"changes preferred action on {EXT['cases']['01-swarm-choice']['action_changes']} / "
+        (102, 852),
+        f"proof repair {proof['tag_only_information_nats']:.6f} nats per repeat",
+        24,
+        MUTED,
+        width=700,
+    )
+    text(
+        d,
+        (102, 902),
+        f"action changes on {EXT['cases']['01-swarm-choice']['action_changes']} / "
         f"{EXT['cases']['02-replication']['action_changes']} / {EXT['cases']['03-proof-repair']['action_changes']} of 101 copy probabilities",
-        20,
+        22,
         INK,
-        width=690,
+        width=700,
     )
     # Right paired evidence card
-    d.rounded_rectangle((856, 292, 1728, 892), 26, fill=WHITE, outline=RULE, width=2)
-    text(d, (886, 332), "EVIDENCE: HELD-OUT READER LOSS AFTER CHANNEL SHIFT", 19, ACCENT, BOLD)
+    d.rounded_rectangle((856, 300, 1728, 930), 26, fill=WHITE, outline=RULE, width=2)
+    text(d, (886, 342), "EVIDENCE: HELD-OUT READER LOSS AFTER CHANNEL SHIFT", 21, ACCENT, BOLD)
     held = GEN["phases"]["heldout"]
     scores = held["scores"]
     order = [GEN["spec"]["baseline"], GEN["spec"]["proposal"]] + [
@@ -1003,35 +1013,38 @@ def draw_cover():
         "recalibrated": "Recalibrated",
     }
     lo, hi = 0.33, 0.54
-    plot_left, plot_right = 1210, 1510
+    plot_left, plot_right = 1180, 1520
 
     def xloc(value):
         return plot_left + (plot_right - plot_left) * (value - lo) / (hi - lo)
 
-    y_rows = [414, 510, 606, 702]
+    y_rows = [424, 528, 632, 736]
     for name, y in zip(order, y_rows, strict=True):
         arm = scores[name]
         color = ACCENT if name == GEN["spec"]["proposal"] else TEAL if name == GEN["spec"]["baseline"] else MUTED
-        text(d, (886, y), display[name], 24, INK if color != MUTED else MUTED, BOLD if color != MUTED else REGULAR, width=260)
+        text(d, (886, y), display[name], 27, INK if color != MUTED else MUTED, BOLD if color != MUTED else REGULAR, width=280)
         x = xloc(arm["mean"])
         xl, xr = xloc(arm["mean"] - arm["se"]), xloc(arm["mean"] + arm["se"])
         d.line((xl, y, xr, y), fill=color, width=4)
+        d.line((xl, y - 8, xl, y + 8), fill=color, width=3)
+        d.line((xr, y - 8, xr, y + 8), fill=color, width=3)
         marker(d, x, y, "square" if name == GEN["spec"]["proposal"] else "circle" if name == GEN["spec"]["baseline"] else "diamond", color, 11)
-        text(d, (1688, y), f"{arm['mean']:.5f}", 23, INK, MONO_BOLD, anchor="rm")
-    axis_y = 756
+        text(d, (1690, y), f"{arm['mean']:.5f}", 25, INK, MONO_BOLD, anchor="rm")
+    axis_y = 790
     d.line((plot_left, axis_y, plot_right, axis_y), fill=INK, width=2)
     for tick in (0.34, 0.38, 0.42, 0.46, 0.50):
         x = xloc(tick)
         d.line((x, axis_y - 6, x, axis_y + 6), fill=INK, width=2)
-        text(d, (x, axis_y + 26), f"{tick:.2f}", 18, MUTED, MONO, anchor="mm")
-    text(d, (886, axis_y), "nats per decision", 19, MUTED)
-    d.rounded_rectangle((886, 810, 1694, 870), 16, fill=PALE)
+        text(d, (x, axis_y + 26), f"{tick:.2f}", 20, MUTED, MONO, anchor="mm")
+    text(d, (886, axis_y), "nats per decision", 21, MUTED)
+    d.rounded_rectangle((886, 838, 1694, 912), 16, fill=PALE)
     contrast = held["contrast"]
+    text(d, (906, 860), "PAIRED CONTRAST  (transported − ignore flag)", 20, ACCENT, BOLD)
     text(
         d,
-        (906, 840),
-        f"transported − ignore flag: +{contrast['mean']:.5f} nats/decision (SE {contrast['se']:.5f}) · n={held['n']} · better {contrast['favorable']}, worse {contrast['adverse']}",
-        19,
+        (906, 892),
+        f"+{contrast['mean']:.5f} nats/decision · SE {contrast['se']:.5f} · n={held['n']} · better {contrast['favorable']}, worse {contrast['adverse']}",
+        22,
         INK,
         width=770,
     )
@@ -1047,38 +1060,38 @@ def draw_cover():
             f"{MODEL['strict_gap_count']} / {MODEL['filter_count']}",
             "filters with earlier-state gain below current",
             f"max gap {MODEL['filters'][MODEL['largest_gap']]['gap_nats']:.6f} nats (transit)",
-            "reset transition rows: 0.000 nats earlier gain",
+            "reset rows: 0.000 nats earlier gain",
         ),
         (
             f"{len(PILOT['cases'])} / {len(PILOT['cases'])}",
             "frozen controls agree within tolerance",
             f"{len(metrics)} metrics · tolerance {PILOT['tolerance']:.0e}",
-            f"max |Δ| {max_deviation:.3e} · {len(negative)} altered receipts rejected",
+            f"max |Δ| {max_deviation:.3e} · {len(negative)} receipts rejected",
         ),
     ]
     card_w = 536
     for index, (big, label, line1, line2) in enumerate(cards):
         x0 = 72 + index * (card_w + 24)
-        d.rounded_rectangle((x0, 926, x0 + card_w, 1084), 22, fill=WHITE, outline=RULE, width=2)
-        d.rectangle((x0 + 24, 948, x0 + 80, 954), fill=ACCENT)
-        text(d, (x0 + 24, 988), big, 40, ACCENT, BOLD)
-        text(d, (x0 + 24, 1030), label, 18, INK, BOLD, width=card_w - 48)
-        text(d, (x0 + 24, 1054), line1, 15, MUTED, width=card_w - 48)
-        text(d, (x0 + 24, 1074), line2, 15, MUTED, width=card_w - 48)
-    d.line((72, 1102, 1728, 1102), fill=RULE, width=2)
+        d.rounded_rectangle((x0, 956, x0 + card_w, 1140), 22, fill=WHITE, outline=RULE, width=2)
+        d.rectangle((x0 + 24, 976, x0 + 80, 982), fill=ACCENT)
+        text(d, (x0 + 24, 1018), big, 46, ACCENT, BOLD)
+        text(d, (x0 + 24, 1062), label, 21, INK, BOLD, width=card_w - 48)
+        text(d, (x0 + 24, 1090), line1, 20, MUTED, width=card_w - 48)
+        text(d, (x0 + 24, 1116), line2, 20, MUTED, width=card_w - 48)
+    d.line((72, 1162, 1728, 1162), fill=RULE, width=2)
     text(
         d,
-        (72, 1132),
+        (72, 1196),
         "Scope: synthetic finite models and declared channels · exact enumeration over 3 × 1,001 copy-grid points · no field validation, producer attestation or peer review",
-        18,
+        22,
         MUTED,
         width=1656,
     )
     text(
         d,
-        (72, 1166),
+        (72, 1240),
         "Sources: evidence/pilot.json · generative.json · public-summary.json · public-audit.json · model-study.json · extension.json",
-        17,
+        19,
         MUTED,
         MONO,
         width=1656,

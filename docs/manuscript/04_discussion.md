@@ -2,7 +2,7 @@
 
 ## What the frozen controls and copy sweeps mean
 
-The exact reversal has a practical diagnostic. If the marginal distribution of report pairs stays stable, a check restricted to those pairs cannot detect a shift in how the flag is produced. A site needs a second observation of whether a repeat really was copied, and informative absence belongs in that check: a missing flag can itself distinguish states even though its text gives no instruction. The frozen controls show that an outcome-only verifier can check arithmetic while accepting a forecast from the wrong observation law, because the transported posterior remains internally computable from the source table.
+The transport reversal has a practical diagnostic. If the marginal distribution of report pairs stays stable, a check restricted to those pairs cannot detect a shift in how the flag is produced. A site needs a second observation of whether a repeat really was copied, and informative absence belongs in that check: a missing flag can itself distinguish states even though its text gives no instruction. The frozen controls show that an outcome-only verifier can check arithmetic while accepting a forecast from the wrong observation law, because the transported posterior remains internally computable from the source table.
 
 An empirical test would take a permissioned archive of duplicate reports with independently adjudicated origin and outcome. It would split by institution and time, holding out entire institutions. Flag availability and confusion would be estimated by state and origin on the training institutions, and all readers would be frozen before opening the holdout, following prospective-registration practice [@nosek2018]. The analysis would report a paired logarithmic score, decision loss and calibration by missingness stratum, with uncertainty clustered by originating record, comparing the transported reader with the observer discarding the tag. If differences appear only in copied records, stratification can expose that dependence. The recalibrated oracle in [Table @tbl:readers] remains a theoretical reference until shifted parameters can be estimated from separate data.
 
@@ -24,7 +24,7 @@ Several failures can change a contrast without changing a decision rule. A share
 
 ## Paired precision and its limits
 
-Let $Y_{i,P}$ and $Y_{i,B}$ be two scores from matched world $i$, where higher scores denote improved performance after applying the declared direction. With independent worlds and $D_i=Y_{i,P}-Y_{i,B}$, the mean contrast and its Monte Carlo variance are given by [@eq:m18171ecf0611],
+Let $D_i$ be the oriented paired contrast for matched world $i$ from [@def:paired-world] (the arm scores are already oriented so that higher values favor the proposal). With independent worlds, the mean contrast and its Monte Carlo variance are given by [@eq:paired-monte-carlo-variance],
 
 $$
 \widehat\Delta=\frac{1}{n}\sum_{i=1}^{n}D_i,
@@ -32,9 +32,9 @@ $$
 \widehat{\operatorname{Var}}(\widehat\Delta)
 =
 \frac{1}{n(n-1)}\sum_{i=1}^{n}(D_i-\widehat\Delta)^2.
-$$ {#eq:m18171ecf0611}
+$$ {#eq:paired-monte-carlo-variance}
 
-The estimator in [@eq:m18171ecf0611] is the same paired-world formula used in [@eq:m5e24285ad9e2] and in [@def:paired-world]. For a worked calculation, suppose both arm scores have variance four and their covariance is three under a shared demand shock. The difference has variance $4+4-2(3)=2$, whereas an independent-arm calculation would use eight. The latter gives double the Monte Carlo standard error for the same number of worlds. A different coupling that makes covariance negative reverses the precision advantage. Common worlds help when common events induce aligned changes in the two scores. They do not justify treating successive actions or nested outcomes as independent replications.
+The estimator in [@eq:paired-monte-carlo-variance] is the same paired-world formula used in [@eq:paired-contrast-variance] and in [@def:paired-world]. For a worked calculation, suppose both arm scores have variance four and their covariance is three under a shared demand shock. The difference has variance $4+4-2(3)=2$, whereas an independent-arm calculation would use eight. The latter gives double the Monte Carlo standard error for the same number of worlds. A different coupling that makes covariance negative reverses the precision advantage. Common worlds help when common events induce aligned changes in the two scores. They do not justify treating successive actions or nested outcomes as independent replications.
 
 ## Controls that distinguish mechanisms
 
@@ -42,13 +42,13 @@ Matched evaluation seeds should be held outside development, and conditions shou
 
 ## Comparing magnitudes under shared random seeds
 
-The mechanism and stress simulations reuse the same seed labels. Write $g_{i,c}$ for the oriented advantage of the proposal over the comparator at label $i$ under condition $c$. For each seed the vector $z_i$ contains the change in this advantage and the corresponding change in the raw recovery contrast. Reweight the seed labels jointly by a uniform draw on the simplex. The weighted mean has conditional expectation $\bar z$ and covariance in [@eq:m8c3440cc4911],
+The mechanism and stress simulations reuse the same seed labels. Write $g_{i,c}$ for the oriented advantage of the proposal over the comparator at label $i$ under condition $c$. For each seed the vector $z_i$ contains the change in this advantage and the corresponding change in the raw recovery contrast. Reweight the seed labels jointly by a uniform draw on the simplex. The weighted mean has conditional expectation $\bar z$ and covariance in [@eq:dirichlet-covariance],
 
 $$
 \frac{\sum_i (z_i-\bar z)(z_i-\bar z)^\top}{n(n+1)}.
-$$ {#eq:m8c3440cc4911}
+$$ {#eq:dirichlet-covariance}
 
-The formula in [@eq:m8c3440cc4911] follows from the second moments of the unit-shape Dirichlet distribution. It keeps score and recovery together. Rearranging the stress labels can change the dispersion even when both marginal means stay fixed. We test that failure mode with a reversal that preserves the two marginal distributions.
+The formula in [@eq:dirichlet-covariance] follows from the second moments of the unit-shape Dirichlet distribution. It keeps score and recovery together. Rearranging the stress labels can change the dispersion even when both marginal means stay fixed. We test that failure mode with a reversal that preserves the two marginal distributions.
 
 A vectorized JAX calculation [@jaxteam] reproduces the analytic moments. For the separate win, tie and loss model we also compare the two beta posteriors with RxInfer message passing [@bagaev2023]. The pipeline checks the counts against independently reconstructed score differences. No test treats a change in the digest of a policy's internal record as proof of a changed physical action.
 
@@ -85,7 +85,7 @@ d_i = g_i(r)-g_i(s), \qquad
 \mathrm{SE}(\bar d)=\sqrt{\frac{\sum_i(d_i-\bar d)^2}{n(n-1)}}.
 $$ {#eq:pairedrestore}
 
-The effect in [@eq:pairedrestore] measures how the policy comparison changes. A positive value can arise even when both policies deteriorate. Parentheses in [Table @tbl:stress] give paired standard errors. A tie means equal utility on one label. The last column counts ties on which the full reference outputs differ, including differences in reported probabilities.
+The effect in [@eq:pairedrestore] measures how the policy comparison changes. A positive value can arise even when both policies deteriorate. Parentheses in [Table @tbl:stress] give paired standard errors. A tie means equal utility on one label. The Ties column in [Table @tbl:stress] counts equal-utility labels in the stress phase; tied scores can still arise from different recorded outputs, as summarized next.
 
 Among 20,480 primary pairs, 7,918 had equal scores. Of these, 2,340 had different recorded outputs. Across the 40 main settings, 6 yielded ties throughout. Restoring one factor reversed the sign of the estimated stress gain in 4 studies. This count is descriptive. It gives the same weight to a small uncertain crossing and a large change.
 
@@ -180,7 +180,7 @@ A future benchmark could hide sparse disagreements in an independently prepared 
 
 **Construct validity.** The experiments measure finite mutual information, expected log loss, penalties, action agreement, tie counts and paired gains under declared synthetic channels. These quantities are well defined for the stated models, but they are proxies for scientific claims only when the declared observation law matches the target system. The shifted transport experiment tests one specified alternative law (source versus shifted flag and missingness tables), not a space of unknown shifts. The copy-sweep and freshness-price analyses fix a static one-step decision problem, neutral outcome preferences and deterministic tie-breaking; they do not represent sequential learning, soft policies, state-dependent preferences or long-horizon decision making. The passive filters use two observations and binary emissions, so their ranking does not establish adequacy for the seven named application domains.
 
-**Statistical validity and multiplicity.** The monolithic simulation streams deliberately report exact enumeration where possible, so arithmetic discrepancies are not sampling error. Where worlds are sampled, uncertainty is a paired standard error over independent synthetic worlds, not a confidence interval for a real population. The prospective stress estimates, the held-out transport contrast and the exploratory interactions are computed on different sets of labels and should not be pooled. The twenty interaction contrasts and the omission concentrations were selected after examining the registered outcomes and are reported without multiplicity adjustment; their sign patterns are descriptive. The one-sided tie bound of 0.58 percent assumes a common decisive probability and a fixed scoring rule and tolerance, and carries no simultaneous coverage across settings. A small sample mean can reverse the sign of an exact advantage, as the development and held-out transport samples show; the paired SE quantifies only Monte Carlo variation under the specified generator.
+**Statistical validity and multiplicity.** The monolithic simulation streams deliberately report exact enumeration where possible, so arithmetic discrepancies are not sampling error. Where worlds are sampled, uncertainty is a paired standard error over independent synthetic worlds, not a confidence interval for a real population. The prospective stress estimates, the held-out transport contrast and the exploratory interactions are computed on different sets of labels and should not be pooled. The twenty interaction contrasts and the omission concentrations were selected after examining the registered outcomes and are reported without multiplicity adjustment; their sign patterns are descriptive. The one-sided tie bound of 0.58 percent assumes a common decisive probability and a fixed scoring rule and tolerance, and carries no simultaneous coverage across settings. A small sample mean need not match an exact effect and can even reverse its sign, as the held-out transport sample shows against source enumeration while the development sample keeps the favorable sign; the paired SE quantifies only Monte Carlo variation under the specified generator.
 
 **Internal validity.** Independent implementations protect against arithmetic, conditioning, serialization and pairing mistakes under shared inputs, but both implementations rely on the same declared model and fixtures. A wrong model or parameter can pass both. Receipt checks authenticate bytes and identities; they cannot establish that a value was produced by executing the claimed code at a claimed time. Fixed seeds and deterministic outputs do not prevent action-dependent random draws from changing later exogenous variables across arms, nor do they detect conditioning on evaluator-only fields or dropping a hard world from one arm. The stored ledgers retain ties and negative findings, but the audit cannot reconstruct unrecorded runtime events. The Lean statements prove conditional finite-law identities and recorded comparisons; they do not validate the numerical generator or the domain interpretation.
 

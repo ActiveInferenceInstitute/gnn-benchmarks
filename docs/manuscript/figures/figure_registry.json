@@ -69,7 +69,7 @@
       "caption": "Audit design and information boundary: frozen arithmetic controls, prospective paired studies, decision and channel sweeps, and the held-out transport test.",
       "label": "fig:protocol",
       "metadata": {
-        "alt_text": "Audit design schematic with four streams. Frozen arithmetic controls: 10 cases, 37 metrics, max deviation 4.257e-13. Prospective paired audit: 20 studies, 20480 pairs, 7918 ties, 2340 changed ties. Decision and channel sweeps: 3003 copy-grid points, 3 flag cases, 7 filters. Held-out transport: 128 worlds, contrast +0.04717 with SE 0.01829. Boundary: synthetic models only, no field validation or producer attestation."
+        "alt_text": "Audit design schematic with four streams. Frozen arithmetic controls: 10 cases, 37 metrics, tolerance 1e-12, max deviation 4.257e-13, 9 altered receipts rejected. Prospective paired audit: 20 studies, 40 main settings, 20480 pairs, 7918 ties, 2340 changed ties, 60 settings with restored, 120 posterior rows, 18 categorical probes, 27 corruption classes rejected. Decision and channel sweeps: 3003 copy-grid points, 3 flag cases, 7 filters. Held-out transport: 128 worlds, contrast +0.04717 with SE 0.01829. Boundary: synthetic models only, no field validation or producer attestation."
       },
       "generated_by": "scripts/illustrate.py"
     },

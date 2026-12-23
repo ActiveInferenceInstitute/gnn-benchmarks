@@ -2,9 +2,9 @@
   "alt": "Graphical abstract. Question: when does copied evidence mislead a calibrated reader? A repeat report copies the previous report with probability c and carries a flag that can flip with error e. Flag-only information at frozen copy rates is 0.031315 nats per repeat in swarm, 0.022410 in replication and 0.010791 in proof repair, changing the preferred action on 13, 5 and 0 of 101 copy probabilities. On 128 held-out worlds, reader losses in nats per decision are: Ignore flag 0.41744; Transported 0.46461; Fresh only 0.45330; Recalibrated 0.38300. The paired transported minus ignore-flag contrast is +0.04717 nats per decision (SE 0.01829; better in 66, worse in 62). Across twenty studies there are 20480 paired comparisons with 7918 ties and 6 of 40 settings all-tie; 10 of 10 frozen controls agree on 37 metrics within tolerance 1e-12 (max deviation 4.257e-13); 5 of 7 passive filters show a strict earlier-state gain gap (maximum 0.176181 nats). Scope: synthetic finite models only; no field validation, producer attestation or peer review.",
   "category": "Numerical verification",
   "components": {
-    "scripts/illustrate.py": "0a71f3fc6881f39e31569f975351d6a97f1c00c51c2ff48533792387ce26a618",
+    "scripts/illustrate.py": "adc4a6bd491f111a5d5f7405bccef80c253a46ce7bb9839f55cc92c280af907e",
     "scripts/offline.py": "77b723d5e171f51dc21e52ccc5f5232fb834be0f58836cd92bc6f86f84defc31",
-    "tests/test_publication.py": "4e2bfd3d23f9b0af45f6abced826738dc1a6ca6de064d10abf70f90c7ab1198f"
+    "tests/test_publication.py": "fb4a01c149e93eb8016d3033cd02917a7222be7c33a286b7c2bebffca4de51dd"
   },
   "doi": "10.5281/zenodo.25247820",
   "domains": [
