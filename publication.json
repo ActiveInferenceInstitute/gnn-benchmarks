@@ -2,7 +2,7 @@
   "alt": "Targeted omissions needed to erase the leading score across twenty paired comparisons.",
   "category": "Numerical verification",
   "components": {
-    "scripts/illustrate.py": "5e0870992f2683ffad1f44aaf855f01c13ca0c44560d1516e8a57778a6259509",
+    "scripts/illustrate.py": "51144c051c10d715bb41eb047f5d6a98ba1a4dcb5a6396004ba33a0ab15ac4f2",
     "scripts/offline.py": "9ca981a87f091c9e172a5f0c33ffbf9ed24ba2fe72502eedcb7dd45635ab18ee",
     "tests/test_publication.py": "dabb28a90cedaa53caf037f2c54b4944ecc5c9f6cde9bf586f43cfc4f5126a32"
   },
