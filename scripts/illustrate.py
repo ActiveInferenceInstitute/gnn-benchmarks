@@ -486,7 +486,7 @@ def draw_panel_6(p):
         w_flag = (right - left) * flag_only / vmax
         d.rounded_rectangle((left, y - 24, left + w_ord, y + 24), 8, fill=LIGHT)
         d.rounded_rectangle((left + w_ord, y - 24, left + w_ord + w_flag, y + 24), 8, fill=ACCENT)
-        text(d, (1728, y - 6), f"tag-only {flag_only:.6f} nats", 29, INK, MONO_BOLD, anchor="rm")
+        text(d, (1728, y - 6), f"flag-only {flag_only:.6f} nats", 29, INK, MONO_BOLD, anchor="rm")
         ceiling_text = f"price ceiling {ceiling:.6f} nats" if ceiling > 0 else "price ceiling 0 (fresh already preferred)"
         text(d, (1728, y + 36), ceiling_text, 22, MUTED, anchor="rm")
     axis_y = 920
@@ -1037,15 +1037,25 @@ def draw_cover():
         d.line((x, axis_y - 6, x, axis_y + 6), fill=INK, width=2)
         text(d, (x, axis_y + 26), f"{tick:.2f}", 20, MUTED, MONO, anchor="mm")
     text(d, (886, axis_y), "nats per decision", 21, MUTED)
-    d.rounded_rectangle((886, 838, 1694, 912), 16, fill=PALE)
+    d.rounded_rectangle((886, 830, 1694, 922), 16, fill=PALE)
     contrast = held["contrast"]
-    text(d, (906, 860), "PAIRED CONTRAST  (transported − ignore flag)", 20, ACCENT, BOLD)
+    base_mean = scores[GEN["spec"]["baseline"]]["mean"]
+    prop_mean = scores[GEN["spec"]["proposal"]]["mean"]
+    text(d, (906, 850), "PAIRED CONTRAST  (transported − ignore flag)", 20, ACCENT, BOLD)
     text(
         d,
-        (906, 892),
+        (906, 876),
         f"+{contrast['mean']:.5f} nats/decision · SE {contrast['se']:.5f} · n={held['n']} · better {contrast['favorable']}, worse {contrast['adverse']}",
-        22,
+        20,
         INK,
+        width=770,
+    )
+    text(
+        d,
+        (906, 902),
+        f"lower loss is better; transported worse on average ({prop_mean:.5f} vs {base_mean:.5f} nats/decision)",
+        17,
+        MUTED,
         width=770,
     )
     # Bottom statistics cards
@@ -1106,7 +1116,7 @@ def draw_cover():
         f"{EXT['cases']['02-replication']['action_changes']} and {EXT['cases']['03-proof-repair']['action_changes']} of 101 copy probabilities. "
         f"On {held['n']} held-out worlds, reader losses in nats per decision are: "
         + "; ".join(f"{display[name]} {scores[name]['mean']:.5f}" for name in order)
-        + f". The paired transported minus ignore-flag contrast is +{contrast['mean']:.5f} nats per decision (SE {contrast['se']:.5f}; better in {contrast['favorable']}, worse in {contrast['adverse']}). "
+        + f". The paired transported minus ignore-flag contrast is +{contrast['mean']:.5f} nats per decision (SE {contrast['se']:.5f}; better in {contrast['favorable']}, worse in {contrast['adverse']}); lower loss is better, so transported is worse on average ({scores[GEN['spec']['proposal']]['mean']:.5f} vs {scores[GEN['spec']['baseline']]['mean']:.5f} nats per decision). "
         f"Across twenty studies there are {SUMMARY['pairs']} paired comparisons with {SUMMARY['ties']} ties and {SUMMARY['all_tie_settings']} of {SUMMARY['settings']} settings all-tie; "
         f"{len(PILOT['cases'])} of {len(PILOT['cases'])} frozen controls agree on {len(metrics)} metrics within tolerance {PILOT['tolerance']:.0e} (max deviation {max_deviation:.3e}); "
         f"{MODEL['strict_gap_count']} of {MODEL['filter_count']} passive filters show a strict earlier-state gain gap (maximum {MODEL['filters'][MODEL['largest_gap']]['gap_nats']:.6f} nats). "
