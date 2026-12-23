@@ -6,7 +6,7 @@ import shutil
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path[:0] = [str(ROOT / "vendor"), str(ROOT / "packages"), str(ROOT)]
+sys.path[:0] = [str(ROOT / "vendor"), str(ROOT)]
 from gnn_research import illustrate as panels
 
 
@@ -148,7 +148,8 @@ def main():
     cfg = yaml.safe_load(p.read_text())
     cfg["publication"] = {"release_status": "published", "doi": record["doi"]}
     cfg["paper"]["cover"]["alt"] = record["alt"]
-    assert cfg["paper"]["title"] == record["title"]
+    if cfg["paper"]["title"] != record["title"]:
+        raise ValueError("manuscript title differs from the registered record")
     p.write_text(yaml.safe_dump(cfg, sort_keys=False, allow_unicode=True, width=1000))
 
 
