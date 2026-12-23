@@ -1,14 +1,14 @@
 {
-  "id": "B",
-  "series": "Numerical verification",
-  "motif": "Ten declared cases compared against independent reference calculations",
   "color": "#5241A5",
-  "light": "#C6BAFF",
+  "id": "B",
   "interpretation": [
-    "Each grid point is a parameter setting. A fraction of this grid is meaningful only for the stated spacing.",
-    "The changed decision is scored under the correct posterior so the comparison isolates the action itself.",
-    "The action stays fixed here. Only the distribution used to interpret the new observation changes.",
-    "Each bar takes its maximum at a setting for that case. Component maxima need not occur together."
+    "Counts come from a deterministic 1,001-point grid over the repeat copy probability; no sampling interval is attached.",
+    "The action penalty compares the copy-blind choice scored under the true posterior with the optimal choice.",
+    "Holding the action fixed isolates the posterior loss caused by using the copy-blind belief.",
+    "Component maxima are taken over the same grid and need not occur at the same copy probability."
   ],
-  "paper_title": "Independent checks for generative models under changing observation laws"
+  "light": "#C6BAFF",
+  "motif": "Ten declared cases compared against independent reference calculations",
+  "paper_title": "Independent checks for generative models under changing observation laws",
+  "series": "Numerical verification"
 }

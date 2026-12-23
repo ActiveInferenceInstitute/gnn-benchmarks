@@ -1,10 +1,10 @@
 {
-  "alt": "Targeted omissions needed to erase the leading score across twenty paired comparisons.",
+  "alt": "Graphical abstract. Question: when does copied evidence mislead a calibrated reader? A repeat report copies the previous report with probability c and carries a flag that can flip with error e. Flag-only information at frozen copy rates is 0.031315 nats per repeat in swarm, 0.022410 in replication and 0.010791 in proof repair, changing the preferred action on 13, 5 and 0 of 101 copy probabilities. On 128 held-out worlds, reader losses in nats per decision are: Ignore flag 0.41744; Transported 0.46461; Fresh only 0.45330; Recalibrated 0.38300. The paired transported minus ignore-flag contrast is +0.04717 nats per decision (SE 0.01829; better in 66, worse in 62). Across twenty studies there are 20480 paired comparisons with 7918 ties and 6 of 40 settings all-tie; 10 of 10 frozen controls agree on 37 metrics within tolerance 1e-12 (max deviation 4.257e-13); 5 of 7 passive filters show a strict earlier-state gain gap (maximum 0.176181 nats). Scope: synthetic finite models only; no field validation, producer attestation or peer review.",
   "category": "Numerical verification",
   "components": {
-    "scripts/illustrate.py": "5e0870992f2683ffad1f44aaf855f01c13ca0c44560d1516e8a57778a6259509",
-    "scripts/offline.py": "278d516dc6b46190856a93620522cc5e9111ce4a88f76f62224bb475ebad80ba",
-    "tests/test_publication.py": "dabb28a90cedaa53caf037f2c54b4944ecc5c9f6cde9bf586f43cfc4f5126a32"
+    "scripts/illustrate.py": "0a71f3fc6881f39e31569f975351d6a97f1c00c51c2ff48533792387ce26a618",
+    "scripts/offline.py": "a32df3e61f27f0867cd2a27e49e19daaf6155c1a1d5610d0b7fd43db006b085d",
+    "tests/test_publication.py": "4e2bfd3d23f9b0af45f6abced826738dc1a6ca6de064d10abf70f90c7ab1198f"
   },
   "doi": "10.5281/zenodo.25247820",
   "domains": [
@@ -19,7 +19,7 @@
     "Transit",
     "Case law"
   ],
-  "heading": "How much does a result depend on a few pairs?",
+  "heading": "When does copied evidence mislead a calibrated reader?",
   "phase": "mechanism",
   "previous": "d727269950ee75151e9047f432c8bdbb7c425af8",
   "title": "Independent checks for generative models under changing observation laws",
