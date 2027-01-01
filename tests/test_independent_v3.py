@@ -1,8 +1,8 @@
 """Small standalone controls for the holdout audit."""
-from copy import deepcopy
-from fractions import Fraction
 import math
 import unittest
+from copy import deepcopy
+from fractions import Fraction
 
 from scripts import independent_v3 as audit
 
@@ -10,7 +10,7 @@ from scripts import independent_v3 as audit
 def sample():
     return [dict(actions=["a"*64, "b"*64], observation="c"*64, seed=seed, components={"fee":0},
                  score=[2, proposed], gain=2-proposed, changed=True, delta_recovery=0)
-            for seed, proposed in zip((70001, 70002, 70003), (1, 2, 4))]
+            for seed, proposed in zip((70001, 70002, 70003), (1, 2, 4), strict=True)]
 
 
 class ValidationTests(unittest.TestCase):

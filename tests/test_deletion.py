@@ -1,6 +1,7 @@
-from itertools import combinations, product
 import unittest
-from exploratory.independent import omissions, interaction
+from itertools import combinations, product
+
+from exploratory.independent import interaction, omissions
 
 
 class Counts(unittest.TestCase):

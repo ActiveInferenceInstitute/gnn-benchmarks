@@ -1,5 +1,6 @@
 from unittest import TestCase
-from scripts.independent_public import match, moments, posterior, Mismatch
+
+from scripts.independent_public import Mismatch, match, moments, posterior
 
 
 class AuditTests(TestCase):

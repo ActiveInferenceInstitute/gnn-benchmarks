@@ -3,9 +3,9 @@
 The shared integration checks are inherited unchanged; only the registered
 image count is updated for this repository's added evidence figures.
 """
-from pathlib import Path
 import sys
 import unittest
+from pathlib import Path
 from struct import unpack
 
 base = Path(__file__).resolve().parents[1]

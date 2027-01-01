@@ -6,7 +6,7 @@ from fractions import Fraction as F
 from itertools import product
 
 from benchmark import CASES, reference
-from scripts.model_study import ROOT, smooth, recompute
+from scripts.model_study import ROOT, recompute, smooth
 
 
 class SmoothingTests(unittest.TestCase):
@@ -18,8 +18,8 @@ class SmoothingTests(unittest.TestCase):
             p = {k: F(str(v)) for k, v in params.items()}
             def bern(rate, bit):
                 return rate if bit else 1 - rate
-            def emit(state):
-                return p["emission_yes" if state else "emission_no"]
+            def emit(state, _p=p):
+                return _p["emission_yes" if state else "emission_no"]
             paths = {
                 (x, y, z): bern(p["prior_yes"], x) * emit(x)
                 * bern(p["stay_yes" if x else "enter_yes"], y) * bern(emit(y), z)

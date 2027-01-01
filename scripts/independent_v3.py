@@ -1,13 +1,13 @@
 """Audit the Validation Edition without importing an experiment or its analysis code."""
 import argparse
-from fractions import Fraction
 import hashlib
 import json
 import math
-from pathlib import Path
 import re
 import subprocess
 import sys
+from fractions import Fraction
+from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from paired import bound_plan, hex_digest, numeric, read_json, require
@@ -30,7 +30,7 @@ def verify(actual, expected, label="summary"):
             verify(actual[k], expected[k], label+"."+k)
     elif isinstance(expected, list):
         require(type(actual) is list and len(actual) == len(expected), label+" length")
-        for a, b in zip(actual, expected):
+        for a, b in zip(actual, expected, strict=True):
             verify(a, b, label)
     elif type(expected) is float:
         require(numeric(actual) and math.isclose(actual, expected, abs_tol=1e-11, rel_tol=6e-11), label)
@@ -43,12 +43,16 @@ def stats(x):
     return [m, math.sqrt(math.fsum((v-m)**2 for v in x)/(len(x)*(len(x)-1)))]
 
 
-def posterior(w, l, t, a):
-    n = w+l
-    d = Fraction(n+a, n+t+2*a)
-    q = Fraction(w+a, n+2*a)
-    return dict(conditional=list(map(float, (w+a, l+a))), decisive=list(map(float, (n+a, t+a))),
-                predictive=list(map(float, (d*q, 1-d, d*(1-q)))), conditional_identified=bool(n))
+def posterior(w, losses, t, a):
+    n = w + losses
+    d = Fraction(n + a, n + t + 2 * a)
+    q = Fraction(w + a, n + 2 * a)
+    return dict(
+        conditional=list(map(float, (w + a, losses + a))),
+        decisive=list(map(float, (n + a, t + a))),
+        predictive=list(map(float, (d * q, 1 - d, d * (1 - q)))),
+        conditional_identified=bool(n),
+    )
 
 
 def labels(identity, salt):
@@ -74,13 +78,13 @@ def phase(rows, seeds, direction):
         # Scores, gains and component differences are independently rounded to 11 digits.
         require(abs(gain-r["gain"]) <= 1e-11+6e-11*(abs(x)+abs(y)+abs(gain)), "gain sign/value")
     g = [r["gain"] for r in rows]
-    w, l, t = sum(x>0 for x in g), sum(x<0 for x in g), g.count(0)
-    return dict(wins=w, losses=l, ties=t, n=len(g), gain=stats(g),
+    w, losses, t = sum(x>0 for x in g), sum(x<0 for x in g), g.count(0)
+    return dict(wins=w, losses=losses, ties=t, n=len(g), gain=stats(g),
                 actions_changed=sum(r["changed"] for r in rows),
                 recovery=stats([r["delta_recovery"] for r in rows]),
-                means=[math.fsum(c)/len(g) for c in zip(*(r["score"] for r in rows))],
+                means=[math.fsum(c)/len(g) for c in zip(*(r["score"] for r in rows), strict=True)],
                 endpoints={k: stats([r["components"][k] for r in rows]) for k in names},
-                posterior={a: posterior(w, l, t, Fraction(a)) for a in ("0.5", "1")})
+                posterior={a: posterior(w, losses, t, Fraction(a)) for a in ("0.5", "1")})
 
 
 def git(root, *args):
@@ -146,7 +150,7 @@ def audit(repo, entry, key, used):
         gains.append([r["gain"] for r in rows])
         if expected["ties"] == N:
             ties.append(name)
-    verify(data["shift"], stats([b-a for a, b in zip(*gains)]), sid+" shift")
+    verify(data["shift"], stats([b-a for a, b in zip(*gains, strict=True)]), sid+" shift")
     side = repo/"evidence"/f"diagnostics-{key}.json"
     return dict(study=sid, ledger_sha256=sha(file), diagnostics_sha256=sha(side),
                 controls=diagnostics(sid, read_json(side)), all_ties=ties, shift=data["shift"])

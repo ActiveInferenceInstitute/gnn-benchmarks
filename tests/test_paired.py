@@ -45,7 +45,7 @@ class PairedAuditTests(unittest.TestCase):
             schema="gnn-model-record/v1", compliant=True, parse=dict(success=True),
             typecheck=dict(valid=True), source=dict(sha256="sha256:" + paired.digest(model.read_bytes())),
             gnn=reader, model=dict(
-                variables=[dict(name=node) for node in nodes], ontology=dict(zip(nodes, paired.ROLES)),
+                variables=[dict(name=node) for node in nodes], ontology=dict(zip(nodes, paired.ROLES, strict=True)),
                 connections=[dict(type="directed", sources=[nodes[i]], targets=[nodes[j]])
                              for i, j in [(0, 1), (1, 2), (2, 3), (0, 3)]],
                 parameters=[dict(name="cap", value=3)])))

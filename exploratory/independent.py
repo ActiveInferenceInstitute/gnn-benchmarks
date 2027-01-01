@@ -1,10 +1,10 @@
 """Reconstruct policy margins and interaction means without loading model code."""
 
-from fractions import Fraction as F
-from pathlib import Path
-from math import isclose
 import json
 import sys
+from fractions import Fraction as F
+from math import isclose
+from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 

@@ -1,5 +1,6 @@
-from copy import deepcopy
 import unittest
+from copy import deepcopy
+
 import benchmark as b
 
 

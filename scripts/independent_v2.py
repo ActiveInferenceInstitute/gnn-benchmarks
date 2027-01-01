@@ -4,9 +4,9 @@ Inputs are JSON receipts only. No producer imports, shared inference, test fixtu
 or summary values participate in calculating the expectations.
 """
 
+import json
 from fractions import Fraction as F
 from math import isclose
-import json
 from pathlib import Path
 
 
