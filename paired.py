@@ -108,7 +108,7 @@ def bound_plan(root, entry, key):
             "GNN qualification or reader provenance differs")
     model = record["model"]
     nodes = [design[name] for name in ("latent", "observation", "action")] + ["outcome"]
-    require(len(set(nodes)) == 4 and model["ontology"] == dict(zip(nodes, ROLES))
+    require(len(set(nodes)) == 4 and model["ontology"] == dict(zip(nodes, ROLES, strict=True))
             and sorted(variable["name"] for variable in model["variables"]) == sorted(nodes),
             "GNN variables differ from declared study")
     edges = [(row["sources"], row["targets"]) for row in model["connections"]
@@ -172,7 +172,7 @@ def summarize_rows(rows, baseline, proposal, direction):
     means = {arm: {metric: mean(values) for metric, values in endpoints.items()}
              for arm, endpoints in scores.items()}
     effects = {metric: describe_difference([b - a for a, b in zip(scores[baseline][metric],
-                                                                  scores[proposal][metric])])
+                                                                  scores[proposal][metric], strict=True)])
                for metric in ENDPOINTS}
     main = effects["score"]
     positive, negative = main["positive"], main["negative"]

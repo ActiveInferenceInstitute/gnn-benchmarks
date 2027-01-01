@@ -16,7 +16,7 @@ LABELS = ("Swarm", "Replication", "Proof repair")
 
 def choose(repeat_net: float, fresh_gain: float, fresh_cost: float) -> str:
     """Break exact ties in the same action order as the original analysis."""
-    return max(ACTIONS, key=dict(zip(ACTIONS, (0, repeat_net, fresh_gain - fresh_cost))).__getitem__)
+    return max(ACTIONS, key=dict(zip(ACTIONS, (0, repeat_net, fresh_gain - fresh_cost), strict=True)).__getitem__)
 
 
 def analyze(parameters: dict) -> dict:

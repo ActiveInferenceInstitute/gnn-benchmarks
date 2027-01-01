@@ -7,14 +7,14 @@ they were generated. Git ancestry checks ordering, not wall time or randomness.
 """
 
 import argparse
-from datetime import datetime
 import hashlib
 import json
 import math
-from pathlib import Path
 import re
 import subprocess
 import sys
+from datetime import datetime
+from pathlib import Path
 
 REGISTRY = "9ccaa66fd2f33e745021feb582c0b8785ea39e1e122dce92bac34b46beb1ddfb"
 DOMAINS = (

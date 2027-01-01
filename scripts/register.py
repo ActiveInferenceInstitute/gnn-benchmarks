@@ -11,8 +11,10 @@ out.mkdir(exist_ok=True, parents=True)
 pilot = BASE / "evidence/pilot.json"
 p = json.loads(pilot.read_text())
 import sys
+
 sys.path.insert(0, str(BASE / "vendor"))
-from gnn_research.registration import register, comparisons
+from gnn_research.registration import comparisons, register
+
 record = register(BASE, ['evidence/pilot.json', 'evidence/robustness.json', 'evidence/model-study.json', 'evidence/generative.json', 'evidence/extension.json', 'evidence/integration.json', 'evidence/domain-check.json', 'evidence/report-market.json', 'evidence/acquisition.json', 'evidence/fixture-status.json', 'fixtures/small.json', 'models/acquisition-reader.json', 'tests/expected.json', 'models/record.json', 'cases.json', 'later.json', 'registry.json', 'domain.json', 'registry-v2.json'])
 record["paired_studies"] = comparisons(BASE)
 if record["paired_studies"]:
@@ -82,13 +84,16 @@ for phase, group in g["phases"].items():
 record["allocated_seed_endpoints"] = [1000,1063,50000,50127]
 # Additional prespecified comparisons
 import sys
+
 sys.path.insert(0,str(BASE))
 from scripts.generative import SETTINGS
+
 record["channel_settings"]=SETTINGS
 
 # Measured scalar outcomes and additional paired comparisons for publication.
-from statistics import fmean, stdev
 from math import sqrt
+from statistics import fmean, stdev
+
 measure = record["paired_ledger"] = {}
 records = [json.loads(row) for row in (BASE / "evidence/evaluator.jsonl").read_bytes().splitlines()]
 for phase in ("development","heldout"):

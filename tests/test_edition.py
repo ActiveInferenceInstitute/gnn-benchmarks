@@ -4,11 +4,11 @@ The shared publication inventory check is extended here for this repository's
 registered cover plates, in-text panels and three additional evidence figures.
 All scientific checks are inherited unchanged from the vendored test class.
 """
-from pathlib import Path
 import json
 import math
 import sys
 import unittest
+from pathlib import Path
 
 base = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(base / "vendor"), str(base)]

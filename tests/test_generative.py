@@ -1,5 +1,6 @@
 import unittest
 from itertools import product
+
 from scripts import generative as m
 from scripts.independent_v2 import expectations, verify
 
