@@ -1,4 +1,8 @@
 {
+  "baseline": {
+    "commit": "92b149499f88d8386b68107aad7bdc856dbcbc4f",
+    "measured_at": "2027-01-01"
+  },
   "default_branch": "main",
   "repo": "ActiveInferenceInstitute/gnn-benchmarks",
   "schema": "aii-readiness/v1",
